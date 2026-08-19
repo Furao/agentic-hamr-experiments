@@ -1,0 +1,3304 @@
+{
+  "type": "AttestationReport",
+  "reports": [
+    {
+      "type": "ComponentReport",
+      "idPath": ["StarRouter_System_Instance", "client_0", "client_0_thread"],
+      "classifier": ["StarRouter_Software", "Client_0"],
+      "reports": [
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_003_Init_Last_Received",
+          "kind": "Initialize",
+          "meta": "Initializes contract for StarRouter_Software::Client_0",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO initializes contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 37,
+                  "beginCol": 16,
+                  "endLine": 38,
+                  "endCol": 44,
+                  "offset": 1457,
+                  "length": 89
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Touched GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 25,
+                  "beginCol": 16,
+                  "endLine": 25,
+                  "endCol": 54,
+                  "offset": 1033,
+                  "length": 38
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO initializes contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_0_client_0_thread\/src\/component\/client_0_client_0_thread_app.rs",
+                  "beginLine": 30,
+                  "beginCol": 11,
+                  "endLine": 31,
+                  "endCol": 34,
+                  "offset": 746,
+                  "length": 35
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Rust",
+              "meta": "Touched Rust realization of GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_0_client_0_thread\/src\/component\/client_0_client_0_thread_app.rs",
+                  "beginLine": 11,
+                  "beginCol": 5,
+                  "endLine": 11,
+                  "endCol": 26,
+                  "offset": 236,
+                  "length": 21
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_002_Send_One_Message",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Client_0",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 43,
+                  "beginCol": 16,
+                  "endLine": 44,
+                  "endCol": 32,
+                  "offset": 1628,
+                  "length": 75
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_0_client_0_thread\/src\/component\/client_0_client_0_thread_app.rs",
+                  "beginLine": 48,
+                  "beginCol": 11,
+                  "endLine": 49,
+                  "endCol": 24,
+                  "offset": 1377,
+                  "length": 25
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_002_Destination_Set",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Client_0",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 46,
+                  "beginCol": 16,
+                  "endLine": 47,
+                  "endCol": 52,
+                  "offset": 1722,
+                  "length": 94
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: validDestination",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 28,
+                  "beginCol": 16,
+                  "endLine": 29,
+                  "endCol": 51,
+                  "offset": 1112,
+                  "length": 123
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_0_client_0_thread\/src\/component\/client_0_client_0_thread_app.rs",
+                  "beginLine": 50,
+                  "beginCol": 11,
+                  "endLine": 51,
+                  "endCol": 53,
+                  "offset": 1455,
+                  "length": 54
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: validDestination",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_0_client_0_thread\/src\/component\/client_0_client_0_thread_app.rs",
+                  "beginLine": 89,
+                  "beginCol": 3,
+                  "endLine": 93,
+                  "endCol": 3,
+                  "offset": 2427,
+                  "length": 92
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_003_Latch_Received_Value",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Client_0",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 49,
+                  "beginCol": 16,
+                  "endLine": 50,
+                  "endCol": 62,
+                  "offset": 1835,
+                  "length": 109
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Touched GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 25,
+                  "beginCol": 16,
+                  "endLine": 25,
+                  "endCol": 54,
+                  "offset": 1033,
+                  "length": 38
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_0_client_0_thread\/src\/component\/client_0_client_0_thread_app.rs",
+                  "beginLine": 52,
+                  "beginCol": 11,
+                  "endLine": 54,
+                  "endCol": 49,
+                  "offset": 1567,
+                  "length": 79
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Rust",
+              "meta": "Touched Rust realization of GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_0_client_0_thread\/src\/component\/client_0_client_0_thread_app.rs",
+                  "beginLine": 11,
+                  "beginCol": 5,
+                  "endLine": 11,
+                  "endCol": 26,
+                  "offset": 236,
+                  "length": 21
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_004_No_Input_Preserves_Latch",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Client_0",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 52,
+                  "beginCol": 16,
+                  "endLine": 53,
+                  "endCol": 83,
+                  "offset": 1963,
+                  "length": 134
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Touched GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 25,
+                  "beginCol": 16,
+                  "endLine": 25,
+                  "endCol": 54,
+                  "offset": 1033,
+                  "length": 38
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_0_client_0_thread\/src\/component\/client_0_client_0_thread_app.rs",
+                  "beginLine": 55,
+                  "beginCol": 11,
+                  "endLine": 57,
+                  "endCol": 57,
+                  "offset": 1708,
+                  "length": 90
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Rust",
+              "meta": "Touched Rust realization of GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_0_client_0_thread\/src\/component\/client_0_client_0_thread_app.rs",
+                  "beginLine": 11,
+                  "beginCol": 5,
+                  "endLine": 11,
+                  "endCol": 26,
+                  "offset": 236,
+                  "length": 21
+                }
+            }
+          ]
+        }
+       ]
+    },
+    {
+      "type": "ComponentReport",
+      "idPath": ["StarRouter_System_Instance", "client_1", "client_1_thread"],
+      "classifier": ["StarRouter_Software", "Client_1"],
+      "reports": [
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_003_Init_Last_Received",
+          "kind": "Initialize",
+          "meta": "Initializes contract for StarRouter_Software::Client_1",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO initializes contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 37,
+                  "beginCol": 16,
+                  "endLine": 38,
+                  "endCol": 44,
+                  "offset": 1457,
+                  "length": 89
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Touched GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 25,
+                  "beginCol": 16,
+                  "endLine": 25,
+                  "endCol": 54,
+                  "offset": 1033,
+                  "length": 38
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO initializes contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_1_client_1_thread\/src\/component\/client_1_client_1_thread_app.rs",
+                  "beginLine": 30,
+                  "beginCol": 11,
+                  "endLine": 31,
+                  "endCol": 34,
+                  "offset": 746,
+                  "length": 35
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Rust",
+              "meta": "Touched Rust realization of GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_1_client_1_thread\/src\/component\/client_1_client_1_thread_app.rs",
+                  "beginLine": 11,
+                  "beginCol": 5,
+                  "endLine": 11,
+                  "endCol": 26,
+                  "offset": 236,
+                  "length": 21
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_002_Send_One_Message",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Client_1",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 43,
+                  "beginCol": 16,
+                  "endLine": 44,
+                  "endCol": 32,
+                  "offset": 1628,
+                  "length": 75
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_1_client_1_thread\/src\/component\/client_1_client_1_thread_app.rs",
+                  "beginLine": 48,
+                  "beginCol": 11,
+                  "endLine": 49,
+                  "endCol": 24,
+                  "offset": 1377,
+                  "length": 25
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_002_Destination_Set",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Client_1",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 46,
+                  "beginCol": 16,
+                  "endLine": 47,
+                  "endCol": 52,
+                  "offset": 1722,
+                  "length": 94
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: validDestination",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 28,
+                  "beginCol": 16,
+                  "endLine": 29,
+                  "endCol": 51,
+                  "offset": 1112,
+                  "length": 123
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_1_client_1_thread\/src\/component\/client_1_client_1_thread_app.rs",
+                  "beginLine": 50,
+                  "beginCol": 11,
+                  "endLine": 51,
+                  "endCol": 53,
+                  "offset": 1455,
+                  "length": 54
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: validDestination",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_1_client_1_thread\/src\/component\/client_1_client_1_thread_app.rs",
+                  "beginLine": 89,
+                  "beginCol": 3,
+                  "endLine": 93,
+                  "endCol": 3,
+                  "offset": 2427,
+                  "length": 92
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_003_Latch_Received_Value",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Client_1",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 49,
+                  "beginCol": 16,
+                  "endLine": 50,
+                  "endCol": 62,
+                  "offset": 1835,
+                  "length": 109
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Touched GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 25,
+                  "beginCol": 16,
+                  "endLine": 25,
+                  "endCol": 54,
+                  "offset": 1033,
+                  "length": 38
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_1_client_1_thread\/src\/component\/client_1_client_1_thread_app.rs",
+                  "beginLine": 52,
+                  "beginCol": 11,
+                  "endLine": 54,
+                  "endCol": 49,
+                  "offset": 1567,
+                  "length": 79
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Rust",
+              "meta": "Touched Rust realization of GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_1_client_1_thread\/src\/component\/client_1_client_1_thread_app.rs",
+                  "beginLine": 11,
+                  "beginCol": 5,
+                  "endLine": 11,
+                  "endCol": 26,
+                  "offset": 236,
+                  "length": 21
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_004_No_Input_Preserves_Latch",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Client_1",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 52,
+                  "beginCol": 16,
+                  "endLine": 53,
+                  "endCol": 83,
+                  "offset": 1963,
+                  "length": 134
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Touched GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 25,
+                  "beginCol": 16,
+                  "endLine": 25,
+                  "endCol": 54,
+                  "offset": 1033,
+                  "length": 38
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_1_client_1_thread\/src\/component\/client_1_client_1_thread_app.rs",
+                  "beginLine": 55,
+                  "beginCol": 11,
+                  "endLine": 57,
+                  "endCol": 57,
+                  "offset": 1708,
+                  "length": 90
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Rust",
+              "meta": "Touched Rust realization of GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_1_client_1_thread\/src\/component\/client_1_client_1_thread_app.rs",
+                  "beginLine": 11,
+                  "beginCol": 5,
+                  "endLine": 11,
+                  "endCol": 26,
+                  "offset": 236,
+                  "length": 21
+                }
+            }
+          ]
+        }
+       ]
+    },
+    {
+      "type": "ComponentReport",
+      "idPath": ["StarRouter_System_Instance", "client_2", "client_2_thread"],
+      "classifier": ["StarRouter_Software", "Client_2"],
+      "reports": [
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_003_Init_Last_Received",
+          "kind": "Initialize",
+          "meta": "Initializes contract for StarRouter_Software::Client_2",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO initializes contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 37,
+                  "beginCol": 16,
+                  "endLine": 38,
+                  "endCol": 44,
+                  "offset": 1457,
+                  "length": 89
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Touched GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 25,
+                  "beginCol": 16,
+                  "endLine": 25,
+                  "endCol": 54,
+                  "offset": 1033,
+                  "length": 38
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO initializes contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_2_client_2_thread\/src\/component\/client_2_client_2_thread_app.rs",
+                  "beginLine": 30,
+                  "beginCol": 11,
+                  "endLine": 31,
+                  "endCol": 34,
+                  "offset": 746,
+                  "length": 35
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Rust",
+              "meta": "Touched Rust realization of GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_2_client_2_thread\/src\/component\/client_2_client_2_thread_app.rs",
+                  "beginLine": 11,
+                  "beginCol": 5,
+                  "endLine": 11,
+                  "endCol": 26,
+                  "offset": 236,
+                  "length": 21
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_002_Send_One_Message",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Client_2",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 43,
+                  "beginCol": 16,
+                  "endLine": 44,
+                  "endCol": 32,
+                  "offset": 1628,
+                  "length": 75
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_2_client_2_thread\/src\/component\/client_2_client_2_thread_app.rs",
+                  "beginLine": 48,
+                  "beginCol": 11,
+                  "endLine": 49,
+                  "endCol": 24,
+                  "offset": 1377,
+                  "length": 25
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_002_Destination_Set",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Client_2",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 46,
+                  "beginCol": 16,
+                  "endLine": 47,
+                  "endCol": 52,
+                  "offset": 1722,
+                  "length": 94
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: validDestination",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 28,
+                  "beginCol": 16,
+                  "endLine": 29,
+                  "endCol": 51,
+                  "offset": 1112,
+                  "length": 123
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_2_client_2_thread\/src\/component\/client_2_client_2_thread_app.rs",
+                  "beginLine": 50,
+                  "beginCol": 11,
+                  "endLine": 51,
+                  "endCol": 53,
+                  "offset": 1455,
+                  "length": 54
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: validDestination",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_2_client_2_thread\/src\/component\/client_2_client_2_thread_app.rs",
+                  "beginLine": 89,
+                  "beginCol": 3,
+                  "endLine": 93,
+                  "endCol": 3,
+                  "offset": 2427,
+                  "length": 92
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_003_Latch_Received_Value",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Client_2",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 49,
+                  "beginCol": 16,
+                  "endLine": 50,
+                  "endCol": 62,
+                  "offset": 1835,
+                  "length": 109
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Touched GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 25,
+                  "beginCol": 16,
+                  "endLine": 25,
+                  "endCol": 54,
+                  "offset": 1033,
+                  "length": 38
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_2_client_2_thread\/src\/component\/client_2_client_2_thread_app.rs",
+                  "beginLine": 52,
+                  "beginCol": 11,
+                  "endLine": 54,
+                  "endCol": 49,
+                  "offset": 1567,
+                  "length": 79
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Rust",
+              "meta": "Touched Rust realization of GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_2_client_2_thread\/src\/component\/client_2_client_2_thread_app.rs",
+                  "beginLine": 11,
+                  "beginCol": 5,
+                  "endLine": 11,
+                  "endCol": 26,
+                  "offset": 236,
+                  "length": 21
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_004_No_Input_Preserves_Latch",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Client_2",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 52,
+                  "beginCol": 16,
+                  "endLine": 53,
+                  "endCol": 83,
+                  "offset": 1963,
+                  "length": 134
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Touched GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 25,
+                  "beginCol": 16,
+                  "endLine": 25,
+                  "endCol": 54,
+                  "offset": 1033,
+                  "length": 38
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_2_client_2_thread\/src\/component\/client_2_client_2_thread_app.rs",
+                  "beginLine": 55,
+                  "beginCol": 11,
+                  "endLine": 57,
+                  "endCol": 57,
+                  "offset": 1708,
+                  "length": 90
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Rust",
+              "meta": "Touched Rust realization of GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_2_client_2_thread\/src\/component\/client_2_client_2_thread_app.rs",
+                  "beginLine": 11,
+                  "beginCol": 5,
+                  "endLine": 11,
+                  "endCol": 26,
+                  "offset": 236,
+                  "length": 21
+                }
+            }
+          ]
+        }
+       ]
+    },
+    {
+      "type": "ComponentReport",
+      "idPath": ["StarRouter_System_Instance", "client_3", "client_3_thread"],
+      "classifier": ["StarRouter_Software", "Client_3"],
+      "reports": [
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_003_Init_Last_Received",
+          "kind": "Initialize",
+          "meta": "Initializes contract for StarRouter_Software::Client_3",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO initializes contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 37,
+                  "beginCol": 16,
+                  "endLine": 38,
+                  "endCol": 44,
+                  "offset": 1457,
+                  "length": 89
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Touched GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 25,
+                  "beginCol": 16,
+                  "endLine": 25,
+                  "endCol": 54,
+                  "offset": 1033,
+                  "length": 38
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO initializes contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_3_client_3_thread\/src\/component\/client_3_client_3_thread_app.rs",
+                  "beginLine": 30,
+                  "beginCol": 11,
+                  "endLine": 31,
+                  "endCol": 34,
+                  "offset": 746,
+                  "length": 35
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Rust",
+              "meta": "Touched Rust realization of GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_3_client_3_thread\/src\/component\/client_3_client_3_thread_app.rs",
+                  "beginLine": 11,
+                  "beginCol": 5,
+                  "endLine": 11,
+                  "endCol": 26,
+                  "offset": 236,
+                  "length": 21
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_002_Send_One_Message",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Client_3",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 43,
+                  "beginCol": 16,
+                  "endLine": 44,
+                  "endCol": 32,
+                  "offset": 1628,
+                  "length": 75
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_3_client_3_thread\/src\/component\/client_3_client_3_thread_app.rs",
+                  "beginLine": 48,
+                  "beginCol": 11,
+                  "endLine": 49,
+                  "endCol": 24,
+                  "offset": 1377,
+                  "length": 25
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_002_Destination_Set",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Client_3",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 46,
+                  "beginCol": 16,
+                  "endLine": 47,
+                  "endCol": 52,
+                  "offset": 1722,
+                  "length": 94
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: validDestination",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 28,
+                  "beginCol": 16,
+                  "endLine": 29,
+                  "endCol": 51,
+                  "offset": 1112,
+                  "length": 123
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_3_client_3_thread\/src\/component\/client_3_client_3_thread_app.rs",
+                  "beginLine": 50,
+                  "beginCol": 11,
+                  "endLine": 51,
+                  "endCol": 53,
+                  "offset": 1455,
+                  "length": 54
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: validDestination",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_3_client_3_thread\/src\/component\/client_3_client_3_thread_app.rs",
+                  "beginLine": 89,
+                  "beginCol": 3,
+                  "endLine": 93,
+                  "endCol": 3,
+                  "offset": 2427,
+                  "length": 92
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_003_Latch_Received_Value",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Client_3",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 49,
+                  "beginCol": 16,
+                  "endLine": 50,
+                  "endCol": 62,
+                  "offset": 1835,
+                  "length": 109
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Touched GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 25,
+                  "beginCol": 16,
+                  "endLine": 25,
+                  "endCol": 54,
+                  "offset": 1033,
+                  "length": 38
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_3_client_3_thread\/src\/component\/client_3_client_3_thread_app.rs",
+                  "beginLine": 52,
+                  "beginCol": 11,
+                  "endLine": 54,
+                  "endCol": 49,
+                  "offset": 1567,
+                  "length": 79
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Rust",
+              "meta": "Touched Rust realization of GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_3_client_3_thread\/src\/component\/client_3_client_3_thread_app.rs",
+                  "beginLine": 11,
+                  "beginCol": 5,
+                  "endLine": 11,
+                  "endCol": 26,
+                  "offset": 236,
+                  "length": 21
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "CLIENT_REQ_004_No_Input_Preserves_Latch",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Client_3",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 52,
+                  "beginCol": 16,
+                  "endLine": 53,
+                  "endCol": 83,
+                  "offset": 1963,
+                  "length": 134
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Touched GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 25,
+                  "beginCol": 16,
+                  "endLine": 25,
+                  "endCol": 54,
+                  "offset": 1033,
+                  "length": 38
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_3_client_3_thread\/src\/component\/client_3_client_3_thread_app.rs",
+                  "beginLine": 55,
+                  "beginCol": 11,
+                  "endLine": 57,
+                  "endCol": 57,
+                  "offset": 1708,
+                  "length": 90
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Rust",
+              "meta": "Touched Rust realization of GUMBO state variable: last_received",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/client_3_client_3_thread\/src\/component\/client_3_client_3_thread_app.rs",
+                  "beginLine": 11,
+                  "beginCol": 5,
+                  "endLine": 11,
+                  "endCol": 26,
+                  "offset": 236,
+                  "length": 21
+                }
+            }
+          ]
+        }
+       ]
+    },
+    {
+      "type": "ComponentReport",
+      "idPath": ["StarRouter_System_Instance", "router", "router_thread"],
+      "classifier": ["StarRouter_Software", "Router"],
+      "reports": [
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_006_To_0_From_3",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 109,
+                  "beginCol": 16,
+                  "endLine": 111,
+                  "endCol": 75,
+                  "offset": 4658,
+                  "length": 195
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 104,
+                  "beginCol": 16,
+                  "endLine": 105,
+                  "endCol": 22,
+                  "offset": 4442,
+                  "length": 99
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 44,
+                  "beginCol": 11,
+                  "endLine": 45,
+                  "endCol": 74,
+                  "offset": 1235,
+                  "length": 75
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 207,
+                  "beginCol": 3,
+                  "endLine": 210,
+                  "endCol": 3,
+                  "offset": 10130,
+                  "length": 89
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_006_To_0_From_2",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 112,
+                  "beginCol": 16,
+                  "endLine": 115,
+                  "endCol": 75,
+                  "offset": 4871,
+                  "length": 286
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 104,
+                  "beginCol": 16,
+                  "endLine": 105,
+                  "endCol": 22,
+                  "offset": 4442,
+                  "length": 99
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 48,
+                  "beginCol": 11,
+                  "endLine": 49,
+                  "endCol": 80,
+                  "offset": 1480,
+                  "length": 81
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 207,
+                  "beginCol": 3,
+                  "endLine": 210,
+                  "endCol": 3,
+                  "offset": 10130,
+                  "length": 89
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_006_To_0_From_1",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 116,
+                  "beginCol": 16,
+                  "endLine": 120,
+                  "endCol": 75,
+                  "offset": 5175,
+                  "length": 379
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 104,
+                  "beginCol": 16,
+                  "endLine": 105,
+                  "endCol": 22,
+                  "offset": 4442,
+                  "length": 99
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 54,
+                  "beginCol": 11,
+                  "endLine": 55,
+                  "endCol": 80,
+                  "offset": 1829,
+                  "length": 81
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 207,
+                  "beginCol": 3,
+                  "endLine": 210,
+                  "endCol": 3,
+                  "offset": 10130,
+                  "length": 89
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_006_To_0_From_0",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 121,
+                  "beginCol": 16,
+                  "endLine": 126,
+                  "endCol": 75,
+                  "offset": 5572,
+                  "length": 472
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 104,
+                  "beginCol": 16,
+                  "endLine": 105,
+                  "endCol": 22,
+                  "offset": 4442,
+                  "length": 99
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 61,
+                  "beginCol": 11,
+                  "endLine": 62,
+                  "endCol": 80,
+                  "offset": 2272,
+                  "length": 81
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 207,
+                  "beginCol": 3,
+                  "endLine": 210,
+                  "endCol": 3,
+                  "offset": 10130,
+                  "length": 89
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_008_No_Candidate_To_0",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 127,
+                  "beginCol": 16,
+                  "endLine": 132,
+                  "endCol": 47,
+                  "offset": 6062,
+                  "length": 459
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 69,
+                  "beginCol": 11,
+                  "endLine": 70,
+                  "endCol": 80,
+                  "offset": 2815,
+                  "length": 81
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_006_To_1_From_3",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 135,
+                  "beginCol": 16,
+                  "endLine": 137,
+                  "endCol": 75,
+                  "offset": 6611,
+                  "length": 195
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 104,
+                  "beginCol": 16,
+                  "endLine": 105,
+                  "endCol": 22,
+                  "offset": 4442,
+                  "length": 99
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 75,
+                  "beginCol": 11,
+                  "endLine": 76,
+                  "endCol": 74,
+                  "offset": 3275,
+                  "length": 75
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 207,
+                  "beginCol": 3,
+                  "endLine": 210,
+                  "endCol": 3,
+                  "offset": 10130,
+                  "length": 89
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_006_To_1_From_2",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 138,
+                  "beginCol": 16,
+                  "endLine": 141,
+                  "endCol": 75,
+                  "offset": 6824,
+                  "length": 286
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 104,
+                  "beginCol": 16,
+                  "endLine": 105,
+                  "endCol": 22,
+                  "offset": 4442,
+                  "length": 99
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 79,
+                  "beginCol": 11,
+                  "endLine": 80,
+                  "endCol": 80,
+                  "offset": 3520,
+                  "length": 81
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 207,
+                  "beginCol": 3,
+                  "endLine": 210,
+                  "endCol": 3,
+                  "offset": 10130,
+                  "length": 89
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_006_To_1_From_1",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 142,
+                  "beginCol": 16,
+                  "endLine": 146,
+                  "endCol": 75,
+                  "offset": 7128,
+                  "length": 379
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 104,
+                  "beginCol": 16,
+                  "endLine": 105,
+                  "endCol": 22,
+                  "offset": 4442,
+                  "length": 99
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 85,
+                  "beginCol": 11,
+                  "endLine": 86,
+                  "endCol": 80,
+                  "offset": 3869,
+                  "length": 81
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 207,
+                  "beginCol": 3,
+                  "endLine": 210,
+                  "endCol": 3,
+                  "offset": 10130,
+                  "length": 89
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_006_To_1_From_0",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 147,
+                  "beginCol": 16,
+                  "endLine": 152,
+                  "endCol": 75,
+                  "offset": 7525,
+                  "length": 472
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 104,
+                  "beginCol": 16,
+                  "endLine": 105,
+                  "endCol": 22,
+                  "offset": 4442,
+                  "length": 99
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 92,
+                  "beginCol": 11,
+                  "endLine": 93,
+                  "endCol": 80,
+                  "offset": 4312,
+                  "length": 81
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 207,
+                  "beginCol": 3,
+                  "endLine": 210,
+                  "endCol": 3,
+                  "offset": 10130,
+                  "length": 89
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_008_No_Candidate_To_1",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 153,
+                  "beginCol": 16,
+                  "endLine": 158,
+                  "endCol": 47,
+                  "offset": 8015,
+                  "length": 459
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 100,
+                  "beginCol": 11,
+                  "endLine": 101,
+                  "endCol": 80,
+                  "offset": 4855,
+                  "length": 81
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_006_To_2_From_3",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 161,
+                  "beginCol": 16,
+                  "endLine": 163,
+                  "endCol": 75,
+                  "offset": 8564,
+                  "length": 195
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 104,
+                  "beginCol": 16,
+                  "endLine": 105,
+                  "endCol": 22,
+                  "offset": 4442,
+                  "length": 99
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 106,
+                  "beginCol": 11,
+                  "endLine": 107,
+                  "endCol": 74,
+                  "offset": 5315,
+                  "length": 75
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 207,
+                  "beginCol": 3,
+                  "endLine": 210,
+                  "endCol": 3,
+                  "offset": 10130,
+                  "length": 89
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_006_To_2_From_2",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 164,
+                  "beginCol": 16,
+                  "endLine": 167,
+                  "endCol": 75,
+                  "offset": 8777,
+                  "length": 286
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 104,
+                  "beginCol": 16,
+                  "endLine": 105,
+                  "endCol": 22,
+                  "offset": 4442,
+                  "length": 99
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 110,
+                  "beginCol": 11,
+                  "endLine": 111,
+                  "endCol": 80,
+                  "offset": 5560,
+                  "length": 81
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 207,
+                  "beginCol": 3,
+                  "endLine": 210,
+                  "endCol": 3,
+                  "offset": 10130,
+                  "length": 89
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_006_To_2_From_1",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 168,
+                  "beginCol": 16,
+                  "endLine": 172,
+                  "endCol": 75,
+                  "offset": 9081,
+                  "length": 379
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 104,
+                  "beginCol": 16,
+                  "endLine": 105,
+                  "endCol": 22,
+                  "offset": 4442,
+                  "length": 99
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 116,
+                  "beginCol": 11,
+                  "endLine": 117,
+                  "endCol": 80,
+                  "offset": 5909,
+                  "length": 81
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 207,
+                  "beginCol": 3,
+                  "endLine": 210,
+                  "endCol": 3,
+                  "offset": 10130,
+                  "length": 89
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_006_To_2_From_0",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 173,
+                  "beginCol": 16,
+                  "endLine": 178,
+                  "endCol": 75,
+                  "offset": 9478,
+                  "length": 472
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 104,
+                  "beginCol": 16,
+                  "endLine": 105,
+                  "endCol": 22,
+                  "offset": 4442,
+                  "length": 99
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 123,
+                  "beginCol": 11,
+                  "endLine": 124,
+                  "endCol": 80,
+                  "offset": 6352,
+                  "length": 81
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 207,
+                  "beginCol": 3,
+                  "endLine": 210,
+                  "endCol": 3,
+                  "offset": 10130,
+                  "length": 89
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_008_No_Candidate_To_2",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 179,
+                  "beginCol": 16,
+                  "endLine": 184,
+                  "endCol": 47,
+                  "offset": 9968,
+                  "length": 459
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 131,
+                  "beginCol": 11,
+                  "endLine": 132,
+                  "endCol": 80,
+                  "offset": 6895,
+                  "length": 81
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_006_To_3_From_3",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 187,
+                  "beginCol": 16,
+                  "endLine": 189,
+                  "endCol": 75,
+                  "offset": 10517,
+                  "length": 195
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 104,
+                  "beginCol": 16,
+                  "endLine": 105,
+                  "endCol": 22,
+                  "offset": 4442,
+                  "length": 99
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 137,
+                  "beginCol": 11,
+                  "endLine": 138,
+                  "endCol": 74,
+                  "offset": 7355,
+                  "length": 75
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 207,
+                  "beginCol": 3,
+                  "endLine": 210,
+                  "endCol": 3,
+                  "offset": 10130,
+                  "length": 89
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_006_To_3_From_2",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 190,
+                  "beginCol": 16,
+                  "endLine": 193,
+                  "endCol": 75,
+                  "offset": 10730,
+                  "length": 286
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 104,
+                  "beginCol": 16,
+                  "endLine": 105,
+                  "endCol": 22,
+                  "offset": 4442,
+                  "length": 99
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 141,
+                  "beginCol": 11,
+                  "endLine": 142,
+                  "endCol": 80,
+                  "offset": 7600,
+                  "length": 81
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 207,
+                  "beginCol": 3,
+                  "endLine": 210,
+                  "endCol": 3,
+                  "offset": 10130,
+                  "length": 89
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_006_To_3_From_1",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 194,
+                  "beginCol": 16,
+                  "endLine": 198,
+                  "endCol": 75,
+                  "offset": 11034,
+                  "length": 379
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 104,
+                  "beginCol": 16,
+                  "endLine": 105,
+                  "endCol": 22,
+                  "offset": 4442,
+                  "length": 99
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 147,
+                  "beginCol": 11,
+                  "endLine": 148,
+                  "endCol": 80,
+                  "offset": 7949,
+                  "length": 81
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 207,
+                  "beginCol": 3,
+                  "endLine": 210,
+                  "endCol": 3,
+                  "offset": 10130,
+                  "length": 89
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_006_To_3_From_0",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 199,
+                  "beginCol": 16,
+                  "endLine": 204,
+                  "endCol": 75,
+                  "offset": 11431,
+                  "length": 472
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 104,
+                  "beginCol": 16,
+                  "endLine": 105,
+                  "endCol": 22,
+                  "offset": 4442,
+                  "length": 99
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 154,
+                  "beginCol": 11,
+                  "endLine": 155,
+                  "endCol": 80,
+                  "offset": 8392,
+                  "length": 81
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: payloadOf",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 207,
+                  "beginCol": 3,
+                  "endLine": 210,
+                  "endCol": 3,
+                  "offset": 10130,
+                  "length": 89
+                }
+            }
+          ]
+        },
+        {
+          "type": "ComponentContractReport",
+          "id": "ROUTER_REQ_008_No_Candidate_To_3",
+          "kind": "Guarantee",
+          "meta": "General guarantee contract for StarRouter_Software::Router",
+          "slices": [
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 205,
+                  "beginCol": 16,
+                  "endLine": 210,
+                  "endCol": 47,
+                  "offset": 11921,
+                  "length": 459
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Subclause Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/StarRouter\/StarRouter_Software.sysml",
+                  "beginLine": 97,
+                  "beginCol": 16,
+                  "endLine": 99,
+                  "endCol": 70,
+                  "offset": 3970,
+                  "length": 198
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Verus",
+              "meta": "Verus realization of GUMBO general guarantees contract",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 162,
+                  "beginCol": 11,
+                  "endLine": 163,
+                  "endCol": 80,
+                  "offset": 8935,
+                  "length": 81
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked Verus Method: routesTo",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/crates\/router_router_thread\/src\/component\/router_router_thread_app.rs",
+                  "beginLine": 199,
+                  "beginCol": 3,
+                  "endLine": 205,
+                  "endCol": 3,
+                  "offset": 9975,
+                  "length": 150
+                }
+            }
+          ]
+        }
+       ]
+    }
+  ]
+}

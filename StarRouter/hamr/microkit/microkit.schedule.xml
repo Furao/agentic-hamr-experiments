@@ -1,0 +1,15 @@
+<!-- This file will not be overwritten if HAMR codegen is rerun -->
+
+<domain_schedule>
+  <domain name="domain_1" length="3000" /> <!-- pacer -->
+  <domain name="domain_2" length="5000" /> <!-- client_0_client_0_thread_MON -->
+  <domain name="domain_1" length="3000" /> <!-- pacer -->
+  <domain name="domain_3" length="5000" /> <!-- client_1_client_1_thread_MON -->
+  <domain name="domain_1" length="3000" /> <!-- pacer -->
+  <domain name="domain_4" length="5000" /> <!-- client_2_client_2_thread_MON -->
+  <domain name="domain_1" length="3000" /> <!-- pacer -->
+  <domain name="domain_5" length="5000" /> <!-- client_3_client_3_thread_MON -->
+  <domain name="domain_1" length="3000" /> <!-- pacer -->
+  <domain name="domain_6" length="5000" /> <!-- router_router_thread_MON -->
+  <domain name="domain_0" length="160000" /> <!-- padding -->
+</domain_schedule>
