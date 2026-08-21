@@ -1,0 +1,815 @@
+{
+  "schema_version": 2,
+  "session": {
+    "id": "01a02502-8ebb-7e40-aaf8-8f8352d46382",
+    "source_path": "/home/robertvanvossen/.codex/sessions/2026/08/21/rollout-2026-08-21T11-48-39-01a02502-8ebb-7e40-aaf8-8f8352d46382.jsonl",
+    "source_type": "codex-rollout-jsonl",
+    "cwd": "/home/robertvanvossen/dev/agentic-hamr-experiments/mavlink_01",
+    "git_branch": "main"
+  },
+  "harness": {
+    "name": "codex",
+    "version": "0.149.0",
+    "adapter_version": "2.0.0",
+    "source_format_version": "codex-rollout-jsonl-v2"
+  },
+  "scope": {
+    "primary_development_session_only": true,
+    "subagent_activity": "excluded",
+    "note": "Subagents are excluded until both harness adapters can include them consistently."
+  },
+  "span": {
+    "first": "2026-08-21T15:48:51.292000+00:00",
+    "last": "2026-08-21T19:41:44.780000+00:00",
+    "wall_clock_seconds": 13973,
+    "active_seconds": 7596,
+    "active_gap_seconds": 300
+  },
+  "models": {
+    "gpt-5.6-sol": {
+      "input": 1024456,
+      "output": 139358,
+      "cache_read": 43554048,
+      "cache_write": 0,
+      "reasoning_output": 26085
+    }
+  },
+  "counts": {
+    "user_turns": 45,
+    "assistant_messages": 121,
+    "tool_calls": 309,
+    "tool_results": 308,
+    "malformed_records": 0,
+    "compactions": 0
+  },
+  "cost_usd": {
+    "api_list_price_equivalent": {
+      "total": 31.080044,
+      "by_model": {
+        "gpt-5.6-sol": 31.080044
+      }
+    },
+    "actual": null,
+    "billing_basis": null,
+    "pricing_date": "2026-08-03",
+    "note": "API list-price equivalence is the cross-run comparison measure. Actual billing remains null unless a transcript supplies a trustworthy billed amount; subscription credits and rate-limit percentages are not converted to dollars."
+  },
+  "friction": {
+    "escalation_requests": [],
+    "dynamic_shell_commands": [
+      {
+        "call_id": "call_CnMROSibQzI7uNvvG7Swaejn",
+        "command": "pwd; printenv HAMR_AGENT_CONTEXT; rg --files -g '!*reports/*' -g '!../*' | sed -n '1,120p'",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_Z8f2Zch7MoTRfXmWpiiVih00",
+        "command": "sed -n '1,280p' /home/robertvanvossen/tools/hamr-agent-context/process/workflows/ChangePlan.md; sed -n '1,260p' /home/robertvanvossen/tools/hamr-agent-context/process/conventions.md; sed -n '1,220p' /home/robertvanvossen/tools/hamr-agent-co  …[+188 chars]",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_l3lolcPO3iGjP5gsOqoRWWKu",
+        "command": "sed -n '1,300p' /home/robertvanvossen/tools/hamr-agent-context/process/elicitations/ChangeScope.md; sed -n '1,360p' /home/robertvanvossen/tools/hamr-agent-context/doc/change-development.md; sed -n '1,360p' /home/robertvanvossen/tools/hamr-a  …[+40 chars]",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_iPOo53GgiiNW0ElXPg8AovDJ",
+        "command": "git rev-parse HEAD; git status --short; find action-requests -maxdepth 2 -type f -print | sort",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_pybAP8W9GtaxGe3R8NaWKuHP",
+        "command": "find . -path './.git' -prune -o -path './hamr/microkit/build' -prune -o -type f \\( -name '*.md' -o -name '*.sysml' -o -name '*.rs' -o -name 'Cargo.toml' -o -name '*.xml' \\) -print | sort; rg -n -i \"mavlink|rx.?firewall|tx.?firewall|lowlevel  …[+153 chars]",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_albOASrHff2OSzfaAdANLg4z",
+        "command": "sed -n '1,320p' requirements/manual_reqs.md; sed -n '1,360p' sysmlv2/open_platform/open_platform_Software.sysml; sed -n '1,280p' sysmlv2/open_platform/open_platform.sysml; sed -n '1,280p' sysmlv2/open_platform/Platform.sysml; sed -n '1,320p  …[+265 chars]",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_CBVn5EEIq3nnPz2NZM3IfxXS",
+        "command": "rg -n \"part def|part |connect |RawEthernetMessage|SizedEthernetMessage|EthernetFramesRx|domain\" sysmlv2/open_platform/open_platform_Software.sysml sysmlv2/open_platform/open_platform.sysml sysmlv2/open_platform/open_platform_Data_Model.sysm  …[+167 chars]",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_1xUSM8RRyscTksxfCYbkaC1b",
+        "command": "rg -n -A18 '^## Slices' /home/robertvanvossen/tools/hamr-agent-context/process/workflows/SysDevAll.md /home/robertvanvossen/tools/hamr-agent-context/process/workflows/SysPlanMod.md /home/robertvanvossen/tools/hamr-agent-context/process/work  …[+112 chars]",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_4RsaCJxSn03cyToZUYPyswju",
+        "command": "sed -n '1,340p' action-requests/CR-01-add-mavlink-firewall/change-plan.md; sed -n '1,120p' reports/workflow-status.md",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_lWR0gZs9jHSlVseIN8rx0d8c",
+        "command": "sed -n '1,260p' /home/robertvanvossen/tools/hamr-agent-context/.claude/skills/wf/SKILL.md; sed -n '1,300p' /home/robertvanvossen/tools/hamr-agent-context/process/workflows/ChangeExec.md; find action-requests -mindepth 1 -maxdepth 1 -type d  …[+64 chars]",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_pmAyCUXajyUYrijZys2Q1OXB",
+        "command": "git diff --name-status 12d8c412c97450f55b8fa6933714ee1d30c7ded8..386007afdfe825487db7fc38eadfd1b13933e585 -- .; git diff --stat 12d8c412c97450f55b8fa6933714ee1d30c7ded8..386007afdfe825487db7fc38eadfd1b13933e585 -- .; git status --short -- .  …[+105 chars]",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_aVUQv9VKXi6fdS2wQbJXCulK",
+        "command": "sed -n '1,300p' /home/robertvanvossen/tools/hamr-agent-context/process/workflows/SysPlanAndReq.md; for f in /home/robertvanvossen/tools/hamr-agent-context/process/elicitations/SystemConcept.md /home/robertvanvossen/tools/hamr-agent-context/  …[+71 chars]",
+        "markers": [
+          "variable_expansion",
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_5gznixMWjN5heMMZdH8Z19tF",
+        "command": "sed -n '1,100p' sysmlv2/open_platform/open_platform_Data_Model.sysml; sed -n '1,120p' hamr/microkit/crates/data/src/open_platform_Data_Model/RawEthernetMessage.rs; rg -n \"Period|Compute_Execution_Time|Stack_Size\" sysmlv2/open_platform/open_  …[+23 chars]",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_y0s0U1RDIPoSeNNh6FPr60ZJ",
+        "command": "sed -n '1,360p' /home/robertvanvossen/tools/hamr-agent-context/doc/conops-template.md; sed -n '1,320p' /home/robertvanvossen/tools/hamr-agent-context/examples/HAMR-SysMLv2-Rust-seL4-P-EDP-SNG-Example/requirements/requirements.md; sed -n '1,  …[+141 chars]",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_TFgOfkjrsBFXPbaJklZyhPoa",
+        "command": "sed -n '1,220p' /home/robertvanvossen/tools/hamr-agent-context/.claude/skills/sysmodeling/SKILL.md; sed -n '1,320p' /home/robertvanvossen/tools/hamr-agent-context/process/workflows/SysModeling.md",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_iZYWAd9T25KIQcNJvJUWTHqo",
+        "command": "sed -n '1,260p' /home/robertvanvossen/tools/hamr-agent-context/doc/sysmlv2-aadl-concepts.md; sed -n '1,320p' /home/robertvanvossen/tools/hamr-agent-context/doc/sysmlv2-gumbo-quick-reference.md; sed -n '1,320p' /home/robertvanvossen/tools/ha  …[+141 chars]",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_9hmHilQju3iQ9JFT7fWwU8N3",
+        "command": "sed -n '1,260p' sysmlv2/open_platform/open_platform_Properties.sysml; sed -n '1,260p' sysmlv2/open_platform/open_platform.sysml; sed -n '160,240p' sysmlv2/open_platform/open_platform_Software.sysml; sed -n '1,80p' sysmlv2/open_platform/open  …[+26 chars]",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_6guM46kun93ARr62aQ9OipcZ",
+        "command": "printenv SIREUM_HOME; \"$SIREUM_HOME/bin/sireum\" hamr sysml tipe --sourcepath ../aadl-lib:. open_platform.sysml",
+        "markers": [
+          "variable_expansion",
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_TfzHTDdTUKm4QlwmUIPAgxNB",
+        "command": "sed -n '1,220p' /home/robertvanvossen/tools/hamr-agent-context/.claude/skills/compgumbospec/SKILL.md; sed -n '1,340p' /home/robertvanvossen/tools/hamr-agent-context/process/workflows/CompGUMBOSpec.md",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_Z7BC89yJaykszCJ2Qwh1YQFc",
+        "command": "sed -n '1,360p' /home/robertvanvossen/.agents/skills/audit-gumbo-contracts/SKILL.md; sed -n '1,420p' sysmlv2/open_platform/GumboLib.sysml",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_EAEsPEc0wfjbsaoXRLTcU74p",
+        "command": "sed -n '1,420p' /home/robertvanvossen/.agents/skills/audit-gumbo-contracts/anti-patterns.md; sed -n '1,300p' /home/robertvanvossen/.agents/skills/audit-gumbo-contracts/report-template.md",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_iLeZ8DiDuNDDv0jL3UvCyqqk",
+        "command": "nl -ba sysmlv2/open_platform/open_platform_Software.sysml | sed -n '20,150p'",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_ta8TWWDPKHMvcl1lUe762p0L",
+        "command": "rg -n -A28 -B4 \"-> all|-> exists|all \\{\" /home/robertvanvossen/tools/hamr-agent-context/doc/sysmlv2-gumbo-quick-reference.md /home/robertvanvossen/tools/hamr-agent-context/examples --glob '*.sysml' | head -160",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_DNjNWUv3ed0hiN0Y4RIxDdqW",
+        "command": "rg -n -A20 -B4 -- \"-> all|-> exists|all \\\\{\" /home/robertvanvossen/tools/hamr-agent-context/doc/sysmlv2-gumbo-quick-reference.md /home/robertvanvossen/tools/hamr-agent-context/examples --glob '*.sysml' | head -180",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_5A6STwyplo8ykEqb7nWLY1yt",
+        "command": "\"$SIREUM_HOME/bin/sireum\" hamr sysml tipe --sourcepath ../aadl-lib:. open_platform.sysml",
+        "markers": [
+          "variable_expansion"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_wSUIPnTLwjK6uxVtAAqanbyU",
+        "command": "\"$SIREUM_HOME/bin/sireum\" hamr sysml tipe --sourcepath ../aadl-lib:. open_platform.sysml",
+        "markers": [
+          "variable_expansion"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_2qobiqupWy7DJIZrvjsoYBJ4",
+        "command": "nl -ba sysmlv2/open_platform/open_platform_Software.sysml | sed -n '20,150p'; nl -ba sysmlv2/open_platform/GumboLib.sysml | sed -n '150,270p'",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_4Chz1qxzM2t2UHJzXXS2fjB4",
+        "command": "\"$SIREUM_HOME/bin/sireum\" hamr sysml tipe --sourcepath ../aadl-lib:. open_platform.sysml",
+        "markers": [
+          "variable_expansion"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_3kaYKXgH3mxVu03C0eJz03oq",
+        "command": "\"$SIREUM_HOME/bin/sireum\" hamr sysml tipe --sourcepath ../aadl-lib:. open_platform.sysml",
+        "markers": [
+          "variable_expansion"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_ROHnEL3eqmt1yZVFwdmItNwo",
+        "command": "\"$SIREUM_HOME/bin/sireum\" hamr sysml tipe --sourcepath ../aadl-lib:. open_platform.sysml",
+        "markers": [
+          "variable_expansion"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_93XHtYNlMPxUpNvsleeI0arD",
+        "command": "\"$SIREUM_HOME/bin/sireum\" hamr sysml tipe --sourcepath ../aadl-lib:. open_platform.sysml",
+        "markers": [
+          "variable_expansion"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_mlcpdifDDuffIUjYZKk1qBwM",
+        "command": "nl -ba sysmlv2/open_platform/open_platform_Software.sysml | sed -n '105,225p'; nl -ba sysmlv2/open_platform/GumboLib.sysml | sed -n '185,290p'",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_Ork9mDq2X2nEivjE7CjkvrmD",
+        "command": "sed -n '1,220p' /home/robertvanvossen/tools/hamr-agent-context/.claude/skills/sysgumbointegrationcheck/SKILL.md; sed -n '1,340p' /home/robertvanvossen/tools/hamr-agent-context/process/workflows/SysGUMBOIntegrationCheck.md",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_7DqOwcc9K6aTOjrHASFkP3l0",
+        "command": "\"$SIREUM_HOME/bin/sireum\" hamr sysml tipe --sourcepath ../aadl-lib:. open_platform.sysml",
+        "markers": [
+          "variable_expansion"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_AKGOF6sEYhquShsAGNnIhKwO",
+        "command": "\"$SIREUM_HOME/bin/sireum\" hamr sysml logika --sourcepath sysmlv2/aadl-lib:sysmlv2/open_platform sysmlv2/open_platform/open_platform.sysml",
+        "markers": [
+          "variable_expansion"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_hmaxBCEW0bcstpcGf3VdOJgj",
+        "command": "nl -ba sysmlv2/open_platform/GumboLib.sysml | sed -n '140,160p'; find . -maxdepth 1 -type f -name '*.json' -print | sort | sed -n '1,80p'; find integration_constraints -type f -maxdepth 2 -print | wc -l",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_VPF4CWOrP2TXih4OrX4z06K8",
+        "command": "\"$SIREUM_HOME/bin/sireum\" hamr sysml tipe --sourcepath ../aadl-lib:. open_platform.sysml",
+        "markers": [
+          "variable_expansion"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_AWnIOk0XPyX8zdlU2Idk9cCI",
+        "command": "\"$SIREUM_HOME/bin/sireum\" hamr sysml logika --sourcepath sysmlv2/aadl-lib:sysmlv2/open_platform sysmlv2/open_platform/open_platform.sysml",
+        "markers": [
+          "variable_expansion"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_T34pDIA7nrBxA8vHenHeBzIZ",
+        "command": "find integration_constraints -maxdepth 2 -type f -print | sort | sed -n '1,100p'; find . -maxdepth 1 -type f \\( -name '*.json' -o -name '.claude.out' \\) -print | sort",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_4Ce1QJOjCIuIHD0fs3DUUW1i",
+        "command": "find . -type d -name integration_constraints -print; find . -type f -name '*integration*json' -print | sed -n '1,100p'; git status --short -- .",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_RHlDCucHlonpDgAt5ddfKHns",
+        "command": "sed -n '1,220p' /home/robertvanvossen/tools/hamr-agent-context/.claude/skills/codegen/SKILL.md; sed -n '1,340p' /home/robertvanvossen/tools/hamr-agent-context/process/workflows/CodeGen.md",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_LXbGioZbIiOM0NBQKtaGMy1U",
+        "command": "sed -n '1,320p' /home/robertvanvossen/tools/hamr-agent-context/process/elicitations/CodegenConfig.md; if test -f hamr/microkit/reporting/codegen_report_sysml.json; then sed -n '1,240p' hamr/microkit/reporting/codegen_report_sysml.json; fi;  …[+30 chars]",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_xQrFk7a7CQfiZTDrpzdoKnIQ",
+        "command": "\"$SIREUM_HOME/bin/sireum\" hamr sysml codegen --sourcepath ../aadl-lib:. --platform Microkit --output-dir ../../hamr --workspace-root-dir ../.. open_platform.sysml",
+        "markers": [
+          "variable_expansion"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_0QxmBu7ur9x2b8Hy0mdLMfTr",
+        "command": "nl -ba sysmlv2/open_platform/open_platform.sysml | sed -n '210,290p'; nl -ba sysmlv2/open_platform/Platform.sysml | sed -n '1,220p'; rg -n \"MOCK|ZCU102|system-name|systemName|aadlRoot\" hamr/microkit/reporting hamr/microkit --glob '*.json' -  …[+80 chars]",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_dGGXRTffcFycIGPIIdEfCXin",
+        "command": "\"$SIREUM_HOME/bin/sireum\" hamr sysml codegen --sourcepath ../aadl-lib:. --platform Microkit --output-dir ../../hamr --workspace-root-dir ../.. --line 13 Platform.sysml",
+        "markers": [
+          "variable_expansion"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_3vuh7U0AJ6iZ5wkUI14IHFr5",
+        "command": "rg -n -A24 -B12 \"MavlinkFirewall|BEGIN CONTENT MARKER\" hamr/microkit/microkit.system_fixme hamr/microkit/microkit.system | sed -n '1,320p'; git status --short -- hamr/microkit | sed -n '1,240p'",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_TblQ0kU4KPfBEVBW2uqjJpWT",
+        "command": "\"$SIREUM_HOME/bin/sireum\" hamr sysml codegen --sourcepath ../aadl-lib:. --platform Microkit --output-dir ../../hamr --workspace-root-dir ../.. --line 13 Platform.sysml",
+        "markers": [
+          "variable_expansion"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_UIHgc0ZYBV2TEL90Ea36QC79",
+        "command": "git status --short -- . | sed -n '1,320p'; find hamr/microkit/reporting hamr/microkit/attestation -maxdepth 2 -type f -print 2>/dev/null | sort; rg -n -A3 -B2 \"MavlinkFirewall_MavlinkFirewall(_MON)? -->|BEGIN CONTENT MARKER seL4_Mavlink\" ha  …[+147 chars]",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_2uph8lW7mLdiKmDq9kbhUyXM",
+        "command": "sed -n '1,260p' hamr/microkit/reporting/codegen_report_sysml.json; rg -n \"MavlinkFirewall|HeaderPayloadPair|error|warning\" hamr/microkit/reporting/codegen_report_sysml.json hamr/microkit/system.mk hamr/microkit/microkit.dot | sed -n '1,240p  …[+1 chars]",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_wRSUiJJkthlDWLWvPe8G7Hy5",
+        "command": "sed -n '1,220p' /home/robertvanvossen/tools/hamr-agent-context/.claude/skills/sysscheddef/SKILL.md; sed -n '1,340p' /home/robertvanvossen/tools/hamr-agent-context/process/workflows/SysSchedDef.md",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_RRfFJmJK2184uKwy12NQb3zj",
+        "command": "sed -n '1,220p' /home/robertvanvossen/tools/hamr-agent-context/.claude/skills/sysgumbosysspeccheck/SKILL.md; sed -n '1,380p' /home/robertvanvossen/tools/hamr-agent-context/process/workflows/SysGUMBOSysSpecCheck.md",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      },
+      {
+        "call_id": "call_AOGixGhh3AaFaTtD6b5tefxy",
+        "command": "sed -n '1,520p' /home/robertvanvossen/tools/hamr-agent-context/doc/gumbo-system-properties.md; sed -n '1,360p' /home/robertvanvossen/tools/hamr-agent-context/doc/gumbo-system-property-vcs.md",
+        "markers": [
+          "compound_command"
+        ],
+        "classification": "heuristic_prompt_candidate"
+      }
+    ],
+    "sandbox_failures": [],
+    "observed_policy_settings": [
+      {
+        "approval_policy": "on-request",
+        "sandbox_policy": {
+          "type": "workspace-write",
+          "writable_roots": [
+            "/home/robertvanvossen/tools/hamr-agent-context"
+          ],
+          "network_access": false,
+          "exclude_tmpdir_env_var": false,
+          "exclude_slash_tmp": false
+        },
+        "collaboration_mode": "default"
+      }
+    ],
+    "observable_approval_outcomes": [],
+    "parser_coverage_warnings": [
+      "call_Uh8DTHLzseJc0Z1K71OPM36S: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_Uh8DTHLzseJc0Z1K71OPM36S could not be decoded; nested shell coverage is incomplete",
+      "call_lbE8pR3z37OyeQKW3ZPccoAA: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_lbE8pR3z37OyeQKW3ZPccoAA could not be decoded; nested shell coverage is incomplete",
+      "call_NKMsRgq4BgExblrta9duUnso: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_NKMsRgq4BgExblrta9duUnso could not be decoded; nested shell coverage is incomplete",
+      "call_fiFHDmthGPfWPfby0l2pDsGk: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_fiFHDmthGPfWPfby0l2pDsGk could not be decoded; nested shell coverage is incomplete",
+      "call_wG5SGt0lQGAy9LzRSd8i2vXl: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_wG5SGt0lQGAy9LzRSd8i2vXl could not be decoded; nested shell coverage is incomplete",
+      "call_cgSng6phokpoKciXlepC8AGT: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_cgSng6phokpoKciXlepC8AGT could not be decoded; nested shell coverage is incomplete",
+      "call_n2avDiivx8N0WLzMIgsiHRPb: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_n2avDiivx8N0WLzMIgsiHRPb could not be decoded; nested shell coverage is incomplete",
+      "call_KQM3VDbwkTwDiLfnpyHsqxHn: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_KQM3VDbwkTwDiLfnpyHsqxHn could not be decoded; nested shell coverage is incomplete",
+      "call_1wXY1gQPYCDkbtZ4iqjP7bcI: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_1wXY1gQPYCDkbtZ4iqjP7bcI could not be decoded; nested shell coverage is incomplete",
+      "call_gGjbnPba6NeepIuCJ1BNuVYf: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_gGjbnPba6NeepIuCJ1BNuVYf could not be decoded; nested shell coverage is incomplete",
+      "call_2GBuy1KpEnTTJujQt8hCe079: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_2GBuy1KpEnTTJujQt8hCe079 could not be decoded; nested shell coverage is incomplete",
+      "call_nLYOKuMf31Pr2TYc8KEK017P: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_nLYOKuMf31Pr2TYc8KEK017P could not be decoded; nested shell coverage is incomplete",
+      "call_aDHPPIjNnu7KVzpCTKE6rNDA: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_aDHPPIjNnu7KVzpCTKE6rNDA could not be decoded; nested shell coverage is incomplete",
+      "call_o3WduwQ87Z42WV8tEM770IEU: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_o3WduwQ87Z42WV8tEM770IEU could not be decoded; nested shell coverage is incomplete",
+      "call_yYvcNsWuZ1i3Oc4Wc659bSjh: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_yYvcNsWuZ1i3Oc4Wc659bSjh could not be decoded; nested shell coverage is incomplete",
+      "call_CmbODjYGtkL5L6afxOL5H8EI: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_CmbODjYGtkL5L6afxOL5H8EI could not be decoded; nested shell coverage is incomplete",
+      "call_SRTEhkw8WfuH5lqvwOHHjTHC: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_SRTEhkw8WfuH5lqvwOHHjTHC could not be decoded; nested shell coverage is incomplete",
+      "call_PSpZN2ouUuQIFCb5Wf0c2nZl: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_PSpZN2ouUuQIFCb5Wf0c2nZl could not be decoded; nested shell coverage is incomplete",
+      "call_9rfO7orAkn4RW80pLfMpWHgo: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_9rfO7orAkn4RW80pLfMpWHgo could not be decoded; nested shell coverage is incomplete",
+      "call_weo4mIHaWkfLP60W5Bdlesvi: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_weo4mIHaWkfLP60W5Bdlesvi could not be decoded; nested shell coverage is incomplete",
+      "call_As8kesOTPwkYUvYYbGCsQKGU: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_As8kesOTPwkYUvYYbGCsQKGU could not be decoded; nested shell coverage is incomplete",
+      "call_LMUKYVIIly1HQC9in8o6bcVM: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_LMUKYVIIly1HQC9in8o6bcVM could not be decoded; nested shell coverage is incomplete",
+      "call_XSeQuuL91FMU5onTnpEMV7Bf: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_XSeQuuL91FMU5onTnpEMV7Bf could not be decoded; nested shell coverage is incomplete",
+      "call_gPStkvguVpsDWd5QbG6yKdw6: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_gPStkvguVpsDWd5QbG6yKdw6 could not be decoded; nested shell coverage is incomplete",
+      "call_1CKnjurPeIz4K6EIMcn6lJ6f: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_1CKnjurPeIz4K6EIMcn6lJ6f could not be decoded; nested shell coverage is incomplete",
+      "call_hMi5yFFZl7zl1jvbNvaOJaRa: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_hMi5yFFZl7zl1jvbNvaOJaRa could not be decoded; nested shell coverage is incomplete",
+      "call_Vh7XbNib2RfYtLg0tDU7BI3f: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_Vh7XbNib2RfYtLg0tDU7BI3f could not be decoded; nested shell coverage is incomplete",
+      "call_IySlXhI1Jjdp0Sc3rFMGOGL7: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_IySlXhI1Jjdp0Sc3rFMGOGL7 could not be decoded; nested shell coverage is incomplete",
+      "call_NjkdPLRLbVv2tpoADrzpX4Ca: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_NjkdPLRLbVv2tpoADrzpX4Ca could not be decoded; nested shell coverage is incomplete",
+      "call_BWuWWO35Q6T9egGvh4R8hquD: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_BWuWWO35Q6T9egGvh4R8hquD could not be decoded; nested shell coverage is incomplete",
+      "call_4vAwYadHuxZt1NZ91Kux1SjC: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_4vAwYadHuxZt1NZ91Kux1SjC could not be decoded; nested shell coverage is incomplete",
+      "call_0XrrPifdXG4s73KT0RBFk60O: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_0XrrPifdXG4s73KT0RBFk60O could not be decoded; nested shell coverage is incomplete",
+      "call_S0N4bXUNhRRfglQNiMDoOw91: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_S0N4bXUNhRRfglQNiMDoOw91 could not be decoded; nested shell coverage is incomplete",
+      "call_cQgX9N7TDdRDSTVbSgzhbNxY: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_cQgX9N7TDdRDSTVbSgzhbNxY could not be decoded; nested shell coverage is incomplete",
+      "call_8uGvTJHDW4kwjHt0Ad6EiRG5: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_8uGvTJHDW4kwjHt0Ad6EiRG5 could not be decoded; nested shell coverage is incomplete",
+      "call_MKnVbfpeIZlcuQe5LVpr9tQu: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_MKnVbfpeIZlcuQe5LVpr9tQu could not be decoded; nested shell coverage is incomplete",
+      "call_rq5IO3Z8x2BSSILcEdk68DcP: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_rq5IO3Z8x2BSSILcEdk68DcP could not be decoded; nested shell coverage is incomplete",
+      "call_twu0K43dWkhbVOOjvBOfkFgE: tools.exec_command arguments were not a JSON literal",
+      "call_twu0K43dWkhbVOOjvBOfkFgE: tools.exec_command arguments were not a JSON literal",
+      "call_twu0K43dWkhbVOOjvBOfkFgE: tools.exec_command arguments were not a JSON literal",
+      "call_twu0K43dWkhbVOOjvBOfkFgE: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_twu0K43dWkhbVOOjvBOfkFgE could not be decoded; nested shell coverage is incomplete",
+      "call_Da127FnjtbqriQ7PJuoEkKGF: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_Da127FnjtbqriQ7PJuoEkKGF could not be decoded; nested shell coverage is incomplete",
+      "call_nKkvfdsxwmpwdWjxD2LC4vuC: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_nKkvfdsxwmpwdWjxD2LC4vuC could not be decoded; nested shell coverage is incomplete",
+      "call_KXYAVSIEEqFUWf3FI173va2E: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_KXYAVSIEEqFUWf3FI173va2E could not be decoded; nested shell coverage is incomplete",
+      "call_1AaTraIeCCDjJ9HAidgNNjDv: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_1AaTraIeCCDjJ9HAidgNNjDv could not be decoded; nested shell coverage is incomplete",
+      "call_gita75aGeAJ1vM2vsGgEHqU7: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_gita75aGeAJ1vM2vsGgEHqU7 could not be decoded; nested shell coverage is incomplete",
+      "call_a4IJmA1JPnox0ztcY6GMXYvh: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_a4IJmA1JPnox0ztcY6GMXYvh could not be decoded; nested shell coverage is incomplete",
+      "call_efAzMDVwux3iZZRkm85ruKo8: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_efAzMDVwux3iZZRkm85ruKo8 could not be decoded; nested shell coverage is incomplete",
+      "call_nLcw7xCjx5t7lfKqCy3itFXK: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_nLcw7xCjx5t7lfKqCy3itFXK could not be decoded; nested shell coverage is incomplete",
+      "call_3s7Si9P8JXRLCfmQSynPJnEV: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_3s7Si9P8JXRLCfmQSynPJnEV could not be decoded; nested shell coverage is incomplete",
+      "call_iGzyZOaW0S9WNYbFY132PX3Q: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_iGzyZOaW0S9WNYbFY132PX3Q could not be decoded; nested shell coverage is incomplete",
+      "call_SyQGAD6vADy1jDGQvelqfXFS: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_SyQGAD6vADy1jDGQvelqfXFS could not be decoded; nested shell coverage is incomplete",
+      "call_8WW5LKCPyZEfpWow8jY1iozz: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_8WW5LKCPyZEfpWow8jY1iozz could not be decoded; nested shell coverage is incomplete",
+      "call_Z23R9o9h8FYUIlvpsD7kf6bR: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_Z23R9o9h8FYUIlvpsD7kf6bR could not be decoded; nested shell coverage is incomplete",
+      "call_0inCU4Xq8YcukAUzxa7h4fn4: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_0inCU4Xq8YcukAUzxa7h4fn4 could not be decoded; nested shell coverage is incomplete",
+      "call_skPqRwyDG2adjVsBtPE6bo4d: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_skPqRwyDG2adjVsBtPE6bo4d could not be decoded; nested shell coverage is incomplete",
+      "call_oWHoQO4UMIZ5jJexbajl2bm7: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_oWHoQO4UMIZ5jJexbajl2bm7 could not be decoded; nested shell coverage is incomplete",
+      "call_U7P8Gw9Kkn0M2Uj1dUYi8TEW: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_U7P8Gw9Kkn0M2Uj1dUYi8TEW could not be decoded; nested shell coverage is incomplete",
+      "call_6xYw8vT1XyvvQSu1HkMjz6pu: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_6xYw8vT1XyvvQSu1HkMjz6pu could not be decoded; nested shell coverage is incomplete",
+      "call_nqJ5k3tqGnhfPAUHki0QckOl: tools.exec_command arguments were not a JSON literal",
+      "call_nqJ5k3tqGnhfPAUHki0QckOl: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_nqJ5k3tqGnhfPAUHki0QckOl could not be decoded; nested shell coverage is incomplete",
+      "call_Blum1cOGbI3M454XBLDl33dg: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_Blum1cOGbI3M454XBLDl33dg could not be decoded; nested shell coverage is incomplete",
+      "call_KFRXKdJPT8k7nK76sB1lqjpX: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_KFRXKdJPT8k7nK76sB1lqjpX could not be decoded; nested shell coverage is incomplete",
+      "call_exnyer9nVLquafsxfIQKK6A6: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_exnyer9nVLquafsxfIQKK6A6 could not be decoded; nested shell coverage is incomplete",
+      "call_d0c6nHylux3Ye5k6lKYf0SdI: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_d0c6nHylux3Ye5k6lKYf0SdI could not be decoded; nested shell coverage is incomplete",
+      "call_ksYtWiQwAPYFTP0EMVQbCu3s: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_ksYtWiQwAPYFTP0EMVQbCu3s could not be decoded; nested shell coverage is incomplete",
+      "call_EM5n5nMHpBKEAvvTgxMgQOpu: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_EM5n5nMHpBKEAvvTgxMgQOpu could not be decoded; nested shell coverage is incomplete",
+      "call_RNSjIoIn9BPz3hEzmPcQW6oi: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_RNSjIoIn9BPz3hEzmPcQW6oi could not be decoded; nested shell coverage is incomplete",
+      "call_ldROQAT7gzmgRnoreuEueIvx: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_ldROQAT7gzmgRnoreuEueIvx could not be decoded; nested shell coverage is incomplete",
+      "call_jEiTuNwAa77zE5MeJj6xrsFA: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_jEiTuNwAa77zE5MeJj6xrsFA could not be decoded; nested shell coverage is incomplete",
+      "call_wmSLbhS1XbZcppKpsQs1gtS0: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_wmSLbhS1XbZcppKpsQs1gtS0 could not be decoded; nested shell coverage is incomplete",
+      "call_EQlUAJBTiio8Ojn0aJ3UL5Ak: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_EQlUAJBTiio8Ojn0aJ3UL5Ak could not be decoded; nested shell coverage is incomplete",
+      "call_qHhSjodaq9zKdXeyl8aEclhG: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_qHhSjodaq9zKdXeyl8aEclhG could not be decoded; nested shell coverage is incomplete",
+      "call_i6aPExALNEKsS0ef4vIAfDwg: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_i6aPExALNEKsS0ef4vIAfDwg could not be decoded; nested shell coverage is incomplete",
+      "call_iWsLuyPR0xTaxO12RT4y9Dz7: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_iWsLuyPR0xTaxO12RT4y9Dz7 could not be decoded; nested shell coverage is incomplete",
+      "call_zh5sEBmpbwzsnD4vVXZTtuhb: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_zh5sEBmpbwzsnD4vVXZTtuhb could not be decoded; nested shell coverage is incomplete",
+      "call_AVsAk73s1WY5EgRdukv4DFwL: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_AVsAk73s1WY5EgRdukv4DFwL could not be decoded; nested shell coverage is incomplete",
+      "call_Qd4y2r4D0XSXZEw43KjaMelQ: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_Qd4y2r4D0XSXZEw43KjaMelQ could not be decoded; nested shell coverage is incomplete",
+      "call_40T36UAbojhQE4rYrkWl0KlQ: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_40T36UAbojhQE4rYrkWl0KlQ could not be decoded; nested shell coverage is incomplete",
+      "call_fJfu9zpXl0hpayOC5yvTHujq: tools.exec_command arguments were not a JSON literal",
+      "call_fJfu9zpXl0hpayOC5yvTHujq: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_fJfu9zpXl0hpayOC5yvTHujq could not be decoded; nested shell coverage is incomplete",
+      "call_kkgPoqym8uYHe5IZIJlhspli: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_kkgPoqym8uYHe5IZIJlhspli could not be decoded; nested shell coverage is incomplete",
+      "call_eJsR7FfOcakD0ICLvgOydhN7: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_eJsR7FfOcakD0ICLvgOydhN7 could not be decoded; nested shell coverage is incomplete",
+      "call_ecku05x0QKV9zG7B2LZnW5dG: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_ecku05x0QKV9zG7B2LZnW5dG could not be decoded; nested shell coverage is incomplete",
+      "call_n2VCFyfNa6MbeW79SxatzQjB: tools.exec_command arguments were not a JSON literal",
+      "call_n2VCFyfNa6MbeW79SxatzQjB: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_n2VCFyfNa6MbeW79SxatzQjB could not be decoded; nested shell coverage is incomplete",
+      "call_BuPNNmijGGDOvhDYim0HmqLE: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_BuPNNmijGGDOvhDYim0HmqLE could not be decoded; nested shell coverage is incomplete",
+      "call_TyLyC4xS3q9ENubEaJDqWPjP: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_TyLyC4xS3q9ENubEaJDqWPjP could not be decoded; nested shell coverage is incomplete",
+      "call_CI7zlbfjryBosqbUdSI2szVi: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_CI7zlbfjryBosqbUdSI2szVi could not be decoded; nested shell coverage is incomplete",
+      "call_u6oGaC0oH1N5nfSZ9LQDKo7V: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_u6oGaC0oH1N5nfSZ9LQDKo7V could not be decoded; nested shell coverage is incomplete",
+      "call_PYWYdpsM5EShrrT9X7devj3A: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_PYWYdpsM5EShrrT9X7devj3A could not be decoded; nested shell coverage is incomplete",
+      "call_gFDXRR0gnOwbscFwXfu3iuTy: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_gFDXRR0gnOwbscFwXfu3iuTy could not be decoded; nested shell coverage is incomplete",
+      "call_hMPH52hH7rYbHdwahEpJ9XXe: tools.exec_command arguments were not a JSON literal",
+      "call_hMPH52hH7rYbHdwahEpJ9XXe: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_hMPH52hH7rYbHdwahEpJ9XXe could not be decoded; nested shell coverage is incomplete",
+      "call_Q1sBywh5YkHOAdeqeD1I7p0n: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_Q1sBywh5YkHOAdeqeD1I7p0n could not be decoded; nested shell coverage is incomplete",
+      "call_NlBhwCySnrCfOJ4T3J84odu3: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_NlBhwCySnrCfOJ4T3J84odu3 could not be decoded; nested shell coverage is incomplete",
+      "call_NL0dPz5cd90F9OrqCa1WAeh2: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_NL0dPz5cd90F9OrqCa1WAeh2 could not be decoded; nested shell coverage is incomplete",
+      "call_YvvneVFsIvEAUQBxqJCalG4K: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_YvvneVFsIvEAUQBxqJCalG4K could not be decoded; nested shell coverage is incomplete",
+      "call_WDarJ7F4C0jhU5yBOKwfmwjk: tools.exec_command arguments were not a JSON literal",
+      "call_WDarJ7F4C0jhU5yBOKwfmwjk: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_WDarJ7F4C0jhU5yBOKwfmwjk could not be decoded; nested shell coverage is incomplete",
+      "call_aMQmt7npQtHvyfPWnyMuPHdG: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_aMQmt7npQtHvyfPWnyMuPHdG could not be decoded; nested shell coverage is incomplete",
+      "call_pUOaHGnEaV2NI3nPFPNQ6c76: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_pUOaHGnEaV2NI3nPFPNQ6c76 could not be decoded; nested shell coverage is incomplete",
+      "call_z3qZqignof68j4S5Y1yWuuBd: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_z3qZqignof68j4S5Y1yWuuBd could not be decoded; nested shell coverage is incomplete",
+      "call_7tQx6lPgPE9u2omzZzERoPph: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_7tQx6lPgPE9u2omzZzERoPph could not be decoded; nested shell coverage is incomplete",
+      "call_sE2peKMtI9QxvOn6FbG9xwUK: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_sE2peKMtI9QxvOn6FbG9xwUK could not be decoded; nested shell coverage is incomplete",
+      "call_hfHGxmwXYpXD8agRJX4MUUUg: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_hfHGxmwXYpXD8agRJX4MUUUg could not be decoded; nested shell coverage is incomplete",
+      "call_7bY83MGRtFewKd9oEZSGmZZC: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_7bY83MGRtFewKd9oEZSGmZZC could not be decoded; nested shell coverage is incomplete",
+      "call_lnkhqNnDUpsbhzhfn90y65l3: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_lnkhqNnDUpsbhzhfn90y65l3 could not be decoded; nested shell coverage is incomplete",
+      "call_aSufBvUfzQpIOoUfDwG6UCSJ: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_aSufBvUfzQpIOoUfDwG6UCSJ could not be decoded; nested shell coverage is incomplete",
+      "call_PzzXlSGKVWlHGY4cwYgHIgd4: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_PzzXlSGKVWlHGY4cwYgHIgd4 could not be decoded; nested shell coverage is incomplete",
+      "call_harEi9nmsF8Um3oBfuuTqM7S: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_harEi9nmsF8Um3oBfuuTqM7S could not be decoded; nested shell coverage is incomplete",
+      "call_DXzNHt2JBWrG7MQnB7vv01ZB: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_DXzNHt2JBWrG7MQnB7vv01ZB could not be decoded; nested shell coverage is incomplete",
+      "call_gAhIDOsVS9nvjI4ec83ZHVDa: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_gAhIDOsVS9nvjI4ec83ZHVDa could not be decoded; nested shell coverage is incomplete",
+      "call_3KoXfDlAfoMTu2vVvwExGWIh: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_3KoXfDlAfoMTu2vVvwExGWIh could not be decoded; nested shell coverage is incomplete",
+      "call_XdeOgtaAbpV6HJXDA5XscYop: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_XdeOgtaAbpV6HJXDA5XscYop could not be decoded; nested shell coverage is incomplete",
+      "call_gKQLTNB7e7TRD59pNXVzs1oC: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_gKQLTNB7e7TRD59pNXVzs1oC could not be decoded; nested shell coverage is incomplete",
+      "call_ODzwy9Wenf0ds75cXSyvjJJK: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_ODzwy9Wenf0ds75cXSyvjJJK could not be decoded; nested shell coverage is incomplete",
+      "call_Ko8kRJhEUGKRz4X1vI24SxVi: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_Ko8kRJhEUGKRz4X1vI24SxVi could not be decoded; nested shell coverage is incomplete",
+      "call_mTXyaGhjDzb5EDUrEOVZK47r: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_mTXyaGhjDzb5EDUrEOVZK47r could not be decoded; nested shell coverage is incomplete",
+      "call_pscEjrUkfCwAQolzan1IF5Pn: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_pscEjrUkfCwAQolzan1IF5Pn could not be decoded; nested shell coverage is incomplete",
+      "call_PZFUHu2vTCljhIwwBRdIBIOs: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_PZFUHu2vTCljhIwwBRdIBIOs could not be decoded; nested shell coverage is incomplete",
+      "call_eZUwBwv28nP7XGB2pztp9yym: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_eZUwBwv28nP7XGB2pztp9yym could not be decoded; nested shell coverage is incomplete",
+      "call_iXqPJZBFNv5naXiYSGDxsEHB: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_iXqPJZBFNv5naXiYSGDxsEHB could not be decoded; nested shell coverage is incomplete",
+      "call_TUFWG3X5SWOCKjRmMs41cOMQ: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_TUFWG3X5SWOCKjRmMs41cOMQ could not be decoded; nested shell coverage is incomplete",
+      "call_UVRzwvaIuhoejwj0pb4O74cT: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_UVRzwvaIuhoejwj0pb4O74cT could not be decoded; nested shell coverage is incomplete",
+      "call_fN0RQMLuQFhuVnENApyPTVen: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_fN0RQMLuQFhuVnENApyPTVen could not be decoded; nested shell coverage is incomplete",
+      "call_dcCbtsPE4V9drBqiXsKljeWb: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_dcCbtsPE4V9drBqiXsKljeWb could not be decoded; nested shell coverage is incomplete",
+      "call_tId4hy1mZoQKtTLU1Jkvkya4: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_tId4hy1mZoQKtTLU1Jkvkya4 could not be decoded; nested shell coverage is incomplete",
+      "call_iN0cJ3AvDY9h0iD8ca7YOWH3: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_iN0cJ3AvDY9h0iD8ca7YOWH3 could not be decoded; nested shell coverage is incomplete",
+      "call_5zPS80rw8CFmvPJDJzpLSY9L: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_5zPS80rw8CFmvPJDJzpLSY9L could not be decoded; nested shell coverage is incomplete",
+      "call_XF05xrvIEADzsdMEQTAwesH3: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_XF05xrvIEADzsdMEQTAwesH3 could not be decoded; nested shell coverage is incomplete",
+      "call_Da0jwXSMs4iA7s12H5npuIvx: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_Da0jwXSMs4iA7s12H5npuIvx could not be decoded; nested shell coverage is incomplete",
+      "call_Amlxp3RwlvU9UOjr7edtJWzc: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_Amlxp3RwlvU9UOjr7edtJWzc could not be decoded; nested shell coverage is incomplete",
+      "call_oIuJpSRrslD3Lyyj0LAjBqsQ: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_oIuJpSRrslD3Lyyj0LAjBqsQ could not be decoded; nested shell coverage is incomplete",
+      "call_njuxYtXkUONgOH8m1ISd6fLJ: tools.exec_command arguments were not a JSON literal",
+      "call_njuxYtXkUONgOH8m1ISd6fLJ: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_njuxYtXkUONgOH8m1ISd6fLJ could not be decoded; nested shell coverage is incomplete",
+      "call_uWXDbVEPOizUxFj1kwYChMjW: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_uWXDbVEPOizUxFj1kwYChMjW could not be decoded; nested shell coverage is incomplete",
+      "call_9r22lysUDBGsQLJ6K0G7k8fR: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_9r22lysUDBGsQLJ6K0G7k8fR could not be decoded; nested shell coverage is incomplete",
+      "call_X2vIxnCgSBWHZncVnqOUF9Up: tools.exec_command arguments were not a JSON literal",
+      "call_X2vIxnCgSBWHZncVnqOUF9Up: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_X2vIxnCgSBWHZncVnqOUF9Up could not be decoded; nested shell coverage is incomplete",
+      "call_4oaIKqU3SBDCGITIcUXmCwDX: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_4oaIKqU3SBDCGITIcUXmCwDX could not be decoded; nested shell coverage is incomplete",
+      "call_k9hfzZh152dNl5eqNgRifIy7: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_k9hfzZh152dNl5eqNgRifIy7 could not be decoded; nested shell coverage is incomplete",
+      "call_1TI8RF8jpYB6hKszc705Uc4t: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_1TI8RF8jpYB6hKszc705Uc4t could not be decoded; nested shell coverage is incomplete",
+      "call_4UODvH8xI9978CwWUEqsmPDd: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_4UODvH8xI9978CwWUEqsmPDd could not be decoded; nested shell coverage is incomplete",
+      "call_53ahnoFSEbadPiw0jEOu0nex: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_53ahnoFSEbadPiw0jEOu0nex could not be decoded; nested shell coverage is incomplete",
+      "call_WBiHzdEyBmUSOclcpQnzawgQ: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_WBiHzdEyBmUSOclcpQnzawgQ could not be decoded; nested shell coverage is incomplete",
+      "call_U125OjzFD3feQdfZmpMKOmD2: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_U125OjzFD3feQdfZmpMKOmD2 could not be decoded; nested shell coverage is incomplete",
+      "call_CHZRzaJS2ajYX7XxNVMtELfF: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_CHZRzaJS2ajYX7XxNVMtELfF could not be decoded; nested shell coverage is incomplete",
+      "call_l2leSG9my3XR8EBXnqF6gskG: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_l2leSG9my3XR8EBXnqF6gskG could not be decoded; nested shell coverage is incomplete",
+      "call_wsN3uJa6aK19BPWJwfwDPrrj: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_wsN3uJa6aK19BPWJwfwDPrrj could not be decoded; nested shell coverage is incomplete",
+      "call_LUdsKZkeIrM3H77S5miQ7Abj: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_LUdsKZkeIrM3H77S5miQ7Abj could not be decoded; nested shell coverage is incomplete",
+      "call_xY35BdeCaMgJ8pJ5k7PsEr4u: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_xY35BdeCaMgJ8pJ5k7PsEr4u could not be decoded; nested shell coverage is incomplete",
+      "call_1OUCEYWQxNSPNLAarR2Lqjuw: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_1OUCEYWQxNSPNLAarR2Lqjuw could not be decoded; nested shell coverage is incomplete",
+      "call_6axkFYfyVS2NFaqmI5auzh5B: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_6axkFYfyVS2NFaqmI5auzh5B could not be decoded; nested shell coverage is incomplete",
+      "call_A6X13iHJENlSRAXuX3FCkVZg: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_A6X13iHJENlSRAXuX3FCkVZg could not be decoded; nested shell coverage is incomplete",
+      "call_Ex6oOr1kpO2jOapwrdql2FQf: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_Ex6oOr1kpO2jOapwrdql2FQf could not be decoded; nested shell coverage is incomplete",
+      "call_H9LuJ5XHZ8hyksWigNZclWEk: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_H9LuJ5XHZ8hyksWigNZclWEk could not be decoded; nested shell coverage is incomplete",
+      "call_a6HOTEZUOjUxZxthIo4su91k: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_a6HOTEZUOjUxZxthIo4su91k could not be decoded; nested shell coverage is incomplete",
+      "call_OYwF8DuVwFBV97k2EOKpwwNl: tools.exec_command arguments were not a JSON literal",
+      "custom orchestration call call_OYwF8DuVwFBV97k2EOKpwwNl could not be decoded; nested shell coverage is incomplete",
+      "tool call call_OYwF8DuVwFBV97k2EOKpwwNl has no observed result"
+    ],
+    "epistemic_limitations": [
+      "Approval outcomes are reported only when an escalation request or result is observable in JSONL.",
+      "Custom orchestration is decoded only when nested shell arguments are JSON literals.",
+      "Subagent sessions are excluded from tokens, time, dialog, and tool counts.",
+      "Reasoning records are omitted; reasoning_output tokens are an informational subset of output tokens.",
+      "Actual billed cost and subscription-credit value are not inferred from rate-limit data."
+    ]
+  }
+}

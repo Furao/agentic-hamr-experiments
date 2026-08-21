@@ -1,0 +1,1764 @@
+{
+  "schema_version": 1,
+  "generated": "2026-08-21T15:50:46-04:00",
+  "project": {
+    "name": "mavlink_01",
+    "path": "/home/robertvanvossen/dev/agentic-hamr-experiments/mavlink_01"
+  },
+  "manifest": {
+    "schema_version": 1,
+    "experiment_id": "mavlink_01",
+    "lifecycle": "change",
+    "workflow": "ChangePlan(CR-01) + ChangeExec(CR-01)",
+    "profile": "audited",
+    "actor": "agent",
+    "harness": "codex",
+    "concept_quote": "I want to improve the security posture of this system by adding a protocol specific firewall after the RxFirewall to make sure some blacklisted mavlink messages are rejected.\n\nThis means that the RxFirewall will need to determine if incomping packets are mavlink messages or not. This is addressed in the updated requirements. A new component is needed, Mavlink Firewall, which will be written in Rust and verfied. The Mavlink firewall should block MAV_CMD_FLASH_BOOTLOADER commands from Mavlinkv1 and Mavlinkv2 messages.\n\nThis is a virtualized UAS system that runs on the ZCU102 and is built on seL4, Microkit, Rust, and HAMR.\n\nThere are 5 components in this system: The Low-level ethernet driver, a network RxFirewall, a Mavlink Firewall, a network TxFirewall, and a Virtual Machine Manager (VMM) hosting a Virtual Machine (VM) running Linux and the Ardupilot software.\n\nData received in the Ethernet device (via the driver) is sent to the RxFirewall and if it passes the policy according to the components requirements, then its destination is determined: if it is bound for the ardupilot ports then it is sent to the Mavlink filter, otherwise it is sent directly to the VMM. Once in the Mavlink Filter, the payload is parsed and if it passes the policy defined in the requirements it can be sent on to the VMM. Once a packet makes it to the VMM, the VMM injects it into the VM through virtio-net.\n\nWhen Data is transmitted from the VM to the virtio-net interface, the VMM sends it to the TxFirewall and if it passes the policy according to the components requirements, then it is sent on to the Ethernet Driver component and then sent through the device.\n\nAll of the components are Rust, except for the VMM, which is C.",
+    "concept_sha256": "38b0f4293f974e54c8fde91ba2778903c5af55909e89fab7099d61aa4ba0bf91",
+    "project_dir": ".",
+    "session_metrics": "experiment-reports/session-metrics.json",
+    "metrics_cover_full_run": false,
+    "known_exclusions": [
+      "Subagent sessions are excluded from schema-v2 session metrics.",
+      "Manual ZCU102 hardware acceptance was not completed in the normalized session.",
+      "Generate-once file provenance is unknown because no pristine generation baseline was prepared."
+    ],
+    "hamr_version": null,
+    "generation_baseline": null
+  },
+  "measures_ref": "/home/robertvanvossen/dev/agentic-hamr-experiments/mavlink_01/experiment-reports/project-measures.json",
+  "estimator": {
+    "model": "linear_sloc_v1",
+    "config_sha256": "f4818bf48820c984fef3c5ecde38c9940543990e91816a3bbecce8e749618bb4",
+    "calibration_status": "uncalibrated_placeholder",
+    "scope_note": "Models coding and unit-debug effort only. Excludes deployment, CI, board bring-up, assurance-case authoring, requirements elicitation meetings, and team coordination overheads."
+  },
+  "counterfactual": {
+    "config_sha256": "39507c77cdeb96f70a04159e74beb9ec49a33772ec88b1893daa63265d1eebb9",
+    "assignments": {
+      "common_both_paths": {
+        "sloc": 723,
+        "by_artifact_type": {
+          "requirements_text": 348,
+          "sysml_model": 375
+        }
+      },
+      "hamr_generated_manual_replacement": {
+        "sloc": 14180,
+        "by_artifact_type": {
+          "build_config": 41,
+          "c_infra": 1841,
+          "makefile": 3619,
+          "microkit_config": 572,
+          "proof_code": 1051,
+          "rust_contract_woven": 920,
+          "rust_infra": 5011,
+          "rust_test_infra": 1125
+        }
+      },
+      "hamr_path_authored": {
+        "sloc": 953,
+        "by_artifact_type": {
+          "build_script": 514,
+          "gumbo_contract": 439
+        }
+      },
+      "unknown_provenance": {
+        "sloc": 341094,
+        "by_artifact_type": {
+          "build_config": 159,
+          "c_infra": 125296,
+          "c_user_code": 65,
+          "docs": 214119,
+          "makefile": 144,
+          "microkit_config": 12,
+          "rust_app_code": 532,
+          "rust_infra": 290,
+          "rust_test_code": 469,
+          "rust_test_infra": 8
+        }
+      }
+    }
+  },
+  "scenarios": [
+    {
+      "name": "nominal",
+      "factor": 1.0,
+      "note": "A manual build writes an equivalent of every generated line."
+    },
+    {
+      "name": "conservative",
+      "factor": 0.5,
+      "note": "A hand-built system may need only about half the generated line count (less generality, fewer harness layers)."
+    }
+  ],
+  "steps": [
+    {
+      "step_key": "SysPlanAndReq.1",
+      "granularity": "exact_step",
+      "status": "done",
+      "measures": {
+        "sloc_total": 139,
+        "by_provenance": {
+          "developer_authored": 139
+        },
+        "unknown_sloc": 0,
+        "artifact_ids": [
+          "ConOps"
+        ],
+        "activity": null
+      },
+      "assurance": null,
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 11.58,
+          "cost_usd": 1737.0,
+          "by_type": {
+            "requirements_text": {
+              "sloc": 139,
+              "hours": 11.58
+            }
+          },
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 17.38,
+          "cost_usd": 1911.8,
+          "by_type": {
+            "requirements_text": {
+              "sloc": 139,
+              "hours": 17.38
+            }
+          },
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "SysPlanAndReq.2",
+      "granularity": "exact_step",
+      "status": "done",
+      "measures": {
+        "sloc_total": 46,
+        "by_provenance": {
+          "developer_authored": 46
+        },
+        "unknown_sloc": 0,
+        "artifact_ids": [
+          "SysReqs"
+        ],
+        "activity": null
+      },
+      "assurance": null,
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 3.83,
+          "cost_usd": 574.5,
+          "by_type": {
+            "requirements_text": {
+              "sloc": 46,
+              "hours": 3.83
+            }
+          },
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 5.75,
+          "cost_usd": 632.5,
+          "by_type": {
+            "requirements_text": {
+              "sloc": 46,
+              "hours": 5.75
+            }
+          },
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "SysPlanAndReq.3",
+      "granularity": "exact_step",
+      "status": "done",
+      "measures": {
+        "sloc_total": 43,
+        "by_provenance": {
+          "developer_authored": 43
+        },
+        "unknown_sloc": 0,
+        "artifact_ids": [
+          "CompReqs"
+        ],
+        "activity": null
+      },
+      "assurance": null,
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 3.58,
+          "cost_usd": 537.0,
+          "by_type": {
+            "requirements_text": {
+              "sloc": 43,
+              "hours": 3.58
+            }
+          },
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 5.38,
+          "cost_usd": 591.8,
+          "by_type": {
+            "requirements_text": {
+              "sloc": 43,
+              "hours": 5.38
+            }
+          },
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "SysPlanAndReq.4",
+      "granularity": "exact_step",
+      "status": "done",
+      "measures": {
+        "sloc_total": 20,
+        "by_provenance": {
+          "developer_authored": 20
+        },
+        "unknown_sloc": 0,
+        "artifact_ids": [
+          "DataDict"
+        ],
+        "activity": null
+      },
+      "assurance": null,
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 1.67,
+          "cost_usd": 250.5,
+          "by_type": {
+            "requirements_text": {
+              "sloc": 20,
+              "hours": 1.67
+            }
+          },
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 2.5,
+          "cost_usd": 275.0,
+          "by_type": {
+            "requirements_text": {
+              "sloc": 20,
+              "hours": 2.5
+            }
+          },
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "SysModeling",
+      "granularity": "workflow_only",
+      "status": "done",
+      "measures": {
+        "sloc_total": 375,
+        "by_provenance": {
+          "developer_authored": 375
+        },
+        "unknown_sloc": 0,
+        "artifact_ids": [
+          "SysModel"
+        ],
+        "activity": null
+      },
+      "assurance": null,
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 62.5,
+          "cost_usd": 9375.0,
+          "by_type": {
+            "sysml_model": {
+              "sloc": 375,
+              "hours": 62.5
+            }
+          },
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 93.75,
+          "cost_usd": 10312.5,
+          "by_type": {
+            "sysml_model": {
+              "sloc": 375,
+              "hours": 93.75
+            }
+          },
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "SysModeling.5",
+      "granularity": "exact_step",
+      "status": "done",
+      "measures": {
+        "sloc_total": 0,
+        "by_provenance": {},
+        "unknown_sloc": 0,
+        "artifact_ids": [],
+        "activity": "run sireum tipe and fix trivial findings"
+      },
+      "assurance": null,
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.25,
+          "cost_usd": 37.5,
+          "by_type": {},
+          "overhead_hours": 0.25
+        },
+        "new_to_sel4": {
+          "hours": 0.38,
+          "cost_usd": 41.8,
+          "by_type": {},
+          "overhead_hours": 0.38
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CompGUMBOSpec(*)",
+      "granularity": "workflow_only",
+      "status": null,
+      "measures": {
+        "sloc_total": 206,
+        "by_provenance": {
+          "developer_authored": 206
+        },
+        "unknown_sloc": 0,
+        "artifact_ids": [
+          "CompContracts"
+        ],
+        "activity": null
+      },
+      "assurance": null,
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 68.67,
+          "cost_usd": 10300.5,
+          "by_type": {
+            "gumbo_contract": {
+              "sloc": 206,
+              "hours": 68.67
+            }
+          },
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 171.67,
+          "cost_usd": 18883.7,
+          "by_type": {
+            "gumbo_contract": {
+              "sloc": 206,
+              "hours": 171.67
+            }
+          },
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CompGUMBOSpec(ardupilot)",
+      "granularity": "workflow_only",
+      "status": null,
+      "measures": {
+        "sloc_total": 7,
+        "by_provenance": {
+          "developer_authored": 7
+        },
+        "unknown_sloc": 0,
+        "artifact_ids": [
+          "CompContracts"
+        ],
+        "activity": null
+      },
+      "assurance": null,
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 2.33,
+          "cost_usd": 349.5,
+          "by_type": {
+            "gumbo_contract": {
+              "sloc": 7,
+              "hours": 2.33
+            }
+          },
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 5.83,
+          "cost_usd": 641.3,
+          "by_type": {
+            "gumbo_contract": {
+              "sloc": 7,
+              "hours": 5.83
+            }
+          },
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CompGUMBOSpec(mavlinkfirewall)",
+      "granularity": "workflow_only",
+      "status": "done",
+      "measures": {
+        "sloc_total": 60,
+        "by_provenance": {
+          "developer_authored": 60
+        },
+        "unknown_sloc": 0,
+        "artifact_ids": [
+          "CompContracts"
+        ],
+        "activity": null
+      },
+      "assurance": null,
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 20.0,
+          "cost_usd": 3000.0,
+          "by_type": {
+            "gumbo_contract": {
+              "sloc": 60,
+              "hours": 20.0
+            }
+          },
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 50.0,
+          "cost_usd": 5500.0,
+          "by_type": {
+            "gumbo_contract": {
+              "sloc": 60,
+              "hours": 50.0
+            }
+          },
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CompGUMBOSpec(rxfirewall)",
+      "granularity": "workflow_only",
+      "status": "done",
+      "measures": {
+        "sloc_total": 72,
+        "by_provenance": {
+          "developer_authored": 72
+        },
+        "unknown_sloc": 0,
+        "artifact_ids": [
+          "CompContracts"
+        ],
+        "activity": null
+      },
+      "assurance": null,
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 24.0,
+          "cost_usd": 3600.0,
+          "by_type": {
+            "gumbo_contract": {
+              "sloc": 72,
+              "hours": 24.0
+            }
+          },
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 60.0,
+          "cost_usd": 6600.0,
+          "by_type": {
+            "gumbo_contract": {
+              "sloc": 72,
+              "hours": 60.0
+            }
+          },
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CompGUMBOSpec(txfirewall)",
+      "granularity": "workflow_only",
+      "status": null,
+      "measures": {
+        "sloc_total": 47,
+        "by_provenance": {
+          "developer_authored": 47
+        },
+        "unknown_sloc": 0,
+        "artifact_ids": [
+          "CompContracts"
+        ],
+        "activity": null
+      },
+      "assurance": null,
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 15.67,
+          "cost_usd": 2350.5,
+          "by_type": {
+            "gumbo_contract": {
+              "sloc": 47,
+              "hours": 15.67
+            }
+          },
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 39.17,
+          "cost_usd": 4308.7,
+          "by_type": {
+            "gumbo_contract": {
+              "sloc": 47,
+              "hours": 39.17
+            }
+          },
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "SysGUMBOIntegrationCheck.1",
+      "granularity": "exact_step",
+      "status": "done",
+      "measures": {
+        "sloc_total": 0,
+        "by_provenance": {},
+        "unknown_sloc": 0,
+        "artifact_ids": [],
+        "activity": "run Logika integration check and record vacuity/handshakes"
+      },
+      "assurance": {
+        "integration_check": {
+          "value": {
+            "expected_handshakes": null,
+            "vacuous": true
+          },
+          "source": "reports/workflow-status.md SysGUMBOIntegrationCheck rows",
+          "classification_basis": "workflow_status_note",
+          "confidence": "derived",
+          "note": "Eight architectural handshakes verified across 32 instantiated checks; non-vacuous pass"
+        }
+      },
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.25,
+          "cost_usd": 37.5,
+          "by_type": {},
+          "overhead_hours": 0.25
+        },
+        "new_to_sel4": {
+          "hours": 0.38,
+          "cost_usd": 41.8,
+          "by_type": {},
+          "overhead_hours": 0.38
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CodeGen.2",
+      "granularity": "exact_step",
+      "status": "done",
+      "measures": {
+        "sloc_total": 13673,
+        "by_provenance": {
+          "hamr_generated": 12181,
+          "preserved_origin_unknown": 572,
+          "hamr_woven": 920
+        },
+        "unknown_sloc": 572,
+        "artifact_ids": [
+          "GenCode"
+        ],
+        "activity": "configure and run codegen; inspect output tree and report"
+      },
+      "assurance": {
+        "generated_resources": {
+          "value": {
+            "raw": 179,
+            "deduped": 137,
+            "overwritten_true": 93,
+            "overwritten_false": 44
+          },
+          "source": "hamr/microkit/reporting/codegen_report_sysml.json (validated)",
+          "classification_basis": "codegen_report",
+          "confidence": "exact"
+        }
+      },
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.5,
+          "cost_usd": 75.0,
+          "by_type": {},
+          "overhead_hours": 0.5
+        },
+        "new_to_sel4": {
+          "hours": 0.75,
+          "cost_usd": 82.5,
+          "by_type": {},
+          "overhead_hours": 0.75
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CodeGen.4",
+      "granularity": "exact_step",
+      "status": "n",
+      "measures": {
+        "sloc_total": 514,
+        "by_provenance": {
+          "developer_authored": 514
+        },
+        "unknown_sloc": 0,
+        "artifact_ids": [
+          "BuildScript"
+        ],
+        "activity": "generate the build script via the setup-build-script skill and verify usage"
+      },
+      "assurance": null,
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.5,
+          "cost_usd": 75.0,
+          "by_type": {
+            "build_script": {
+              "sloc": 514,
+              "hours": 0.5
+            }
+          },
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 0.75,
+          "cost_usd": 82.5,
+          "by_type": {
+            "build_script": {
+              "sloc": 514,
+              "hours": 0.75
+            }
+          },
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CompDev(*).2",
+      "granularity": "exact_step",
+      "status": null,
+      "measures": {
+        "sloc_total": 532,
+        "by_provenance": {
+          "preserved_origin_unknown": 532
+        },
+        "unknown_sloc": 532,
+        "artifact_ids": [
+          "CompImpls"
+        ],
+        "activity": null
+      },
+      "assurance": null,
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CompDev(*).3",
+      "granularity": "exact_step",
+      "status": null,
+      "measures": {
+        "sloc_total": 469,
+        "by_provenance": {
+          "preserved_origin_unknown": 469
+        },
+        "unknown_sloc": 469,
+        "artifact_ids": [
+          "CompTests"
+        ],
+        "activity": null
+      },
+      "assurance": null,
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CompDev(ArduPilot).4",
+      "granularity": "exact_step",
+      "status": null,
+      "measures": {
+        "sloc_total": 0,
+        "by_provenance": {},
+        "unknown_sloc": 0,
+        "artifact_ids": [],
+        "activity": "run tests with coverage instrumentation and read reports"
+      },
+      "assurance": {
+        "tests_runtime": {
+          "value": {
+            "passed": null,
+            "failed": null
+          },
+          "source": "reports/workflow-status.md CompDev(ArduPilot).4",
+          "classification_basis": "workflow_status_note",
+          "confidence": "derived"
+        },
+        "coverage": {
+          "value": {
+            "entrypoint_lines_percent": null,
+            "summary": null
+          },
+          "source": "reports/workflow-status.md CompDev(ArduPilot).4/.5",
+          "classification_basis": "workflow_status_note",
+          "confidence": "derived"
+        }
+      },
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CompDev(LowLevelEthernetDriver).4",
+      "granularity": "exact_step",
+      "status": null,
+      "measures": {
+        "sloc_total": 0,
+        "by_provenance": {},
+        "unknown_sloc": 0,
+        "artifact_ids": [],
+        "activity": "run tests with coverage instrumentation and read reports"
+      },
+      "assurance": {
+        "tests_runtime": {
+          "value": {
+            "passed": null,
+            "failed": null
+          },
+          "source": "reports/workflow-status.md CompDev(LowLevelEthernetDriver).4",
+          "classification_basis": "workflow_status_note",
+          "confidence": "derived"
+        },
+        "coverage": {
+          "value": {
+            "entrypoint_lines_percent": null,
+            "summary": null
+          },
+          "source": "reports/workflow-status.md CompDev(LowLevelEthernetDriver).4/.5",
+          "classification_basis": "workflow_status_note",
+          "confidence": "derived"
+        }
+      },
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CompDev(MavlinkFirewall).4",
+      "granularity": "exact_step",
+      "status": null,
+      "measures": {
+        "sloc_total": 0,
+        "by_provenance": {},
+        "unknown_sloc": 0,
+        "artifact_ids": [],
+        "activity": "run tests with coverage instrumentation and read reports"
+      },
+      "assurance": {
+        "tests_runtime": {
+          "value": {
+            "passed": null,
+            "failed": null
+          },
+          "source": "reports/workflow-status.md CompDev(MavlinkFirewall).4",
+          "classification_basis": "workflow_status_note",
+          "confidence": "derived"
+        },
+        "coverage": {
+          "value": {
+            "entrypoint_lines_percent": null,
+            "summary": null
+          },
+          "source": "reports/workflow-status.md CompDev(MavlinkFirewall).4/.5",
+          "classification_basis": "workflow_status_note",
+          "confidence": "derived"
+        }
+      },
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CompDev(RxFirewall).4",
+      "granularity": "exact_step",
+      "status": null,
+      "measures": {
+        "sloc_total": 0,
+        "by_provenance": {},
+        "unknown_sloc": 0,
+        "artifact_ids": [],
+        "activity": "run tests with coverage instrumentation and read reports"
+      },
+      "assurance": {
+        "tests_runtime": {
+          "value": {
+            "passed": null,
+            "failed": null
+          },
+          "source": "reports/workflow-status.md CompDev(RxFirewall).4",
+          "classification_basis": "workflow_status_note",
+          "confidence": "derived"
+        },
+        "coverage": {
+          "value": {
+            "entrypoint_lines_percent": null,
+            "summary": null
+          },
+          "source": "reports/workflow-status.md CompDev(RxFirewall).4/.5",
+          "classification_basis": "workflow_status_note",
+          "confidence": "derived"
+        }
+      },
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CompDev(TxFirewall).4",
+      "granularity": "exact_step",
+      "status": null,
+      "measures": {
+        "sloc_total": 0,
+        "by_provenance": {},
+        "unknown_sloc": 0,
+        "artifact_ids": [],
+        "activity": "run tests with coverage instrumentation and read reports"
+      },
+      "assurance": {
+        "tests_runtime": {
+          "value": {
+            "passed": null,
+            "failed": null
+          },
+          "source": "reports/workflow-status.md CompDev(TxFirewall).4",
+          "classification_basis": "workflow_status_note",
+          "confidence": "derived"
+        },
+        "coverage": {
+          "value": {
+            "entrypoint_lines_percent": null,
+            "summary": null
+          },
+          "source": "reports/workflow-status.md CompDev(TxFirewall).4/.5",
+          "classification_basis": "workflow_status_note",
+          "confidence": "derived"
+        }
+      },
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CompDev(ArduPilot).6",
+      "granularity": "exact_step",
+      "status": null,
+      "measures": {
+        "sloc_total": 0,
+        "by_provenance": {},
+        "unknown_sloc": 0,
+        "artifact_ids": [],
+        "activity": "run Verus verification and triage results"
+      },
+      "assurance": {
+        "component_verus": {
+          "value": {
+            "verified": null,
+            "errors": null
+          },
+          "source": "reports/workflow-status.md CompDev(ArduPilot).6",
+          "classification_basis": "workflow_status_note",
+          "confidence": "derived"
+        }
+      },
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CompDev(LowLevelEthernetDriver).6",
+      "granularity": "exact_step",
+      "status": null,
+      "measures": {
+        "sloc_total": 0,
+        "by_provenance": {},
+        "unknown_sloc": 0,
+        "artifact_ids": [],
+        "activity": "run Verus verification and triage results"
+      },
+      "assurance": {
+        "component_verus": {
+          "value": {
+            "verified": null,
+            "errors": null
+          },
+          "source": "reports/workflow-status.md CompDev(LowLevelEthernetDriver).6",
+          "classification_basis": "workflow_status_note",
+          "confidence": "derived"
+        }
+      },
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CompDev(MavlinkFirewall).6",
+      "granularity": "exact_step",
+      "status": null,
+      "measures": {
+        "sloc_total": 0,
+        "by_provenance": {},
+        "unknown_sloc": 0,
+        "artifact_ids": [],
+        "activity": "run Verus verification and triage results"
+      },
+      "assurance": {
+        "component_verus": {
+          "value": {
+            "verified": null,
+            "errors": null
+          },
+          "source": "reports/workflow-status.md CompDev(MavlinkFirewall).6",
+          "classification_basis": "workflow_status_note",
+          "confidence": "derived"
+        }
+      },
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CompDev(RxFirewall).6",
+      "granularity": "exact_step",
+      "status": null,
+      "measures": {
+        "sloc_total": 0,
+        "by_provenance": {},
+        "unknown_sloc": 0,
+        "artifact_ids": [],
+        "activity": "run Verus verification and triage results"
+      },
+      "assurance": {
+        "component_verus": {
+          "value": {
+            "verified": null,
+            "errors": null
+          },
+          "source": "reports/workflow-status.md CompDev(RxFirewall).6",
+          "classification_basis": "workflow_status_note",
+          "confidence": "derived"
+        }
+      },
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "CompDev(TxFirewall).6",
+      "granularity": "exact_step",
+      "status": null,
+      "measures": {
+        "sloc_total": 0,
+        "by_provenance": {},
+        "unknown_sloc": 0,
+        "artifact_ids": [],
+        "activity": "run Verus verification and triage results"
+      },
+      "assurance": {
+        "component_verus": {
+          "value": {
+            "verified": null,
+            "errors": null
+          },
+          "source": "reports/workflow-status.md CompDev(TxFirewall).6",
+          "classification_basis": "workflow_status_note",
+          "confidence": "derived"
+        }
+      },
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "SysSchedDef.1",
+      "granularity": "inferred_step",
+      "status": "done",
+      "measures": {
+        "sloc_total": 12,
+        "by_provenance": {
+          "preserved_origin_unknown": 12
+        },
+        "unknown_sloc": 12,
+        "artifact_ids": [
+          "Schedule"
+        ],
+        "activity": "review and adjust the candidate static schedule"
+      },
+      "assurance": null,
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.25,
+          "cost_usd": 37.5,
+          "by_type": {},
+          "overhead_hours": 0.25
+        },
+        "new_to_sel4": {
+          "hours": 0.38,
+          "cost_usd": 41.8,
+          "by_type": {},
+          "overhead_hours": 0.38
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "SysGUMBOSysSpecCheck",
+      "granularity": "workflow_only",
+      "status": "done",
+      "measures": {
+        "sloc_total": 47,
+        "by_provenance": {
+          "developer_authored": 47
+        },
+        "unknown_sloc": 0,
+        "artifact_ids": [
+          "SysSpecs"
+        ],
+        "activity": null
+      },
+      "assurance": null,
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 15.67,
+          "cost_usd": 2350.5,
+          "by_type": {
+            "gumbo_contract": {
+              "sloc": 47,
+              "hours": 15.67
+            }
+          },
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 39.17,
+          "cost_usd": 4308.7,
+          "by_type": {
+            "gumbo_contract": {
+              "sloc": 47,
+              "hours": 39.17
+            }
+          },
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "SysGUMBOSysSpecCheck.4",
+      "granularity": "exact_step",
+      "status": "done",
+      "measures": {
+        "sloc_total": 1082,
+        "by_provenance": {
+          "hamr_generated": 1079,
+          "preserved_origin_unknown": 3
+        },
+        "unknown_sloc": 3,
+        "artifact_ids": [
+          "SysProofVCs"
+        ],
+        "activity": null
+      },
+      "assurance": {
+        "system_proof_structure": {
+          "value": [
+            {
+              "crate": "sys_mavlink_firewall_proof",
+              "rs_files": 14,
+              "total_lines": 1587,
+              "properties": [
+                "hlr_19_block_flash_bootloader"
+              ],
+              "property_count": 1
+            }
+          ],
+          "source": "proof-crate inventory (structural match on vc_*.rs)",
+          "classification_basis": "path_rule",
+          "confidence": "exact"
+        }
+      },
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 0.0,
+          "cost_usd": 0.0,
+          "by_type": {},
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "SysGUMBOSysSpecCheck.5",
+      "granularity": "exact_step",
+      "status": "done",
+      "measures": {
+        "sloc_total": 0,
+        "by_provenance": {},
+        "unknown_sloc": 0,
+        "artifact_ids": [],
+        "activity": "run the system-proof crate through Verus and triage results"
+      },
+      "assurance": {
+        "system_proof_results": {
+          "value": {
+            "verified": null,
+            "errors": null
+          },
+          "source": "reports/workflow-status.md SysGUMBOSysSpecCheck.5",
+          "classification_basis": "workflow_status_note",
+          "confidence": "derived",
+          "note": "no SysGUMBOSysSpecCheck.5 row (step deferred or absent)"
+        }
+      },
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 1.0,
+          "cost_usd": 150.0,
+          "by_type": {},
+          "overhead_hours": 1.0
+        },
+        "new_to_sel4": {
+          "hours": 1.5,
+          "cost_usd": 165.0,
+          "by_type": {},
+          "overhead_hours": 1.5
+        }
+      },
+      "agent_actuals": null
+    },
+    {
+      "step_key": "unattributed",
+      "granularity": "unattributed",
+      "status": null,
+      "measures": {
+        "sloc_total": 339606,
+        "by_provenance": {
+          "preserved_origin_unknown": 339506,
+          "unknown": 0,
+          "developer_authored": 100
+        },
+        "unknown_sloc": 339506,
+        "artifact_ids": [],
+        "activity": null
+      },
+      "assurance": null,
+      "human_estimates": {
+        "experienced_sel4": {
+          "hours": 8.33,
+          "cost_usd": 1249.5,
+          "by_type": {
+            "requirements_text": {
+              "sloc": 100,
+              "hours": 8.33
+            }
+          },
+          "overhead_hours": 0.0
+        },
+        "new_to_sel4": {
+          "hours": 12.5,
+          "cost_usd": 1375.0,
+          "by_type": {
+            "requirements_text": {
+              "sloc": 100,
+              "hours": 12.5
+            }
+          },
+          "overhead_hours": 0.0
+        }
+      },
+      "agent_actuals": null
+    }
+  ],
+  "hamr_generated_value": {
+    "sloc": 14180,
+    "by_artifact_type": {
+      "build_config": 41,
+      "c_infra": 1841,
+      "makefile": 3619,
+      "microkit_config": 572,
+      "proof_code": 1051,
+      "rust_contract_woven": 920,
+      "rust_infra": 5011,
+      "rust_test_infra": 1125
+    },
+    "template_accounting": {
+      "files": 0,
+      "supplied": 0,
+      "retained": 0,
+      "replaced": 0
+    },
+    "estimates": {
+      "experienced_sel4": {
+        "nominal": {
+          "hours": 2075.69,
+          "cost_usd": 311353.75,
+          "by_type": {
+            "build_config": {
+              "sloc": 41,
+              "hours": 3.42
+            },
+            "c_infra": {
+              "sloc": 1841,
+              "hours": 306.83
+            },
+            "makefile": {
+              "sloc": 3619,
+              "hours": 361.9
+            },
+            "microkit_config": {
+              "sloc": 572,
+              "hours": 190.67
+            },
+            "proof_code": {
+              "sloc": 1051,
+              "hours": 262.75
+            },
+            "rust_contract_woven": {
+              "sloc": 920,
+              "hours": 230.0
+            },
+            "rust_infra": {
+              "sloc": 5011,
+              "hours": 626.38
+            },
+            "rust_test_infra": {
+              "sloc": 1125,
+              "hours": 93.75
+            }
+          }
+        },
+        "conservative": {
+          "hours": 1037.85,
+          "cost_usd": 155676.88,
+          "by_type": {
+            "build_config": {
+              "sloc": 41,
+              "hours": 1.71
+            },
+            "c_infra": {
+              "sloc": 1841,
+              "hours": 153.42
+            },
+            "makefile": {
+              "sloc": 3619,
+              "hours": 180.95
+            },
+            "microkit_config": {
+              "sloc": 572,
+              "hours": 95.33
+            },
+            "proof_code": {
+              "sloc": 1051,
+              "hours": 131.38
+            },
+            "rust_contract_woven": {
+              "sloc": 920,
+              "hours": 115.0
+            },
+            "rust_infra": {
+              "sloc": 5011,
+              "hours": 313.19
+            },
+            "rust_test_infra": {
+              "sloc": 1125,
+              "hours": 46.88
+            }
+          }
+        }
+      },
+      "new_to_sel4": {
+        "nominal": {
+          "hours": 4937.33,
+          "cost_usd": 543106.21,
+          "by_type": {
+            "build_config": {
+              "sloc": 41,
+              "hours": 5.12
+            },
+            "c_infra": {
+              "sloc": 1841,
+              "hours": 920.5
+            },
+            "makefile": {
+              "sloc": 3619,
+              "hours": 542.85
+            },
+            "microkit_config": {
+              "sloc": 572,
+              "hours": 762.67
+            },
+            "proof_code": {
+              "sloc": 1051,
+              "hours": 1051.0
+            },
+            "rust_contract_woven": {
+              "sloc": 920,
+              "hours": 575.0
+            },
+            "rust_infra": {
+              "sloc": 5011,
+              "hours": 939.56
+            },
+            "rust_test_infra": {
+              "sloc": 1125,
+              "hours": 140.62
+            }
+          }
+        },
+        "conservative": {
+          "hours": 2468.66,
+          "cost_usd": 271553.1,
+          "by_type": {
+            "build_config": {
+              "sloc": 41,
+              "hours": 2.56
+            },
+            "c_infra": {
+              "sloc": 1841,
+              "hours": 460.25
+            },
+            "makefile": {
+              "sloc": 3619,
+              "hours": 271.42
+            },
+            "microkit_config": {
+              "sloc": 572,
+              "hours": 381.33
+            },
+            "proof_code": {
+              "sloc": 1051,
+              "hours": 525.5
+            },
+            "rust_contract_woven": {
+              "sloc": 920,
+              "hours": 287.5
+            },
+            "rust_infra": {
+              "sloc": 5011,
+              "hours": 469.78
+            },
+            "rust_test_infra": {
+              "sloc": 1125,
+              "hours": 70.31
+            }
+          }
+        }
+      }
+    }
+  },
+  "common_mode": {
+    "sloc": 723,
+    "by_artifact_type": {
+      "requirements_text": 348,
+      "sysml_model": 375
+    },
+    "estimates": {
+      "experienced_sel4": {
+        "hours": 91.5,
+        "cost_usd": 13725.0,
+        "by_type": {
+          "requirements_text": {
+            "sloc": 348,
+            "hours": 29.0
+          },
+          "sysml_model": {
+            "sloc": 375,
+            "hours": 62.5
+          }
+        }
+      },
+      "new_to_sel4": {
+        "hours": 137.25,
+        "cost_usd": 15097.5,
+        "by_type": {
+          "requirements_text": {
+            "sloc": 348,
+            "hours": 43.5
+          },
+          "sysml_model": {
+            "sloc": 375,
+            "hours": 93.75
+          }
+        }
+      }
+    }
+  },
+  "authored_hamr_path": {
+    "sloc": 953,
+    "by_artifact_type": {
+      "build_script": 514,
+      "gumbo_contract": 439
+    },
+    "estimates": {
+      "experienced_sel4": {
+        "hours": 146.83,
+        "cost_usd": 22025.0,
+        "by_type": {
+          "build_script": {
+            "sloc": 514,
+            "hours": 0.5
+          },
+          "gumbo_contract": {
+            "sloc": 439,
+            "hours": 146.33
+          }
+        }
+      },
+      "new_to_sel4": {
+        "hours": 366.58,
+        "cost_usd": 40324.17,
+        "by_type": {
+          "build_script": {
+            "sloc": 514,
+            "hours": 0.75
+          },
+          "gumbo_contract": {
+            "sloc": 439,
+            "hours": 365.83
+          }
+        }
+      }
+    }
+  },
+  "unknown_provenance": {
+    "sloc": 341094,
+    "by_artifact_type": {
+      "build_config": 159,
+      "c_infra": 125296,
+      "c_user_code": 65,
+      "docs": 214119,
+      "makefile": 144,
+      "microkit_config": 12,
+      "rust_app_code": 532,
+      "rust_infra": 290,
+      "rust_test_code": 469,
+      "rust_test_infra": 8
+    },
+    "note": "origin unresolved (no compatible template baseline); counted in neither headline story"
+  },
+  "unmodeled_manual": [
+    "Manual-path behavioral specification and verification effort in place of GUMBO contracts and Verus proofs",
+    "Manual-path test-harness construction and test authoring for hand-built infrastructure",
+    "Manual acquisition of seL4/Microkit platform expertise (protection domains, channels, static schedules)",
+    "Manual integration debugging of hand-written IPC/shared-memory plumbing",
+    "Manual maintenance of consistency between architecture documentation and code"
+  ],
+  "workflow_completion": {
+    "workflows": {
+      "SysPlanAndReq": "done",
+      "SysModeling": "done",
+      "CompGUMBOSpec": "done",
+      "SysGUMBOIntegrationCheck": "done",
+      "CodeGen": "done",
+      "CompDev": "done",
+      "SysSchedDef": "done",
+      "SysGUMBOSysSpecCheck": "done",
+      "SysPlanMod": "not-started",
+      "SysDevAll": "not-started"
+    },
+    "completed": [
+      "CodeGen",
+      "CompDev",
+      "CompGUMBOSpec",
+      "SysGUMBOIntegrationCheck",
+      "SysGUMBOSysSpecCheck",
+      "SysModeling",
+      "SysPlanAndReq",
+      "SysSchedDef"
+    ],
+    "components": [
+      "ArduPilot",
+      "LowLevelEthernetDriver",
+      "MavlinkFirewall",
+      "RxFirewall",
+      "TxFirewall"
+    ],
+    "profile": "audited"
+  },
+  "session_totals": {
+    "source": "/home/robertvanvossen/dev/agentic-hamr-experiments/mavlink_01/experiment-reports/session-metrics.json",
+    "schema_or_adapter": "schema-v2",
+    "harness": "codex",
+    "harness_version": "0.149.0",
+    "models": [
+      "gpt-5.6-sol"
+    ],
+    "tokens": {
+      "input": 1024456,
+      "output": 139358,
+      "cache_read": 43554048,
+      "cache_write": 0,
+      "reasoning_output": 26085
+    },
+    "cost_usd": {
+      "kind": "list_price_equivalent",
+      "total": 31.080044
+    },
+    "active_seconds": 7596,
+    "wall_clock_seconds": 13973,
+    "friction": {
+      "escalation_requests": 0,
+      "dynamic_shell_commands": 52,
+      "sandbox_failures": 0,
+      "observable_approval_outcomes": 0,
+      "parser_coverage_warnings": 309
+    },
+    "caveats": [
+      "309 parser coverage warning(s); friction counts undercounted",
+      "actual billed cost unavailable",
+      "subagents excluded"
+    ]
+  },
+  "comparisons": [
+    {
+      "kind": "within_experiment_modeled_human_vs_observed_agent",
+      "scope_alignment": "partial",
+      "values": {
+        "modeled_human": {
+          "experienced_sel4": {
+            "hours": 240.58,
+            "cost_usd": 36087.0,
+            "composition": "common_both_paths + hamr_path_authored + activity overheads"
+          },
+          "new_to_sel4": {
+            "hours": 507.22,
+            "cost_usd": 55794.2,
+            "composition": "common_both_paths + hamr_path_authored + activity overheads"
+          }
+        },
+        "observed_agent": {
+          "active_seconds": 7596,
+          "wall_clock_seconds": 13973,
+          "cost_usd": {
+            "kind": "list_price_equivalent",
+            "total": 31.080044
+          },
+          "tokens": {
+            "input": 1024456,
+            "output": 139358,
+            "cache_read": 43554048,
+            "cache_write": 0,
+            "reasoning_output": 26085
+          }
+        }
+      },
+      "ratio": null,
+      "caveats": [
+        "309 parser coverage warning(s); friction counts undercounted",
+        "actual billed cost unavailable",
+        "subagents excluded",
+        "UNCALIBRATED MODEL: modeled human hours use uncalibrated placeholder rates under a named profile",
+        "scope alignment is not exact; ratio suppressed"
+      ]
+    }
+  ],
+  "attribution_summary": {
+    "coverage": 0.0486,
+    "by_granularity": {
+      "exact_step": 16518,
+      "workflow_only": 814,
+      "inferred_step": 12,
+      "unattributed": 339606
+    }
+  },
+  "caveats": [
+    "codegen report contains 42 duplicate resource path(s); deduplicated (flags agreed)",
+    "codegen report is PARTIAL: internal status 'Success' is not trusted as a completeness signal; 1232 generated-looking file(s) on disk are absent from the report",
+    "no generation baseline supplied; non-marker content of generate-once files is preserved_origin_unknown",
+    "all effort estimates are UNCALIBRATED MODEL placeholders (calibration_status=uncalibrated_placeholder)"
+  ]
+}

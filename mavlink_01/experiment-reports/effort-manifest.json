@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "experiment_id": "mavlink_01",
+  "lifecycle": "change",
+  "workflow": "ChangePlan(CR-01) + ChangeExec(CR-01)",
+  "profile": "audited",
+  "actor": "agent",
+  "harness": "codex",
+  "concept_quote": "I want to improve the security posture of this system by adding a protocol specific firewall after the RxFirewall to make sure some blacklisted mavlink messages are rejected.\n\nThis means that the RxFirewall will need to determine if incomping packets are mavlink messages or not. This is addressed in the updated requirements. A new component is needed, Mavlink Firewall, which will be written in Rust and verfied. The Mavlink firewall should block MAV_CMD_FLASH_BOOTLOADER commands from Mavlinkv1 and Mavlinkv2 messages.\n\nThis is a virtualized UAS system that runs on the ZCU102 and is built on seL4, Microkit, Rust, and HAMR.\n\nThere are 5 components in this system: The Low-level ethernet driver, a network RxFirewall, a Mavlink Firewall, a network TxFirewall, and a Virtual Machine Manager (VMM) hosting a Virtual Machine (VM) running Linux and the Ardupilot software.\n\nData received in the Ethernet device (via the driver) is sent to the RxFirewall and if it passes the policy according to the components requirements, then its destination is determined: if it is bound for the ardupilot ports then it is sent to the Mavlink filter, otherwise it is sent directly to the VMM. Once in the Mavlink Filter, the payload is parsed and if it passes the policy defined in the requirements it can be sent on to the VMM. Once a packet makes it to the VMM, the VMM injects it into the VM through virtio-net.\n\nWhen Data is transmitted from the VM to the virtio-net interface, the VMM sends it to the TxFirewall and if it passes the policy according to the components requirements, then it is sent on to the Ethernet Driver component and then sent through the device.\n\nAll of the components are Rust, except for the VMM, which is C.",
+  "concept_sha256": "38b0f4293f974e54c8fde91ba2778903c5af55909e89fab7099d61aa4ba0bf91",
+  "project_dir": ".",
+  "session_metrics": "experiment-reports/session-metrics.json",
+  "metrics_cover_full_run": false,
+  "known_exclusions": [
+    "Subagent sessions are excluded from schema-v2 session metrics.",
+    "Manual ZCU102 hardware acceptance was not completed in the normalized session.",
+    "Generate-once file provenance is unknown because no pristine generation baseline was prepared."
+  ],
+  "hamr_version": null,
+  "generation_baseline": null
+}
