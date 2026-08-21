@@ -10,6 +10,16 @@
 
 typedef uint8_t open_platform_Data_Model_RawEthernetMessage [open_platform_Data_Model_RawEthernetMessage_DIM_0];
 
+#define open_platform_Data_Model_EthernetUdpHeader_BYTE_SIZE 42
+#define open_platform_Data_Model_EthernetUdpHeader_DIM_0 42
+
+typedef uint8_t open_platform_Data_Model_EthernetUdpHeader [open_platform_Data_Model_EthernetUdpHeader_DIM_0];
+
+#define open_platform_Data_Model_MavlinkPayload_BYTE_SIZE 1558
+#define open_platform_Data_Model_MavlinkPayload_DIM_0 1558
+
+typedef uint8_t open_platform_Data_Model_MavlinkPayload [open_platform_Data_Model_MavlinkPayload_DIM_0];
+
 #define open_platform_Data_Model_u16Array_BYTE_SIZE 2
 #define open_platform_Data_Model_u16Array_DIM_0 1
 
@@ -19,3 +29,10 @@ typedef struct open_platform_Data_Model_SizedEthernetMessage_Impl {
   open_platform_Data_Model_RawEthernetMessage amessage;
   uint16_t sz;
 } open_platform_Data_Model_SizedEthernetMessage_Impl;
+
+typedef struct open_platform_Data_Model_HeaderPayloadPair {
+  open_platform_Data_Model_EthernetUdpHeader header;
+  uint16_t header_length;
+  open_platform_Data_Model_MavlinkPayload payload;
+  uint16_t payload_length;
+} open_platform_Data_Model_HeaderPayloadPair;

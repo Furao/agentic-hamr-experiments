@@ -146,14 +146,14 @@ package GumboLib {
       def valid_ipv4_tcp(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         frame_is_wellformed_eth2(aframe) and frame_has_ipv4(aframe) and wellformed_ipv4_frame(aframe) and ipv4_is_tcp(aframe);
 
-      def udp_length(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Unsigned_16 :=
-        two_bytes_to_u16_be(aframe#(38), aframe#(39));
-
       def udp_length_has_header(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
-        udp_length(aframe) >= 8[u16];
+        (size(aframe) == 1600) and
+        (two_bytes_to_u16_be(aframe#(38), aframe#(39)) >= 8[u16]);
 
       def udp_length_matches_ipv4(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
-        udp_length(aframe) == two_bytes_to_u16_be(aframe#(16), aframe#(17)) - 20[u16];
+        (size(aframe) == 1600) and
+        (two_bytes_to_u16_be(aframe#(38), aframe#(39)) ==
+          two_bytes_to_u16_be(aframe#(16), aframe#(17)) - 20[u16]);
 
       def wellformed_udp_segment(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         udp_length_has_header(aframe) and udp_length_matches_ipv4(aframe);
@@ -173,9 +173,6 @@ package GumboLib {
 
       def udp_destination_port(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Unsigned_16 :=
         two_bytes_to_u16_be(aframe#(36), aframe#(37));
-
-      def udp_payload_length(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Unsigned_16 :=
-        udp_length(aframe) - 8[u16];
 
       def rx_route_to_mavlink(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         valid_ipv4_udp(aframe) and

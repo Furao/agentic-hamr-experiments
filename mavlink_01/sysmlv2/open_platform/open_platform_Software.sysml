@@ -137,6 +137,10 @@ package open_platform_Software {
         language "GUMBO" /*{
 
         integration
+            assume hlr_18_in0_is_well_sized: GumboLib::GUMBO__Library::valid_header_payload_pair(MavlinkFramesIn0);
+            assume hlr_18_in1_is_well_sized: GumboLib::GUMBO__Library::valid_header_payload_pair(MavlinkFramesIn1);
+            assume hlr_18_in2_is_well_sized: GumboLib::GUMBO__Library::valid_header_payload_pair(MavlinkFramesIn2);
+            assume hlr_18_in3_is_well_sized: GumboLib::GUMBO__Library::valid_header_payload_pair(MavlinkFramesIn3);
             guarantee hlr_22_out0_is_ipv4_udp: GumboLib::GUMBO__Library::valid_ipv4_udp(EthernetFramesRxOut0);
             guarantee hlr_22_out1_is_ipv4_udp: GumboLib::GUMBO__Library::valid_ipv4_udp(EthernetFramesRxOut1);
             guarantee hlr_22_out2_is_ipv4_udp: GumboLib::GUMBO__Library::valid_ipv4_udp(EthernetFramesRxOut2);
@@ -288,5 +292,13 @@ package open_platform_Software {
         attribute :>> Stack_Size = 1048576[byte];
 
         attribute :>> SMC = true;
+
+        language "GUMBO" /*{
+        integration
+            assume hlr_22_mav0_is_ipv4_udp: GumboLib::GUMBO__Library::valid_ipv4_udp(MavlinkFirewallRx0);
+            assume hlr_22_mav1_is_ipv4_udp: GumboLib::GUMBO__Library::valid_ipv4_udp(MavlinkFirewallRx1);
+            assume hlr_22_mav2_is_ipv4_udp: GumboLib::GUMBO__Library::valid_ipv4_udp(MavlinkFirewallRx2);
+            assume hlr_22_mav3_is_ipv4_udp: GumboLib::GUMBO__Library::valid_ipv4_udp(MavlinkFirewallRx3);
+        }*/
     }
 }

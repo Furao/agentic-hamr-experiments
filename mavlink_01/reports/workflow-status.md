@@ -35,9 +35,27 @@ Project: open_platform | Profile: audited | Updated: 2026-08-21
 | CompGUMBOSpec(RxFirewall).3 | done | 2026-08-21 | Catalog audit: zero scored findings; specification-only because baseline GUMBOX is stale; abstract predicate follow-up recorded |
 | CompGUMBOSpec(RxFirewall).4 | done | 2026-08-21 | UDP abstractions and HLR-5/13/18/15/17 identifiers applied; no catalog findings; CompDev concrete-copy follow-up retained |
 | CompGUMBOSpec(RxFirewall).AP1 | done | 2026-08-21 | Developer approved contract with mandatory CompDev concrete-copy follow-up |
-| CompGUMBOSpec(MavlinkFirewall) | in-progress | 2026-08-21 | Writing HLR-19/21/22 framing, blacklist, reconstruction, and fail-closed contracts |
+| CompGUMBOSpec(MavlinkFirewall) | done | 2026-08-21 | Developer approved HLR-19/21/22 contract |
 | CompGUMBOSpec(MavlinkFirewall).1 | done | 2026-08-21 | HLR-19/21/22 four-lane framing, blacklist, malformed, allowed reconstruction, no-input, and output invariants written |
 | CompGUMBOSpec(MavlinkFirewall).2 | done | 2026-08-21 | Type-check clean after replacing unsupported array-element casts with conversion helpers |
 | CompGUMBOSpec(MavlinkFirewall).3 | done | 2026-08-21 | Specification-only catalog audit: zero scored findings; abstract reconstruction follow-up recorded |
 | CompGUMBOSpec(MavlinkFirewall).4 | done | 2026-08-21 | No catalog revisions required; mandatory CompDev concrete reconstruction/framing tests retained |
-| CompGUMBOSpec(MavlinkFirewall).AP1 | blocked | 2026-08-21 | Awaiting audited contract sign-off |
+| CompGUMBOSpec(MavlinkFirewall).AP1 | done | 2026-08-21 | Developer approved contract with mandatory CompDev reconstruction follow-up |
+| SysGUMBOIntegrationCheck | done | 2026-08-21 | Eight architectural handshakes verified across 32 instantiated checks; non-vacuous pass |
+| SysGUMBOIntegrationCheck.1 | done | 2026-08-21 | Iteration 1 bounds failure; iteration 2 `Integration constraints verified!`; documented integration_constraints directory was not emitted |
+| SysGUMBOIntegrationCheck.2 | done | 2026-08-21 | Diagnosed missing local size guard in udp_length abstraction; no requirement weakness |
+| SysGUMBOIntegrationCheck.3 | done | 2026-08-21 | Moved bounds into named UDP predicates, type-checked, and re-ran Logika successfully |
+| CodeGen | done | 2026-08-21 | ZCU102_Impl Microkit regeneration succeeded; report/attestation emitted; new component/types under project output |
+| CodeGen.1 | done | 2026-08-21 | Developer confirmed Microkit, ../../hamr, and no extra flags |
+| CodeGen.2 | done | 2026-08-21 | Selected Platform.sysml line 13 ZCU102_Impl; reconciled new editable markers; rerun succeeded |
+| CodeGen.3 | done | 2026-08-21 | Output confined to hamr/microkit; report Success/no warnings/errors; stale microkit.system_fixme removed; no removals/orphans |
+| CodeGen.4 | n/a | 2026-08-21 | Regeneration of an existing project, not first generation |
+| SysSchedDef | done | 2026-08-21 | Draft workflow: domain 6 follows Rx domain 5; slots total configured 1950 ms frame |
+| SysSchedDef.1 | done | 2026-08-21 | Added 30 ms pacer and 300 ms MavlinkFirewall monitor slot after RxFirewall |
+| SysSchedDef.2 | n/a | 2026-08-21 | Workflow step is explicitly TBD |
+| SysGUMBOSysSpecCheck | awaiting-approval | 2026-08-21 | HLR-19 whole-system drop property type-checks and all 21 generated VCs verify |
+| SysGUMBOSysSpecCheck.1 | done | 2026-08-21 | Added top-level ZCU102 composition aliases and exact deployment-order schema for all five threads |
+| SysGUMBOSysSpecCheck.2 | done | 2026-08-21 | Added four-lane HLR-19 property: prohibited MAVLink input implies absent MavlinkFirewall output |
+| SysGUMBOSysSpecCheck.3 | done | 2026-08-21 | `sireum hamr sysml tipe` reports Well-formed |
+| SysGUMBOSysSpecCheck.4 | done | 2026-08-21 | Generated `sys_mavlink_firewall_proof`; concrete split/reconstruction library relations supplied; Verus: 21 verified, 0 errors |
+| SysGUMBOSysSpecCheck.AP1 | pending | 2026-08-21 | Awaiting developer approval of system property and proof evidence |

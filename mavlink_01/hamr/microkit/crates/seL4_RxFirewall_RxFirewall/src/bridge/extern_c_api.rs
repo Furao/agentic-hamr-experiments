@@ -19,6 +19,10 @@ extern "C" {
   fn put_EthernetFramesRxOut1(value: *mut open_platform_Data_Model::RawEthernetMessage) -> bool;
   fn put_EthernetFramesRxOut2(value: *mut open_platform_Data_Model::RawEthernetMessage) -> bool;
   fn put_EthernetFramesRxOut3(value: *mut open_platform_Data_Model::RawEthernetMessage) -> bool;
+  fn put_MavlinkFramesOut0(value: *mut open_platform_Data_Model::HeaderPayloadPair) -> bool;
+  fn put_MavlinkFramesOut1(value: *mut open_platform_Data_Model::HeaderPayloadPair) -> bool;
+  fn put_MavlinkFramesOut2(value: *mut open_platform_Data_Model::HeaderPayloadPair) -> bool;
+  fn put_MavlinkFramesOut3(value: *mut open_platform_Data_Model::HeaderPayloadPair) -> bool;
 }
 
 pub fn unsafe_get_EthernetFramesRxIn0() -> Option<open_platform_Data_Model::RawEthernetMessage>
@@ -97,6 +101,34 @@ pub fn unsafe_put_EthernetFramesRxOut3(value: &open_platform_Data_Model::RawEthe
   }
 }
 
+pub fn unsafe_put_MavlinkFramesOut0(value: &open_platform_Data_Model::HeaderPayloadPair) -> bool
+{
+  unsafe {
+    return put_MavlinkFramesOut0(value as *const open_platform_Data_Model::HeaderPayloadPair as *mut open_platform_Data_Model::HeaderPayloadPair);
+  }
+}
+
+pub fn unsafe_put_MavlinkFramesOut1(value: &open_platform_Data_Model::HeaderPayloadPair) -> bool
+{
+  unsafe {
+    return put_MavlinkFramesOut1(value as *const open_platform_Data_Model::HeaderPayloadPair as *mut open_platform_Data_Model::HeaderPayloadPair);
+  }
+}
+
+pub fn unsafe_put_MavlinkFramesOut2(value: &open_platform_Data_Model::HeaderPayloadPair) -> bool
+{
+  unsafe {
+    return put_MavlinkFramesOut2(value as *const open_platform_Data_Model::HeaderPayloadPair as *mut open_platform_Data_Model::HeaderPayloadPair);
+  }
+}
+
+pub fn unsafe_put_MavlinkFramesOut3(value: &open_platform_Data_Model::HeaderPayloadPair) -> bool
+{
+  unsafe {
+    return put_MavlinkFramesOut3(value as *const open_platform_Data_Model::HeaderPayloadPair as *mut open_platform_Data_Model::HeaderPayloadPair);
+  }
+}
+
 //////////////////////////////////////////////////////////////////////////////////
 // Testing Versions
 //////////////////////////////////////////////////////////////////////////////////
@@ -114,6 +146,10 @@ lazy_static::lazy_static! {
   pub static ref OUT_EthernetFramesRxOut1: Mutex<Option<open_platform_Data_Model::RawEthernetMessage>> = Mutex::new(None);
   pub static ref OUT_EthernetFramesRxOut2: Mutex<Option<open_platform_Data_Model::RawEthernetMessage>> = Mutex::new(None);
   pub static ref OUT_EthernetFramesRxOut3: Mutex<Option<open_platform_Data_Model::RawEthernetMessage>> = Mutex::new(None);
+  pub static ref OUT_MavlinkFramesOut0: Mutex<Option<open_platform_Data_Model::HeaderPayloadPair>> = Mutex::new(None);
+  pub static ref OUT_MavlinkFramesOut1: Mutex<Option<open_platform_Data_Model::HeaderPayloadPair>> = Mutex::new(None);
+  pub static ref OUT_MavlinkFramesOut2: Mutex<Option<open_platform_Data_Model::HeaderPayloadPair>> = Mutex::new(None);
+  pub static ref OUT_MavlinkFramesOut3: Mutex<Option<open_platform_Data_Model::HeaderPayloadPair>> = Mutex::new(None);
 }
 
 #[cfg(test)]
@@ -127,6 +163,10 @@ pub fn initialize_test_globals() {
     *OUT_EthernetFramesRxOut1.lock().unwrap_or_else(|e| e.into_inner()) = None;
     *OUT_EthernetFramesRxOut2.lock().unwrap_or_else(|e| e.into_inner()) = None;
     *OUT_EthernetFramesRxOut3.lock().unwrap_or_else(|e| e.into_inner()) = None;
+    *OUT_MavlinkFramesOut0.lock().unwrap_or_else(|e| e.into_inner()) = None;
+    *OUT_MavlinkFramesOut1.lock().unwrap_or_else(|e| e.into_inner()) = None;
+    *OUT_MavlinkFramesOut2.lock().unwrap_or_else(|e| e.into_inner()) = None;
+    *OUT_MavlinkFramesOut3.lock().unwrap_or_else(|e| e.into_inner()) = None;
   }
 }
 
@@ -218,6 +258,42 @@ pub fn put_EthernetFramesRxOut3(value: *mut open_platform_Data_Model::RawEtherne
 {
   unsafe {
     *OUT_EthernetFramesRxOut3.lock().unwrap_or_else(|e| e.into_inner()) = Some(*value);
+    return true;
+  }
+}
+
+#[cfg(test)]
+pub fn put_MavlinkFramesOut0(value: *mut open_platform_Data_Model::HeaderPayloadPair) -> bool
+{
+  unsafe {
+    *OUT_MavlinkFramesOut0.lock().unwrap_or_else(|e| e.into_inner()) = Some(*value);
+    return true;
+  }
+}
+
+#[cfg(test)]
+pub fn put_MavlinkFramesOut1(value: *mut open_platform_Data_Model::HeaderPayloadPair) -> bool
+{
+  unsafe {
+    *OUT_MavlinkFramesOut1.lock().unwrap_or_else(|e| e.into_inner()) = Some(*value);
+    return true;
+  }
+}
+
+#[cfg(test)]
+pub fn put_MavlinkFramesOut2(value: *mut open_platform_Data_Model::HeaderPayloadPair) -> bool
+{
+  unsafe {
+    *OUT_MavlinkFramesOut2.lock().unwrap_or_else(|e| e.into_inner()) = Some(*value);
+    return true;
+  }
+}
+
+#[cfg(test)]
+pub fn put_MavlinkFramesOut3(value: *mut open_platform_Data_Model::HeaderPayloadPair) -> bool
+{
+  unsafe {
+    *OUT_MavlinkFramesOut3.lock().unwrap_or_else(|e| e.into_inner()) = Some(*value);
     return true;
   }
 }

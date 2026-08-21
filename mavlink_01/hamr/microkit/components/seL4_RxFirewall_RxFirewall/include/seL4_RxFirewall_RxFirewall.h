@@ -13,6 +13,10 @@ bool put_EthernetFramesRxOut0(const open_platform_Data_Model_RawEthernetMessage 
 bool put_EthernetFramesRxOut1(const open_platform_Data_Model_RawEthernetMessage *data);
 bool put_EthernetFramesRxOut2(const open_platform_Data_Model_RawEthernetMessage *data);
 bool put_EthernetFramesRxOut3(const open_platform_Data_Model_RawEthernetMessage *data);
+bool put_MavlinkFramesOut0(const open_platform_Data_Model_HeaderPayloadPair *data);
+bool put_MavlinkFramesOut1(const open_platform_Data_Model_HeaderPayloadPair *data);
+bool put_MavlinkFramesOut2(const open_platform_Data_Model_HeaderPayloadPair *data);
+bool put_MavlinkFramesOut3(const open_platform_Data_Model_HeaderPayloadPair *data);
 bool EthernetFramesRxIn0_is_empty(void);
 bool get_EthernetFramesRxIn0_poll(sb_event_counter_t *numDropped, open_platform_Data_Model_RawEthernetMessage *data);
 bool get_EthernetFramesRxIn0(open_platform_Data_Model_RawEthernetMessage *data);

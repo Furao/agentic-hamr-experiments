@@ -18,6 +18,14 @@ volatile sb_queue_open_platform_Data_Model_RawEthernetMessage_1_t *EthernetFrame
 volatile sb_queue_open_platform_Data_Model_RawEthernetMessage_1_t *EthernetFramesTx1_queue_1;
 volatile sb_queue_open_platform_Data_Model_RawEthernetMessage_1_t *EthernetFramesTx2_queue_1;
 volatile sb_queue_open_platform_Data_Model_RawEthernetMessage_1_t *EthernetFramesTx3_queue_1;
+volatile sb_queue_open_platform_Data_Model_RawEthernetMessage_1_t *MavlinkFirewallRx0_queue_1;
+sb_queue_open_platform_Data_Model_RawEthernetMessage_1_Recv_t MavlinkFirewallRx0_recv_queue;
+volatile sb_queue_open_platform_Data_Model_RawEthernetMessage_1_t *MavlinkFirewallRx1_queue_1;
+sb_queue_open_platform_Data_Model_RawEthernetMessage_1_Recv_t MavlinkFirewallRx1_recv_queue;
+volatile sb_queue_open_platform_Data_Model_RawEthernetMessage_1_t *MavlinkFirewallRx2_queue_1;
+sb_queue_open_platform_Data_Model_RawEthernetMessage_1_Recv_t MavlinkFirewallRx2_recv_queue;
+volatile sb_queue_open_platform_Data_Model_RawEthernetMessage_1_t *MavlinkFirewallRx3_queue_1;
+sb_queue_open_platform_Data_Model_RawEthernetMessage_1_Recv_t MavlinkFirewallRx3_recv_queue;
 
 #define PORT_FROM_MON 54
 
@@ -97,6 +105,58 @@ bool put_EthernetFramesTx3(const open_platform_Data_Model_RawEthernetMessage *da
   return true;
 }
 
+bool MavlinkFirewallRx0_is_empty(void) {
+  return sb_queue_open_platform_Data_Model_RawEthernetMessage_1_is_empty(&MavlinkFirewallRx0_recv_queue);
+}
+
+bool get_MavlinkFirewallRx0_poll(sb_event_counter_t *numDropped, open_platform_Data_Model_RawEthernetMessage *data) {
+  return sb_queue_open_platform_Data_Model_RawEthernetMessage_1_dequeue((sb_queue_open_platform_Data_Model_RawEthernetMessage_1_Recv_t *) &MavlinkFirewallRx0_recv_queue, numDropped, data);
+}
+
+bool get_MavlinkFirewallRx0(open_platform_Data_Model_RawEthernetMessage *data) {
+  sb_event_counter_t numDropped;
+  return get_MavlinkFirewallRx0_poll (&numDropped, data);
+}
+
+bool MavlinkFirewallRx1_is_empty(void) {
+  return sb_queue_open_platform_Data_Model_RawEthernetMessage_1_is_empty(&MavlinkFirewallRx1_recv_queue);
+}
+
+bool get_MavlinkFirewallRx1_poll(sb_event_counter_t *numDropped, open_platform_Data_Model_RawEthernetMessage *data) {
+  return sb_queue_open_platform_Data_Model_RawEthernetMessage_1_dequeue((sb_queue_open_platform_Data_Model_RawEthernetMessage_1_Recv_t *) &MavlinkFirewallRx1_recv_queue, numDropped, data);
+}
+
+bool get_MavlinkFirewallRx1(open_platform_Data_Model_RawEthernetMessage *data) {
+  sb_event_counter_t numDropped;
+  return get_MavlinkFirewallRx1_poll (&numDropped, data);
+}
+
+bool MavlinkFirewallRx2_is_empty(void) {
+  return sb_queue_open_platform_Data_Model_RawEthernetMessage_1_is_empty(&MavlinkFirewallRx2_recv_queue);
+}
+
+bool get_MavlinkFirewallRx2_poll(sb_event_counter_t *numDropped, open_platform_Data_Model_RawEthernetMessage *data) {
+  return sb_queue_open_platform_Data_Model_RawEthernetMessage_1_dequeue((sb_queue_open_platform_Data_Model_RawEthernetMessage_1_Recv_t *) &MavlinkFirewallRx2_recv_queue, numDropped, data);
+}
+
+bool get_MavlinkFirewallRx2(open_platform_Data_Model_RawEthernetMessage *data) {
+  sb_event_counter_t numDropped;
+  return get_MavlinkFirewallRx2_poll (&numDropped, data);
+}
+
+bool MavlinkFirewallRx3_is_empty(void) {
+  return sb_queue_open_platform_Data_Model_RawEthernetMessage_1_is_empty(&MavlinkFirewallRx3_recv_queue);
+}
+
+bool get_MavlinkFirewallRx3_poll(sb_event_counter_t *numDropped, open_platform_Data_Model_RawEthernetMessage *data) {
+  return sb_queue_open_platform_Data_Model_RawEthernetMessage_1_dequeue((sb_queue_open_platform_Data_Model_RawEthernetMessage_1_Recv_t *) &MavlinkFirewallRx3_recv_queue, numDropped, data);
+}
+
+bool get_MavlinkFirewallRx3(open_platform_Data_Model_RawEthernetMessage *data) {
+  sb_event_counter_t numDropped;
+  return get_MavlinkFirewallRx3_poll (&numDropped, data);
+}
+
 void init(void) {
   sb_queue_open_platform_Data_Model_RawEthernetMessage_1_Recv_init(&FirewallRx0_recv_queue, (sb_queue_open_platform_Data_Model_RawEthernetMessage_1_t *) FirewallRx0_queue_1);
 
@@ -113,6 +173,14 @@ void init(void) {
   sb_queue_open_platform_Data_Model_RawEthernetMessage_1_init((sb_queue_open_platform_Data_Model_RawEthernetMessage_1_t *) EthernetFramesTx2_queue_1);
 
   sb_queue_open_platform_Data_Model_RawEthernetMessage_1_init((sb_queue_open_platform_Data_Model_RawEthernetMessage_1_t *) EthernetFramesTx3_queue_1);
+
+  sb_queue_open_platform_Data_Model_RawEthernetMessage_1_Recv_init(&MavlinkFirewallRx0_recv_queue, (sb_queue_open_platform_Data_Model_RawEthernetMessage_1_t *) MavlinkFirewallRx0_queue_1);
+
+  sb_queue_open_platform_Data_Model_RawEthernetMessage_1_Recv_init(&MavlinkFirewallRx1_recv_queue, (sb_queue_open_platform_Data_Model_RawEthernetMessage_1_t *) MavlinkFirewallRx1_queue_1);
+
+  sb_queue_open_platform_Data_Model_RawEthernetMessage_1_Recv_init(&MavlinkFirewallRx2_recv_queue, (sb_queue_open_platform_Data_Model_RawEthernetMessage_1_t *) MavlinkFirewallRx2_queue_1);
+
+  sb_queue_open_platform_Data_Model_RawEthernetMessage_1_Recv_init(&MavlinkFirewallRx3_recv_queue, (sb_queue_open_platform_Data_Model_RawEthernetMessage_1_t *) MavlinkFirewallRx3_queue_1);
 
   seL4_ArduPilot_ArduPilot_initialize();
 }

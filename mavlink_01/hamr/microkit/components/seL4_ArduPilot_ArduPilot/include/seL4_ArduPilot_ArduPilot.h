@@ -25,3 +25,15 @@ bool put_EthernetFramesTx0(const open_platform_Data_Model_RawEthernetMessage *da
 bool put_EthernetFramesTx1(const open_platform_Data_Model_RawEthernetMessage *data);
 bool put_EthernetFramesTx2(const open_platform_Data_Model_RawEthernetMessage *data);
 bool put_EthernetFramesTx3(const open_platform_Data_Model_RawEthernetMessage *data);
+bool MavlinkFirewallRx0_is_empty(void);
+bool get_MavlinkFirewallRx0_poll(sb_event_counter_t *numDropped, open_platform_Data_Model_RawEthernetMessage *data);
+bool get_MavlinkFirewallRx0(open_platform_Data_Model_RawEthernetMessage *data);
+bool MavlinkFirewallRx1_is_empty(void);
+bool get_MavlinkFirewallRx1_poll(sb_event_counter_t *numDropped, open_platform_Data_Model_RawEthernetMessage *data);
+bool get_MavlinkFirewallRx1(open_platform_Data_Model_RawEthernetMessage *data);
+bool MavlinkFirewallRx2_is_empty(void);
+bool get_MavlinkFirewallRx2_poll(sb_event_counter_t *numDropped, open_platform_Data_Model_RawEthernetMessage *data);
+bool get_MavlinkFirewallRx2(open_platform_Data_Model_RawEthernetMessage *data);
+bool MavlinkFirewallRx3_is_empty(void);
+bool get_MavlinkFirewallRx3_poll(sb_event_counter_t *numDropped, open_platform_Data_Model_RawEthernetMessage *data);
+bool get_MavlinkFirewallRx3(open_platform_Data_Model_RawEthernetMessage *data);

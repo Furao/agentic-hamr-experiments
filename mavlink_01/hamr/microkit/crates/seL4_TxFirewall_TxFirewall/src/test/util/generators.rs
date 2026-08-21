@@ -79,6 +79,34 @@ pub fn open_platform_Data_Model_RawEthernetMessage_strategy_cust<u8_strategy: St
   })
 }
 
+pub fn open_platform_Data_Model_EthernetUdpHeader_strategy_default() -> impl Strategy<Value = open_platform_Data_Model::EthernetUdpHeader>
+{
+  open_platform_Data_Model_EthernetUdpHeader_strategy_cust(any::<u8>())
+}
+
+pub fn open_platform_Data_Model_EthernetUdpHeader_strategy_cust<u8_strategy: Strategy<Value = u8>> (base_strategy: u8_strategy) -> impl Strategy<Value = open_platform_Data_Model::EthernetUdpHeader>
+{
+  proptest::collection::vec(base_strategy, open_platform_Data_Model::open_platform_Data_Model_EthernetUdpHeader_DIM_0)
+    .prop_map(|v| {
+      let boxed: Box<[u8; open_platform_Data_Model::open_platform_Data_Model_EthernetUdpHeader_DIM_0]> = v.into_boxed_slice().try_into().unwrap();
+      *boxed
+  })
+}
+
+pub fn open_platform_Data_Model_MavlinkPayload_strategy_default() -> impl Strategy<Value = open_platform_Data_Model::MavlinkPayload>
+{
+  open_platform_Data_Model_MavlinkPayload_strategy_cust(any::<u8>())
+}
+
+pub fn open_platform_Data_Model_MavlinkPayload_strategy_cust<u8_strategy: Strategy<Value = u8>> (base_strategy: u8_strategy) -> impl Strategy<Value = open_platform_Data_Model::MavlinkPayload>
+{
+  proptest::collection::vec(base_strategy, open_platform_Data_Model::open_platform_Data_Model_MavlinkPayload_DIM_0)
+    .prop_map(|v| {
+      let boxed: Box<[u8; open_platform_Data_Model::open_platform_Data_Model_MavlinkPayload_DIM_0]> = v.into_boxed_slice().try_into().unwrap();
+      *boxed
+  })
+}
+
 pub fn open_platform_Data_Model_u16Array_strategy_default() -> impl Strategy<Value = open_platform_Data_Model::u16Array>
 {
   open_platform_Data_Model_u16Array_strategy_cust(any::<u16>())
@@ -109,5 +137,30 @@ pub fn open_platform_Data_Model_SizedEthernetMessage_Impl_strategy_cust
 {
   (amessage_strategy, sz_strategy).prop_map(|(amessage, sz)| {
     open_platform_Data_Model::SizedEthernetMessage_Impl { amessage, sz }
+  })
+}
+
+pub fn open_platform_Data_Model_HeaderPayloadPair_strategy_default() -> impl Strategy<Value = open_platform_Data_Model::HeaderPayloadPair>
+{
+  open_platform_Data_Model_HeaderPayloadPair_strategy_cust(
+    open_platform_Data_Model_EthernetUdpHeader_strategy_default(),
+    any::<u16>(),
+    open_platform_Data_Model_MavlinkPayload_strategy_default(),
+    any::<u16>()
+  )
+}
+
+pub fn open_platform_Data_Model_HeaderPayloadPair_strategy_cust
+  <header_open_platform_Data_Model_EthernetUdpHeader_strategy: Strategy<Value = open_platform_Data_Model::EthernetUdpHeader>, 
+   header_length_u16_strategy: Strategy<Value = u16>, 
+   payload_open_platform_Data_Model_MavlinkPayload_strategy: Strategy<Value = open_platform_Data_Model::MavlinkPayload>, 
+   payload_length_u16_strategy: Strategy<Value = u16>> (
+  header_strategy: header_open_platform_Data_Model_EthernetUdpHeader_strategy,
+  header_length_strategy: header_length_u16_strategy,
+  payload_strategy: payload_open_platform_Data_Model_MavlinkPayload_strategy,
+  payload_length_strategy: payload_length_u16_strategy) -> impl Strategy<Value = open_platform_Data_Model::HeaderPayloadPair>
+{
+  (header_strategy, header_length_strategy, payload_strategy, payload_length_strategy).prop_map(|(header, header_length, payload, payload_length)| {
+    open_platform_Data_Model::HeaderPayloadPair { header, header_length, payload, payload_length }
   })
 }

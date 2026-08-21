@@ -14,67 +14,277 @@ macro_rules! impliesL {
   };
 }
 
+/** I-Guar: Integration constraint on RxFirewall's outgoing event data port EthernetFramesRxOut0
+  *
+  * guarantee hlr_05_13_direct0_is_allowed
+  */
+pub fn I_Guar_EthernetFramesRxOut0(EthernetFramesRxOut0: open_platform_Data_Model::RawEthernetMessage) -> bool
+{
+  GumboLib::rx_direct_allowed(EthernetFramesRxOut0)
+}
+
+/** I-Guar: Integration constraint on RxFirewall's outgoing event data port EthernetFramesRxOut0
+  *
+  * guarantee hlr_05_13_direct0_is_allowed
+  */
+pub fn I_Guar_Guard_EthernetFramesRxOut0(EthernetFramesRxOut0: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+{
+  implies!(
+    EthernetFramesRxOut0.is_some(),
+    I_Guar_EthernetFramesRxOut0(EthernetFramesRxOut0.unwrap())
+  )
+}
+
+/** I-Guar: Integration constraint on RxFirewall's outgoing event data port EthernetFramesRxOut1
+  *
+  * guarantee hlr_05_13_direct1_is_allowed
+  */
+pub fn I_Guar_EthernetFramesRxOut1(EthernetFramesRxOut1: open_platform_Data_Model::RawEthernetMessage) -> bool
+{
+  GumboLib::rx_direct_allowed(EthernetFramesRxOut1)
+}
+
+/** I-Guar: Integration constraint on RxFirewall's outgoing event data port EthernetFramesRxOut1
+  *
+  * guarantee hlr_05_13_direct1_is_allowed
+  */
+pub fn I_Guar_Guard_EthernetFramesRxOut1(EthernetFramesRxOut1: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+{
+  implies!(
+    EthernetFramesRxOut1.is_some(),
+    I_Guar_EthernetFramesRxOut1(EthernetFramesRxOut1.unwrap())
+  )
+}
+
+/** I-Guar: Integration constraint on RxFirewall's outgoing event data port EthernetFramesRxOut2
+  *
+  * guarantee hlr_05_13_direct2_is_allowed
+  */
+pub fn I_Guar_EthernetFramesRxOut2(EthernetFramesRxOut2: open_platform_Data_Model::RawEthernetMessage) -> bool
+{
+  GumboLib::rx_direct_allowed(EthernetFramesRxOut2)
+}
+
+/** I-Guar: Integration constraint on RxFirewall's outgoing event data port EthernetFramesRxOut2
+  *
+  * guarantee hlr_05_13_direct2_is_allowed
+  */
+pub fn I_Guar_Guard_EthernetFramesRxOut2(EthernetFramesRxOut2: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+{
+  implies!(
+    EthernetFramesRxOut2.is_some(),
+    I_Guar_EthernetFramesRxOut2(EthernetFramesRxOut2.unwrap())
+  )
+}
+
+/** I-Guar: Integration constraint on RxFirewall's outgoing event data port EthernetFramesRxOut3
+  *
+  * guarantee hlr_05_13_direct3_is_allowed
+  */
+pub fn I_Guar_EthernetFramesRxOut3(EthernetFramesRxOut3: open_platform_Data_Model::RawEthernetMessage) -> bool
+{
+  GumboLib::rx_direct_allowed(EthernetFramesRxOut3)
+}
+
+/** I-Guar: Integration constraint on RxFirewall's outgoing event data port EthernetFramesRxOut3
+  *
+  * guarantee hlr_05_13_direct3_is_allowed
+  */
+pub fn I_Guar_Guard_EthernetFramesRxOut3(EthernetFramesRxOut3: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+{
+  implies!(
+    EthernetFramesRxOut3.is_some(),
+    I_Guar_EthernetFramesRxOut3(EthernetFramesRxOut3.unwrap())
+  )
+}
+
+/** I-Guar: Integration constraint on RxFirewall's outgoing event data port MavlinkFramesOut0
+  *
+  * guarantee hlr_18_mav0_is_well_sized
+  */
+pub fn I_Guar_MavlinkFramesOut0(MavlinkFramesOut0: open_platform_Data_Model::HeaderPayloadPair) -> bool
+{
+  GumboLib::valid_header_payload_pair(MavlinkFramesOut0)
+}
+
+/** I-Guar: Integration constraint on RxFirewall's outgoing event data port MavlinkFramesOut0
+  *
+  * guarantee hlr_18_mav0_is_well_sized
+  */
+pub fn I_Guar_Guard_MavlinkFramesOut0(MavlinkFramesOut0: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
+{
+  implies!(
+    MavlinkFramesOut0.is_some(),
+    I_Guar_MavlinkFramesOut0(MavlinkFramesOut0.unwrap())
+  )
+}
+
+/** I-Guar: Integration constraint on RxFirewall's outgoing event data port MavlinkFramesOut1
+  *
+  * guarantee hlr_18_mav1_is_well_sized
+  */
+pub fn I_Guar_MavlinkFramesOut1(MavlinkFramesOut1: open_platform_Data_Model::HeaderPayloadPair) -> bool
+{
+  GumboLib::valid_header_payload_pair(MavlinkFramesOut1)
+}
+
+/** I-Guar: Integration constraint on RxFirewall's outgoing event data port MavlinkFramesOut1
+  *
+  * guarantee hlr_18_mav1_is_well_sized
+  */
+pub fn I_Guar_Guard_MavlinkFramesOut1(MavlinkFramesOut1: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
+{
+  implies!(
+    MavlinkFramesOut1.is_some(),
+    I_Guar_MavlinkFramesOut1(MavlinkFramesOut1.unwrap())
+  )
+}
+
+/** I-Guar: Integration constraint on RxFirewall's outgoing event data port MavlinkFramesOut2
+  *
+  * guarantee hlr_18_mav2_is_well_sized
+  */
+pub fn I_Guar_MavlinkFramesOut2(MavlinkFramesOut2: open_platform_Data_Model::HeaderPayloadPair) -> bool
+{
+  GumboLib::valid_header_payload_pair(MavlinkFramesOut2)
+}
+
+/** I-Guar: Integration constraint on RxFirewall's outgoing event data port MavlinkFramesOut2
+  *
+  * guarantee hlr_18_mav2_is_well_sized
+  */
+pub fn I_Guar_Guard_MavlinkFramesOut2(MavlinkFramesOut2: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
+{
+  implies!(
+    MavlinkFramesOut2.is_some(),
+    I_Guar_MavlinkFramesOut2(MavlinkFramesOut2.unwrap())
+  )
+}
+
+/** I-Guar: Integration constraint on RxFirewall's outgoing event data port MavlinkFramesOut3
+  *
+  * guarantee hlr_18_mav3_is_well_sized
+  */
+pub fn I_Guar_MavlinkFramesOut3(MavlinkFramesOut3: open_platform_Data_Model::HeaderPayloadPair) -> bool
+{
+  GumboLib::valid_header_payload_pair(MavlinkFramesOut3)
+}
+
+/** I-Guar: Integration constraint on RxFirewall's outgoing event data port MavlinkFramesOut3
+  *
+  * guarantee hlr_18_mav3_is_well_sized
+  */
+pub fn I_Guar_Guard_MavlinkFramesOut3(MavlinkFramesOut3: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
+{
+  implies!(
+    MavlinkFramesOut3.is_some(),
+    I_Guar_MavlinkFramesOut3(MavlinkFramesOut3.unwrap())
+  )
+}
+
+/** IEP-Post: Initialize Entrypoint Post-Condition
+  *
+  * @param api_EthernetFramesRxOut0 outgoing event data port
+  * @param api_EthernetFramesRxOut1 outgoing event data port
+  * @param api_EthernetFramesRxOut2 outgoing event data port
+  * @param api_EthernetFramesRxOut3 outgoing event data port
+  * @param api_MavlinkFramesOut0 outgoing event data port
+  * @param api_MavlinkFramesOut1 outgoing event data port
+  * @param api_MavlinkFramesOut2 outgoing event data port
+  * @param api_MavlinkFramesOut3 outgoing event data port
+  */
+pub fn initialize_IEP_Post(
+  api_EthernetFramesRxOut0: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_EthernetFramesRxOut1: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_EthernetFramesRxOut2: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_EthernetFramesRxOut3: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut0: Option<open_platform_Data_Model::HeaderPayloadPair>,
+  api_MavlinkFramesOut1: Option<open_platform_Data_Model::HeaderPayloadPair>,
+  api_MavlinkFramesOut2: Option<open_platform_Data_Model::HeaderPayloadPair>,
+  api_MavlinkFramesOut3: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
+{
+  // I-Guar-Guard: Integration constraints for RxFirewall's outgoing ports"
+  I_Guar_Guard_EthernetFramesRxOut0(api_EthernetFramesRxOut0) &
+  I_Guar_Guard_EthernetFramesRxOut1(api_EthernetFramesRxOut1) &
+  I_Guar_Guard_EthernetFramesRxOut2(api_EthernetFramesRxOut2) &
+  I_Guar_Guard_EthernetFramesRxOut3(api_EthernetFramesRxOut3) &
+  I_Guar_Guard_MavlinkFramesOut0(api_MavlinkFramesOut0) &
+  I_Guar_Guard_MavlinkFramesOut1(api_MavlinkFramesOut1) &
+  I_Guar_Guard_MavlinkFramesOut2(api_MavlinkFramesOut2) &
+  I_Guar_Guard_MavlinkFramesOut3(api_MavlinkFramesOut3)
+}
+
 /** Compute Entrypoint Contract
   *
-  * guarantee hlr_05_rx0_can_send_arp
+  * guarantee hlr_05_rx0_copy_arp
   * @param api_EthernetFramesRxIn0 incoming event data port
   * @param api_EthernetFramesRxOut0 outgoing event data port
+  * @param api_MavlinkFramesOut0 outgoing event data port
   */
-pub fn compute_spec_hlr_05_rx0_can_send_arp_guarantee(
+pub fn compute_spec_hlr_05_rx0_copy_arp_guarantee(
   api_EthernetFramesRxIn0: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut0: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut0: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut0: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
   implies!(
     api_EthernetFramesRxIn0.is_some() && GumboLib::valid_arp(api_EthernetFramesRxIn0.unwrap()),
     api_EthernetFramesRxOut0.is_some() &&
-      (api_EthernetFramesRxIn0.unwrap() == api_EthernetFramesRxOut0.unwrap()))
+      (api_EthernetFramesRxOut0.unwrap() == api_EthernetFramesRxIn0.unwrap()) &&
+      api_MavlinkFramesOut0.is_none())
 }
 
 /** Compute Entrypoint Contract
   *
-  * guarantee hlr_06_rx0_can_send_ipv4_tcp
+  * guarantee hlr_13_rx0_copy_allowed_udp
   * @param api_EthernetFramesRxIn0 incoming event data port
   * @param api_EthernetFramesRxOut0 outgoing event data port
+  * @param api_MavlinkFramesOut0 outgoing event data port
   */
-pub fn compute_spec_hlr_06_rx0_can_send_ipv4_tcp_guarantee(
+pub fn compute_spec_hlr_13_rx0_copy_allowed_udp_guarantee(
   api_EthernetFramesRxIn0: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut0: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut0: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut0: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
   implies!(
-    api_EthernetFramesRxIn0.is_some() && GumboLib::valid_ipv4_tcp_port(api_EthernetFramesRxIn0.unwrap()),
+    api_EthernetFramesRxIn0.is_some() && GumboLib::rx_direct_udp_allowed(api_EthernetFramesRxIn0.unwrap()),
     api_EthernetFramesRxOut0.is_some() &&
-      (api_EthernetFramesRxIn0.unwrap() == api_EthernetFramesRxOut0.unwrap()))
+      (api_EthernetFramesRxOut0.unwrap() == api_EthernetFramesRxIn0.unwrap()) &&
+      api_MavlinkFramesOut0.is_none())
 }
 
 /** Compute Entrypoint Contract
   *
-  * guarantee hlr_13_rx0_can_send_ipv4_udp
+  * guarantee hlr_18_rx0_route_mavlink
   * @param api_EthernetFramesRxIn0 incoming event data port
   * @param api_EthernetFramesRxOut0 outgoing event data port
+  * @param api_MavlinkFramesOut0 outgoing event data port
   */
-pub fn compute_spec_hlr_13_rx0_can_send_ipv4_udp_guarantee(
+pub fn compute_spec_hlr_18_rx0_route_mavlink_guarantee(
   api_EthernetFramesRxIn0: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut0: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut0: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut0: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
   implies!(
-    api_EthernetFramesRxIn0.is_some() && GumboLib::valid_ipv4_udp_port(api_EthernetFramesRxIn0.unwrap()),
-    api_EthernetFramesRxOut0.is_some() &&
-      (api_EthernetFramesRxIn0.unwrap() == api_EthernetFramesRxOut0.unwrap()))
+    api_EthernetFramesRxIn0.is_some() && GumboLib::rx_route_to_mavlink(api_EthernetFramesRxIn0.unwrap()),
+    api_EthernetFramesRxOut0.is_none() && api_MavlinkFramesOut0.is_some() &&
+      GumboLib::frame_matches_header_payload_pair(api_EthernetFramesRxIn0.unwrap(), api_MavlinkFramesOut0.unwrap()))
 }
 
 /** Compute Entrypoint Contract
   *
-  * guarantee hlr_15_rx0_disallow
+  * guarantee hlr_15_rx0_drop_disallowed
   * @param api_EthernetFramesRxIn0 incoming event data port
   * @param api_EthernetFramesRxOut0 outgoing event data port
+  * @param api_MavlinkFramesOut0 outgoing event data port
   */
-pub fn compute_spec_hlr_15_rx0_disallow_guarantee(
+pub fn compute_spec_hlr_15_rx0_drop_disallowed_guarantee(
   api_EthernetFramesRxIn0: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut0: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut0: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut0: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
   implies!(
     api_EthernetFramesRxIn0.is_some() && !(GumboLib::rx_allow_outbound_frame(api_EthernetFramesRxIn0.unwrap())),
-    api_EthernetFramesRxOut0.is_none())
+    api_EthernetFramesRxOut0.is_none() && api_MavlinkFramesOut0.is_none())
 }
 
 /** Compute Entrypoint Contract
@@ -82,75 +292,89 @@ pub fn compute_spec_hlr_15_rx0_disallow_guarantee(
   * guarantee hlr_17_rx0_no_input
   * @param api_EthernetFramesRxIn0 incoming event data port
   * @param api_EthernetFramesRxOut0 outgoing event data port
+  * @param api_MavlinkFramesOut0 outgoing event data port
   */
 pub fn compute_spec_hlr_17_rx0_no_input_guarantee(
   api_EthernetFramesRxIn0: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut0: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut0: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut0: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
-  api_EthernetFramesRxIn0.is_some() | api_EthernetFramesRxOut0.is_none()
+  implies!(
+    !(api_EthernetFramesRxIn0.is_some()),
+    api_EthernetFramesRxOut0.is_none() && api_MavlinkFramesOut0.is_none())
 }
 
 /** Compute Entrypoint Contract
   *
-  * guarantee hlr_05_rx1_can_send_arp
+  * guarantee hlr_05_rx1_copy_arp
   * @param api_EthernetFramesRxIn1 incoming event data port
   * @param api_EthernetFramesRxOut1 outgoing event data port
+  * @param api_MavlinkFramesOut1 outgoing event data port
   */
-pub fn compute_spec_hlr_05_rx1_can_send_arp_guarantee(
+pub fn compute_spec_hlr_05_rx1_copy_arp_guarantee(
   api_EthernetFramesRxIn1: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut1: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut1: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut1: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
   implies!(
     api_EthernetFramesRxIn1.is_some() && GumboLib::valid_arp(api_EthernetFramesRxIn1.unwrap()),
     api_EthernetFramesRxOut1.is_some() &&
-      (api_EthernetFramesRxIn1.unwrap() == api_EthernetFramesRxOut1.unwrap()))
+      (api_EthernetFramesRxOut1.unwrap() == api_EthernetFramesRxIn1.unwrap()) &&
+      api_MavlinkFramesOut1.is_none())
 }
 
 /** Compute Entrypoint Contract
   *
-  * guarantee hlr_06_rx1_can_send_ipv4_tcp
+  * guarantee hlr_13_rx1_copy_allowed_udp
   * @param api_EthernetFramesRxIn1 incoming event data port
   * @param api_EthernetFramesRxOut1 outgoing event data port
+  * @param api_MavlinkFramesOut1 outgoing event data port
   */
-pub fn compute_spec_hlr_06_rx1_can_send_ipv4_tcp_guarantee(
+pub fn compute_spec_hlr_13_rx1_copy_allowed_udp_guarantee(
   api_EthernetFramesRxIn1: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut1: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut1: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut1: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
   implies!(
-    api_EthernetFramesRxIn1.is_some() && GumboLib::valid_ipv4_tcp_port(api_EthernetFramesRxIn1.unwrap()),
+    api_EthernetFramesRxIn1.is_some() && GumboLib::rx_direct_udp_allowed(api_EthernetFramesRxIn1.unwrap()),
     api_EthernetFramesRxOut1.is_some() &&
-      (api_EthernetFramesRxIn1.unwrap() == api_EthernetFramesRxOut1.unwrap()))
+      (api_EthernetFramesRxOut1.unwrap() == api_EthernetFramesRxIn1.unwrap()) &&
+      api_MavlinkFramesOut1.is_none())
 }
 
 /** Compute Entrypoint Contract
   *
-  * guarantee hlr_13_rx1_can_send_ipv4_udp
+  * guarantee hlr_18_rx1_route_mavlink
   * @param api_EthernetFramesRxIn1 incoming event data port
   * @param api_EthernetFramesRxOut1 outgoing event data port
+  * @param api_MavlinkFramesOut1 outgoing event data port
   */
-pub fn compute_spec_hlr_13_rx1_can_send_ipv4_udp_guarantee(
+pub fn compute_spec_hlr_18_rx1_route_mavlink_guarantee(
   api_EthernetFramesRxIn1: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut1: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut1: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut1: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
   implies!(
-    api_EthernetFramesRxIn1.is_some() && GumboLib::valid_ipv4_udp_port(api_EthernetFramesRxIn1.unwrap()),
-    api_EthernetFramesRxOut1.is_some() &&
-      (api_EthernetFramesRxIn1.unwrap() == api_EthernetFramesRxOut1.unwrap()))
+    api_EthernetFramesRxIn1.is_some() && GumboLib::rx_route_to_mavlink(api_EthernetFramesRxIn1.unwrap()),
+    api_EthernetFramesRxOut1.is_none() && api_MavlinkFramesOut1.is_some() &&
+      GumboLib::frame_matches_header_payload_pair(api_EthernetFramesRxIn1.unwrap(), api_MavlinkFramesOut1.unwrap()))
 }
 
 /** Compute Entrypoint Contract
   *
-  * guarantee hlr_15_rx1_disallow
+  * guarantee hlr_15_rx1_drop_disallowed
   * @param api_EthernetFramesRxIn1 incoming event data port
   * @param api_EthernetFramesRxOut1 outgoing event data port
+  * @param api_MavlinkFramesOut1 outgoing event data port
   */
-pub fn compute_spec_hlr_15_rx1_disallow_guarantee(
+pub fn compute_spec_hlr_15_rx1_drop_disallowed_guarantee(
   api_EthernetFramesRxIn1: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut1: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut1: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut1: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
   implies!(
     api_EthernetFramesRxIn1.is_some() && !(GumboLib::rx_allow_outbound_frame(api_EthernetFramesRxIn1.unwrap())),
-    api_EthernetFramesRxOut1.is_none())
+    api_EthernetFramesRxOut1.is_none() && api_MavlinkFramesOut1.is_none())
 }
 
 /** Compute Entrypoint Contract
@@ -158,75 +382,89 @@ pub fn compute_spec_hlr_15_rx1_disallow_guarantee(
   * guarantee hlr_17_rx1_no_input
   * @param api_EthernetFramesRxIn1 incoming event data port
   * @param api_EthernetFramesRxOut1 outgoing event data port
+  * @param api_MavlinkFramesOut1 outgoing event data port
   */
 pub fn compute_spec_hlr_17_rx1_no_input_guarantee(
   api_EthernetFramesRxIn1: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut1: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut1: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut1: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
-  api_EthernetFramesRxIn1.is_some() | api_EthernetFramesRxOut1.is_none()
+  implies!(
+    !(api_EthernetFramesRxIn1.is_some()),
+    api_EthernetFramesRxOut1.is_none() && api_MavlinkFramesOut1.is_none())
 }
 
 /** Compute Entrypoint Contract
   *
-  * guarantee hlr_05_rx2_can_send_arp
+  * guarantee hlr_05_rx2_copy_arp
   * @param api_EthernetFramesRxIn2 incoming event data port
   * @param api_EthernetFramesRxOut2 outgoing event data port
+  * @param api_MavlinkFramesOut2 outgoing event data port
   */
-pub fn compute_spec_hlr_05_rx2_can_send_arp_guarantee(
+pub fn compute_spec_hlr_05_rx2_copy_arp_guarantee(
   api_EthernetFramesRxIn2: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut2: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut2: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut2: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
   implies!(
     api_EthernetFramesRxIn2.is_some() && GumboLib::valid_arp(api_EthernetFramesRxIn2.unwrap()),
     api_EthernetFramesRxOut2.is_some() &&
-      (api_EthernetFramesRxIn2.unwrap() == api_EthernetFramesRxOut2.unwrap()))
+      (api_EthernetFramesRxOut2.unwrap() == api_EthernetFramesRxIn2.unwrap()) &&
+      api_MavlinkFramesOut2.is_none())
 }
 
 /** Compute Entrypoint Contract
   *
-  * guarantee hlr_06_rx2_can_send_ipv4_tcp
+  * guarantee hlr_13_rx2_copy_allowed_udp
   * @param api_EthernetFramesRxIn2 incoming event data port
   * @param api_EthernetFramesRxOut2 outgoing event data port
+  * @param api_MavlinkFramesOut2 outgoing event data port
   */
-pub fn compute_spec_hlr_06_rx2_can_send_ipv4_tcp_guarantee(
+pub fn compute_spec_hlr_13_rx2_copy_allowed_udp_guarantee(
   api_EthernetFramesRxIn2: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut2: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut2: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut2: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
   implies!(
-    api_EthernetFramesRxIn2.is_some() && GumboLib::valid_ipv4_tcp_port(api_EthernetFramesRxIn2.unwrap()),
+    api_EthernetFramesRxIn2.is_some() && GumboLib::rx_direct_udp_allowed(api_EthernetFramesRxIn2.unwrap()),
     api_EthernetFramesRxOut2.is_some() &&
-      (api_EthernetFramesRxIn2.unwrap() == api_EthernetFramesRxOut2.unwrap()))
+      (api_EthernetFramesRxOut2.unwrap() == api_EthernetFramesRxIn2.unwrap()) &&
+      api_MavlinkFramesOut2.is_none())
 }
 
 /** Compute Entrypoint Contract
   *
-  * guarantee hlr_13_rx2_can_send_ipv4_udp
+  * guarantee hlr_18_rx2_route_mavlink
   * @param api_EthernetFramesRxIn2 incoming event data port
   * @param api_EthernetFramesRxOut2 outgoing event data port
+  * @param api_MavlinkFramesOut2 outgoing event data port
   */
-pub fn compute_spec_hlr_13_rx2_can_send_ipv4_udp_guarantee(
+pub fn compute_spec_hlr_18_rx2_route_mavlink_guarantee(
   api_EthernetFramesRxIn2: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut2: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut2: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut2: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
   implies!(
-    api_EthernetFramesRxIn2.is_some() && GumboLib::valid_ipv4_udp_port(api_EthernetFramesRxIn2.unwrap()),
-    api_EthernetFramesRxOut2.is_some() &&
-      (api_EthernetFramesRxIn2.unwrap() == api_EthernetFramesRxOut2.unwrap()))
+    api_EthernetFramesRxIn2.is_some() && GumboLib::rx_route_to_mavlink(api_EthernetFramesRxIn2.unwrap()),
+    api_EthernetFramesRxOut2.is_none() && api_MavlinkFramesOut2.is_some() &&
+      GumboLib::frame_matches_header_payload_pair(api_EthernetFramesRxIn2.unwrap(), api_MavlinkFramesOut2.unwrap()))
 }
 
 /** Compute Entrypoint Contract
   *
-  * guarantee hlr_15_rx2_disallow
+  * guarantee hlr_15_rx2_drop_disallowed
   * @param api_EthernetFramesRxIn2 incoming event data port
   * @param api_EthernetFramesRxOut2 outgoing event data port
+  * @param api_MavlinkFramesOut2 outgoing event data port
   */
-pub fn compute_spec_hlr_15_rx2_disallow_guarantee(
+pub fn compute_spec_hlr_15_rx2_drop_disallowed_guarantee(
   api_EthernetFramesRxIn2: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut2: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut2: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut2: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
   implies!(
     api_EthernetFramesRxIn2.is_some() && !(GumboLib::rx_allow_outbound_frame(api_EthernetFramesRxIn2.unwrap())),
-    api_EthernetFramesRxOut2.is_none())
+    api_EthernetFramesRxOut2.is_none() && api_MavlinkFramesOut2.is_none())
 }
 
 /** Compute Entrypoint Contract
@@ -234,75 +472,89 @@ pub fn compute_spec_hlr_15_rx2_disallow_guarantee(
   * guarantee hlr_17_rx2_no_input
   * @param api_EthernetFramesRxIn2 incoming event data port
   * @param api_EthernetFramesRxOut2 outgoing event data port
+  * @param api_MavlinkFramesOut2 outgoing event data port
   */
 pub fn compute_spec_hlr_17_rx2_no_input_guarantee(
   api_EthernetFramesRxIn2: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut2: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut2: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut2: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
-  api_EthernetFramesRxIn2.is_some() | api_EthernetFramesRxOut2.is_none()
+  implies!(
+    !(api_EthernetFramesRxIn2.is_some()),
+    api_EthernetFramesRxOut2.is_none() && api_MavlinkFramesOut2.is_none())
 }
 
 /** Compute Entrypoint Contract
   *
-  * guarantee hlr_05_rx3_can_send_arp
+  * guarantee hlr_05_rx3_copy_arp
   * @param api_EthernetFramesRxIn3 incoming event data port
   * @param api_EthernetFramesRxOut3 outgoing event data port
+  * @param api_MavlinkFramesOut3 outgoing event data port
   */
-pub fn compute_spec_hlr_05_rx3_can_send_arp_guarantee(
+pub fn compute_spec_hlr_05_rx3_copy_arp_guarantee(
   api_EthernetFramesRxIn3: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut3: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut3: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut3: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
   implies!(
     api_EthernetFramesRxIn3.is_some() && GumboLib::valid_arp(api_EthernetFramesRxIn3.unwrap()),
     api_EthernetFramesRxOut3.is_some() &&
-      (api_EthernetFramesRxIn3.unwrap() == api_EthernetFramesRxOut3.unwrap()))
+      (api_EthernetFramesRxOut3.unwrap() == api_EthernetFramesRxIn3.unwrap()) &&
+      api_MavlinkFramesOut3.is_none())
 }
 
 /** Compute Entrypoint Contract
   *
-  * guarantee hlr_06_rx3_can_send_ipv4_tcp
+  * guarantee hlr_13_rx3_copy_allowed_udp
   * @param api_EthernetFramesRxIn3 incoming event data port
   * @param api_EthernetFramesRxOut3 outgoing event data port
+  * @param api_MavlinkFramesOut3 outgoing event data port
   */
-pub fn compute_spec_hlr_06_rx3_can_send_ipv4_tcp_guarantee(
+pub fn compute_spec_hlr_13_rx3_copy_allowed_udp_guarantee(
   api_EthernetFramesRxIn3: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut3: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut3: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut3: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
   implies!(
-    api_EthernetFramesRxIn3.is_some() && GumboLib::valid_ipv4_tcp_port(api_EthernetFramesRxIn3.unwrap()),
+    api_EthernetFramesRxIn3.is_some() && GumboLib::rx_direct_udp_allowed(api_EthernetFramesRxIn3.unwrap()),
     api_EthernetFramesRxOut3.is_some() &&
-      (api_EthernetFramesRxIn3.unwrap() == api_EthernetFramesRxOut3.unwrap()))
+      (api_EthernetFramesRxOut3.unwrap() == api_EthernetFramesRxIn3.unwrap()) &&
+      api_MavlinkFramesOut3.is_none())
 }
 
 /** Compute Entrypoint Contract
   *
-  * guarantee hlr_13_rx3_can_send_ipv4_udp
+  * guarantee hlr_18_rx3_route_mavlink
   * @param api_EthernetFramesRxIn3 incoming event data port
   * @param api_EthernetFramesRxOut3 outgoing event data port
+  * @param api_MavlinkFramesOut3 outgoing event data port
   */
-pub fn compute_spec_hlr_13_rx3_can_send_ipv4_udp_guarantee(
+pub fn compute_spec_hlr_18_rx3_route_mavlink_guarantee(
   api_EthernetFramesRxIn3: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut3: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut3: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut3: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
   implies!(
-    api_EthernetFramesRxIn3.is_some() && GumboLib::valid_ipv4_udp_port(api_EthernetFramesRxIn3.unwrap()),
-    api_EthernetFramesRxOut3.is_some() &&
-      (api_EthernetFramesRxIn3.unwrap() == api_EthernetFramesRxOut3.unwrap()))
+    api_EthernetFramesRxIn3.is_some() && GumboLib::rx_route_to_mavlink(api_EthernetFramesRxIn3.unwrap()),
+    api_EthernetFramesRxOut3.is_none() && api_MavlinkFramesOut3.is_some() &&
+      GumboLib::frame_matches_header_payload_pair(api_EthernetFramesRxIn3.unwrap(), api_MavlinkFramesOut3.unwrap()))
 }
 
 /** Compute Entrypoint Contract
   *
-  * guarantee hlr_15_rx3_disallow
+  * guarantee hlr_15_rx3_drop_disallowed
   * @param api_EthernetFramesRxIn3 incoming event data port
   * @param api_EthernetFramesRxOut3 outgoing event data port
+  * @param api_MavlinkFramesOut3 outgoing event data port
   */
-pub fn compute_spec_hlr_15_rx3_disallow_guarantee(
+pub fn compute_spec_hlr_15_rx3_drop_disallowed_guarantee(
   api_EthernetFramesRxIn3: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut3: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut3: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut3: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
   implies!(
     api_EthernetFramesRxIn3.is_some() && !(GumboLib::rx_allow_outbound_frame(api_EthernetFramesRxIn3.unwrap())),
-    api_EthernetFramesRxOut3.is_none())
+    api_EthernetFramesRxOut3.is_none() && api_MavlinkFramesOut3.is_none())
 }
 
 /** Compute Entrypoint Contract
@@ -310,12 +562,16 @@ pub fn compute_spec_hlr_15_rx3_disallow_guarantee(
   * guarantee hlr_17_rx3_no_input
   * @param api_EthernetFramesRxIn3 incoming event data port
   * @param api_EthernetFramesRxOut3 outgoing event data port
+  * @param api_MavlinkFramesOut3 outgoing event data port
   */
 pub fn compute_spec_hlr_17_rx3_no_input_guarantee(
   api_EthernetFramesRxIn3: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut3: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut3: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut3: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
-  api_EthernetFramesRxIn3.is_some() | api_EthernetFramesRxOut3.is_none()
+  implies!(
+    !(api_EthernetFramesRxIn3.is_some()),
+    api_EthernetFramesRxOut3.is_none() && api_MavlinkFramesOut3.is_none())
 }
 
 /** CEP-T-Guar: Top-level guarantee contracts for RxFirewall's compute entrypoint
@@ -328,6 +584,10 @@ pub fn compute_spec_hlr_17_rx3_no_input_guarantee(
   * @param api_EthernetFramesRxOut1 outgoing event data port
   * @param api_EthernetFramesRxOut2 outgoing event data port
   * @param api_EthernetFramesRxOut3 outgoing event data port
+  * @param api_MavlinkFramesOut0 outgoing event data port
+  * @param api_MavlinkFramesOut1 outgoing event data port
+  * @param api_MavlinkFramesOut2 outgoing event data port
+  * @param api_MavlinkFramesOut3 outgoing event data port
   */
 pub fn compute_CEP_T_Guar(
   api_EthernetFramesRxIn0: Option<open_platform_Data_Model::RawEthernetMessage>,
@@ -337,28 +597,32 @@ pub fn compute_CEP_T_Guar(
   api_EthernetFramesRxOut0: Option<open_platform_Data_Model::RawEthernetMessage>,
   api_EthernetFramesRxOut1: Option<open_platform_Data_Model::RawEthernetMessage>,
   api_EthernetFramesRxOut2: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut3: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut3: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut0: Option<open_platform_Data_Model::HeaderPayloadPair>,
+  api_MavlinkFramesOut1: Option<open_platform_Data_Model::HeaderPayloadPair>,
+  api_MavlinkFramesOut2: Option<open_platform_Data_Model::HeaderPayloadPair>,
+  api_MavlinkFramesOut3: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
-  let r0: bool = compute_spec_hlr_05_rx0_can_send_arp_guarantee(api_EthernetFramesRxIn0, api_EthernetFramesRxOut0);
-  let r1: bool = compute_spec_hlr_06_rx0_can_send_ipv4_tcp_guarantee(api_EthernetFramesRxIn0, api_EthernetFramesRxOut0);
-  let r2: bool = compute_spec_hlr_13_rx0_can_send_ipv4_udp_guarantee(api_EthernetFramesRxIn0, api_EthernetFramesRxOut0);
-  let r3: bool = compute_spec_hlr_15_rx0_disallow_guarantee(api_EthernetFramesRxIn0, api_EthernetFramesRxOut0);
-  let r4: bool = compute_spec_hlr_17_rx0_no_input_guarantee(api_EthernetFramesRxIn0, api_EthernetFramesRxOut0);
-  let r5: bool = compute_spec_hlr_05_rx1_can_send_arp_guarantee(api_EthernetFramesRxIn1, api_EthernetFramesRxOut1);
-  let r6: bool = compute_spec_hlr_06_rx1_can_send_ipv4_tcp_guarantee(api_EthernetFramesRxIn1, api_EthernetFramesRxOut1);
-  let r7: bool = compute_spec_hlr_13_rx1_can_send_ipv4_udp_guarantee(api_EthernetFramesRxIn1, api_EthernetFramesRxOut1);
-  let r8: bool = compute_spec_hlr_15_rx1_disallow_guarantee(api_EthernetFramesRxIn1, api_EthernetFramesRxOut1);
-  let r9: bool = compute_spec_hlr_17_rx1_no_input_guarantee(api_EthernetFramesRxIn1, api_EthernetFramesRxOut1);
-  let r10: bool = compute_spec_hlr_05_rx2_can_send_arp_guarantee(api_EthernetFramesRxIn2, api_EthernetFramesRxOut2);
-  let r11: bool = compute_spec_hlr_06_rx2_can_send_ipv4_tcp_guarantee(api_EthernetFramesRxIn2, api_EthernetFramesRxOut2);
-  let r12: bool = compute_spec_hlr_13_rx2_can_send_ipv4_udp_guarantee(api_EthernetFramesRxIn2, api_EthernetFramesRxOut2);
-  let r13: bool = compute_spec_hlr_15_rx2_disallow_guarantee(api_EthernetFramesRxIn2, api_EthernetFramesRxOut2);
-  let r14: bool = compute_spec_hlr_17_rx2_no_input_guarantee(api_EthernetFramesRxIn2, api_EthernetFramesRxOut2);
-  let r15: bool = compute_spec_hlr_05_rx3_can_send_arp_guarantee(api_EthernetFramesRxIn3, api_EthernetFramesRxOut3);
-  let r16: bool = compute_spec_hlr_06_rx3_can_send_ipv4_tcp_guarantee(api_EthernetFramesRxIn3, api_EthernetFramesRxOut3);
-  let r17: bool = compute_spec_hlr_13_rx3_can_send_ipv4_udp_guarantee(api_EthernetFramesRxIn3, api_EthernetFramesRxOut3);
-  let r18: bool = compute_spec_hlr_15_rx3_disallow_guarantee(api_EthernetFramesRxIn3, api_EthernetFramesRxOut3);
-  let r19: bool = compute_spec_hlr_17_rx3_no_input_guarantee(api_EthernetFramesRxIn3, api_EthernetFramesRxOut3);
+  let r0: bool = compute_spec_hlr_05_rx0_copy_arp_guarantee(api_EthernetFramesRxIn0, api_EthernetFramesRxOut0, api_MavlinkFramesOut0);
+  let r1: bool = compute_spec_hlr_13_rx0_copy_allowed_udp_guarantee(api_EthernetFramesRxIn0, api_EthernetFramesRxOut0, api_MavlinkFramesOut0);
+  let r2: bool = compute_spec_hlr_18_rx0_route_mavlink_guarantee(api_EthernetFramesRxIn0, api_EthernetFramesRxOut0, api_MavlinkFramesOut0);
+  let r3: bool = compute_spec_hlr_15_rx0_drop_disallowed_guarantee(api_EthernetFramesRxIn0, api_EthernetFramesRxOut0, api_MavlinkFramesOut0);
+  let r4: bool = compute_spec_hlr_17_rx0_no_input_guarantee(api_EthernetFramesRxIn0, api_EthernetFramesRxOut0, api_MavlinkFramesOut0);
+  let r5: bool = compute_spec_hlr_05_rx1_copy_arp_guarantee(api_EthernetFramesRxIn1, api_EthernetFramesRxOut1, api_MavlinkFramesOut1);
+  let r6: bool = compute_spec_hlr_13_rx1_copy_allowed_udp_guarantee(api_EthernetFramesRxIn1, api_EthernetFramesRxOut1, api_MavlinkFramesOut1);
+  let r7: bool = compute_spec_hlr_18_rx1_route_mavlink_guarantee(api_EthernetFramesRxIn1, api_EthernetFramesRxOut1, api_MavlinkFramesOut1);
+  let r8: bool = compute_spec_hlr_15_rx1_drop_disallowed_guarantee(api_EthernetFramesRxIn1, api_EthernetFramesRxOut1, api_MavlinkFramesOut1);
+  let r9: bool = compute_spec_hlr_17_rx1_no_input_guarantee(api_EthernetFramesRxIn1, api_EthernetFramesRxOut1, api_MavlinkFramesOut1);
+  let r10: bool = compute_spec_hlr_05_rx2_copy_arp_guarantee(api_EthernetFramesRxIn2, api_EthernetFramesRxOut2, api_MavlinkFramesOut2);
+  let r11: bool = compute_spec_hlr_13_rx2_copy_allowed_udp_guarantee(api_EthernetFramesRxIn2, api_EthernetFramesRxOut2, api_MavlinkFramesOut2);
+  let r12: bool = compute_spec_hlr_18_rx2_route_mavlink_guarantee(api_EthernetFramesRxIn2, api_EthernetFramesRxOut2, api_MavlinkFramesOut2);
+  let r13: bool = compute_spec_hlr_15_rx2_drop_disallowed_guarantee(api_EthernetFramesRxIn2, api_EthernetFramesRxOut2, api_MavlinkFramesOut2);
+  let r14: bool = compute_spec_hlr_17_rx2_no_input_guarantee(api_EthernetFramesRxIn2, api_EthernetFramesRxOut2, api_MavlinkFramesOut2);
+  let r15: bool = compute_spec_hlr_05_rx3_copy_arp_guarantee(api_EthernetFramesRxIn3, api_EthernetFramesRxOut3, api_MavlinkFramesOut3);
+  let r16: bool = compute_spec_hlr_13_rx3_copy_allowed_udp_guarantee(api_EthernetFramesRxIn3, api_EthernetFramesRxOut3, api_MavlinkFramesOut3);
+  let r17: bool = compute_spec_hlr_18_rx3_route_mavlink_guarantee(api_EthernetFramesRxIn3, api_EthernetFramesRxOut3, api_MavlinkFramesOut3);
+  let r18: bool = compute_spec_hlr_15_rx3_drop_disallowed_guarantee(api_EthernetFramesRxIn3, api_EthernetFramesRxOut3, api_MavlinkFramesOut3);
+  let r19: bool = compute_spec_hlr_17_rx3_no_input_guarantee(api_EthernetFramesRxIn3, api_EthernetFramesRxOut3, api_MavlinkFramesOut3);
 
   return r0 && r1 && r2 && r3 && r4 && r5 && r6 && r7 && r8 && r9 && r10 && r11 && r12 && r13 && r14 && r15 && r16 && r17 && r18 && r19;
 }
@@ -373,6 +637,10 @@ pub fn compute_CEP_T_Guar(
   * @param api_EthernetFramesRxOut1 outgoing event data port
   * @param api_EthernetFramesRxOut2 outgoing event data port
   * @param api_EthernetFramesRxOut3 outgoing event data port
+  * @param api_MavlinkFramesOut0 outgoing event data port
+  * @param api_MavlinkFramesOut1 outgoing event data port
+  * @param api_MavlinkFramesOut2 outgoing event data port
+  * @param api_MavlinkFramesOut3 outgoing event data port
   */
 pub fn compute_CEP_Post(
   api_EthernetFramesRxIn0: Option<open_platform_Data_Model::RawEthernetMessage>,
@@ -382,10 +650,24 @@ pub fn compute_CEP_Post(
   api_EthernetFramesRxOut0: Option<open_platform_Data_Model::RawEthernetMessage>,
   api_EthernetFramesRxOut1: Option<open_platform_Data_Model::RawEthernetMessage>,
   api_EthernetFramesRxOut2: Option<open_platform_Data_Model::RawEthernetMessage>,
-  api_EthernetFramesRxOut3: Option<open_platform_Data_Model::RawEthernetMessage>) -> bool
+  api_EthernetFramesRxOut3: Option<open_platform_Data_Model::RawEthernetMessage>,
+  api_MavlinkFramesOut0: Option<open_platform_Data_Model::HeaderPayloadPair>,
+  api_MavlinkFramesOut1: Option<open_platform_Data_Model::HeaderPayloadPair>,
+  api_MavlinkFramesOut2: Option<open_platform_Data_Model::HeaderPayloadPair>,
+  api_MavlinkFramesOut3: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
-  // CEP-Guar: guarantee clauses of RxFirewall's compute entrypoint
-  let r0: bool = compute_CEP_T_Guar(api_EthernetFramesRxIn0, api_EthernetFramesRxIn1, api_EthernetFramesRxIn2, api_EthernetFramesRxIn3, api_EthernetFramesRxOut0, api_EthernetFramesRxOut1, api_EthernetFramesRxOut2, api_EthernetFramesRxOut3);
+  // I-Guar-Guard: Integration constraints for RxFirewall's outgoing ports
+  let r0: bool = I_Guar_Guard_EthernetFramesRxOut0(api_EthernetFramesRxOut0);
+  let r1: bool = I_Guar_Guard_EthernetFramesRxOut1(api_EthernetFramesRxOut1);
+  let r2: bool = I_Guar_Guard_EthernetFramesRxOut2(api_EthernetFramesRxOut2);
+  let r3: bool = I_Guar_Guard_EthernetFramesRxOut3(api_EthernetFramesRxOut3);
+  let r4: bool = I_Guar_Guard_MavlinkFramesOut0(api_MavlinkFramesOut0);
+  let r5: bool = I_Guar_Guard_MavlinkFramesOut1(api_MavlinkFramesOut1);
+  let r6: bool = I_Guar_Guard_MavlinkFramesOut2(api_MavlinkFramesOut2);
+  let r7: bool = I_Guar_Guard_MavlinkFramesOut3(api_MavlinkFramesOut3);
 
-  return r0;
+  // CEP-Guar: guarantee clauses of RxFirewall's compute entrypoint
+  let r8: bool = compute_CEP_T_Guar(api_EthernetFramesRxIn0, api_EthernetFramesRxIn1, api_EthernetFramesRxIn2, api_EthernetFramesRxIn3, api_EthernetFramesRxOut0, api_EthernetFramesRxOut1, api_EthernetFramesRxOut2, api_EthernetFramesRxOut3, api_MavlinkFramesOut0, api_MavlinkFramesOut1, api_MavlinkFramesOut2, api_MavlinkFramesOut3);
+
+  return r0 && r1 && r2 && r3 && r4 && r5 && r6 && r7 && r8;
 }

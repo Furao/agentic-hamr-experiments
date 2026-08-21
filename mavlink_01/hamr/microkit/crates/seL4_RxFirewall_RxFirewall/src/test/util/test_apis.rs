@@ -82,3 +82,27 @@ pub fn get_EthernetFramesRxOut3() -> Option<open_platform_Data_Model::RawEtherne
 {
   return extern_api::OUT_EthernetFramesRxOut3.lock().unwrap_or_else(|e| e.into_inner()).clone()
 }
+
+/// getter for OUT EventDataPort
+pub fn get_MavlinkFramesOut0() -> Option<open_platform_Data_Model::HeaderPayloadPair>
+{
+  return extern_api::OUT_MavlinkFramesOut0.lock().unwrap_or_else(|e| e.into_inner()).clone()
+}
+
+/// getter for OUT EventDataPort
+pub fn get_MavlinkFramesOut1() -> Option<open_platform_Data_Model::HeaderPayloadPair>
+{
+  return extern_api::OUT_MavlinkFramesOut1.lock().unwrap_or_else(|e| e.into_inner()).clone()
+}
+
+/// getter for OUT EventDataPort
+pub fn get_MavlinkFramesOut2() -> Option<open_platform_Data_Model::HeaderPayloadPair>
+{
+  return extern_api::OUT_MavlinkFramesOut2.lock().unwrap_or_else(|e| e.into_inner()).clone()
+}
+
+/// getter for OUT EventDataPort
+pub fn get_MavlinkFramesOut3() -> Option<open_platform_Data_Model::HeaderPayloadPair>
+{
+  return extern_api::OUT_MavlinkFramesOut3.lock().unwrap_or_else(|e| e.into_inner()).clone()
+}

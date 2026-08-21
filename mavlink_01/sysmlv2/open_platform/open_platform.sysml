@@ -248,6 +248,7 @@ package open_platform {
         connect TxFirewall.EthernetFramesTxOut2 to LowLevelEthernetDriver.EthernetFramesTx2;
         connection c16 : PortConnection
         connect TxFirewall.EthernetFramesTxOut3 to LowLevelEthernetDriver.EthernetFramesTx3;
+
     }
 
     part def seL4_MOCK :> seL4 {
