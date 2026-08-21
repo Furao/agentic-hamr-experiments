@@ -20,48 +20,48 @@ use crate::contracts::*;
 
 verus! {
 
-/** VC[0]: Integration -- connection ZCU102_Impl_Instance.seL4.RxFirewall.RxFirewall.MavlinkFramesOut0 -> ZCU102_Impl_Instance.seL4.MavlinkFirewall.MavlinkFirewall.MavlinkFramesIn0: rx.MavlinkFramesOut0's I-Guar `hlr_18_mav0_is_well_sized`
-  * implies mav.MavlinkFramesIn0's I-Assm `hlr_18_in0_is_well_sized`, over
+/** VC[0]: Integration -- connection ZCU102_Impl_Instance.seL4.RxFirewall.RxFirewall.MavlinkFramesOut0 -> ZCU102_Impl_Instance.seL4.MavlinkFirewall.MavlinkFirewall.MavlinkFramesIn0: rx.MavlinkFramesOut0's I-Guar `hlr_18_mav0_is_valid_ipv4_udp_pair`
+  * implies mav.MavlinkFramesIn0's I-Assm `hlr_18_in0_is_valid_ipv4_udp_pair`, over
   * the value the connection carries. Discharges when the sender's
   * guarantee is at least as strong as the receiver's assume. */
 pub proof fn vc_integration_rx_MavlinkFramesOut0_to_mav_MavlinkFramesIn0(wire: Option<open_platform_Data_Model::HeaderPayloadPair>)
   requires
-    rx::integration_spec_hlr_18_mav0_is_well_sized_guarantee(wire),
+    rx::integration_spec_hlr_18_mav0_is_valid_ipv4_udp_pair_guarantee(wire),
   ensures
-    mav::integration_spec_hlr_18_in0_is_well_sized_assume(wire),
+    mav::integration_spec_hlr_18_in0_is_valid_ipv4_udp_pair_assume(wire),
 {}
 
-/** VC[1]: Integration -- connection ZCU102_Impl_Instance.seL4.RxFirewall.RxFirewall.MavlinkFramesOut1 -> ZCU102_Impl_Instance.seL4.MavlinkFirewall.MavlinkFirewall.MavlinkFramesIn1: rx.MavlinkFramesOut1's I-Guar `hlr_18_mav1_is_well_sized`
-  * implies mav.MavlinkFramesIn1's I-Assm `hlr_18_in1_is_well_sized`, over
+/** VC[1]: Integration -- connection ZCU102_Impl_Instance.seL4.RxFirewall.RxFirewall.MavlinkFramesOut1 -> ZCU102_Impl_Instance.seL4.MavlinkFirewall.MavlinkFirewall.MavlinkFramesIn1: rx.MavlinkFramesOut1's I-Guar `hlr_18_mav1_is_valid_ipv4_udp_pair`
+  * implies mav.MavlinkFramesIn1's I-Assm `hlr_18_in1_is_valid_ipv4_udp_pair`, over
   * the value the connection carries. Discharges when the sender's
   * guarantee is at least as strong as the receiver's assume. */
 pub proof fn vc_integration_rx_MavlinkFramesOut1_to_mav_MavlinkFramesIn1(wire: Option<open_platform_Data_Model::HeaderPayloadPair>)
   requires
-    rx::integration_spec_hlr_18_mav1_is_well_sized_guarantee(wire),
+    rx::integration_spec_hlr_18_mav1_is_valid_ipv4_udp_pair_guarantee(wire),
   ensures
-    mav::integration_spec_hlr_18_in1_is_well_sized_assume(wire),
+    mav::integration_spec_hlr_18_in1_is_valid_ipv4_udp_pair_assume(wire),
 {}
 
-/** VC[2]: Integration -- connection ZCU102_Impl_Instance.seL4.RxFirewall.RxFirewall.MavlinkFramesOut2 -> ZCU102_Impl_Instance.seL4.MavlinkFirewall.MavlinkFirewall.MavlinkFramesIn2: rx.MavlinkFramesOut2's I-Guar `hlr_18_mav2_is_well_sized`
-  * implies mav.MavlinkFramesIn2's I-Assm `hlr_18_in2_is_well_sized`, over
+/** VC[2]: Integration -- connection ZCU102_Impl_Instance.seL4.RxFirewall.RxFirewall.MavlinkFramesOut2 -> ZCU102_Impl_Instance.seL4.MavlinkFirewall.MavlinkFirewall.MavlinkFramesIn2: rx.MavlinkFramesOut2's I-Guar `hlr_18_mav2_is_valid_ipv4_udp_pair`
+  * implies mav.MavlinkFramesIn2's I-Assm `hlr_18_in2_is_valid_ipv4_udp_pair`, over
   * the value the connection carries. Discharges when the sender's
   * guarantee is at least as strong as the receiver's assume. */
 pub proof fn vc_integration_rx_MavlinkFramesOut2_to_mav_MavlinkFramesIn2(wire: Option<open_platform_Data_Model::HeaderPayloadPair>)
   requires
-    rx::integration_spec_hlr_18_mav2_is_well_sized_guarantee(wire),
+    rx::integration_spec_hlr_18_mav2_is_valid_ipv4_udp_pair_guarantee(wire),
   ensures
-    mav::integration_spec_hlr_18_in2_is_well_sized_assume(wire),
+    mav::integration_spec_hlr_18_in2_is_valid_ipv4_udp_pair_assume(wire),
 {}
 
-/** VC[3]: Integration -- connection ZCU102_Impl_Instance.seL4.RxFirewall.RxFirewall.MavlinkFramesOut3 -> ZCU102_Impl_Instance.seL4.MavlinkFirewall.MavlinkFirewall.MavlinkFramesIn3: rx.MavlinkFramesOut3's I-Guar `hlr_18_mav3_is_well_sized`
-  * implies mav.MavlinkFramesIn3's I-Assm `hlr_18_in3_is_well_sized`, over
+/** VC[3]: Integration -- connection ZCU102_Impl_Instance.seL4.RxFirewall.RxFirewall.MavlinkFramesOut3 -> ZCU102_Impl_Instance.seL4.MavlinkFirewall.MavlinkFirewall.MavlinkFramesIn3: rx.MavlinkFramesOut3's I-Guar `hlr_18_mav3_is_valid_ipv4_udp_pair`
+  * implies mav.MavlinkFramesIn3's I-Assm `hlr_18_in3_is_valid_ipv4_udp_pair`, over
   * the value the connection carries. Discharges when the sender's
   * guarantee is at least as strong as the receiver's assume. */
 pub proof fn vc_integration_rx_MavlinkFramesOut3_to_mav_MavlinkFramesIn3(wire: Option<open_platform_Data_Model::HeaderPayloadPair>)
   requires
-    rx::integration_spec_hlr_18_mav3_is_well_sized_guarantee(wire),
+    rx::integration_spec_hlr_18_mav3_is_valid_ipv4_udp_pair_guarantee(wire),
   ensures
-    mav::integration_spec_hlr_18_in3_is_well_sized_assume(wire),
+    mav::integration_spec_hlr_18_in3_is_valid_ipv4_udp_pair_assume(wire),
 {}
 
 /** VC[4]: Integration -- connection ZCU102_Impl_Instance.seL4.MavlinkFirewall.MavlinkFirewall.EthernetFramesRxOut0 -> ZCU102_Impl_Instance.seL4.ArduPilot.ArduPilot.MavlinkFirewallRx0: mav.EthernetFramesRxOut0's I-Guar `hlr_22_out0_is_ipv4_udp`

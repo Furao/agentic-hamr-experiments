@@ -288,36 +288,36 @@ pub mod rx {
     (api_EthernetFramesRxOut3.is_some()) ==> (GumboLib::rx_direct_allowed_spec(api_EthernetFramesRxOut3.unwrap()))
   }
 
-  /** integration guarantee hlr_18_mav0_is_well_sized (I-Guar, outgoing port MavlinkFramesOut0)
+  /** integration guarantee hlr_18_mav0_is_valid_ipv4_udp_pair (I-Guar, outgoing port MavlinkFramesOut0)
     */
-  pub open spec fn integration_spec_hlr_18_mav0_is_well_sized_guarantee(
+  pub open spec fn integration_spec_hlr_18_mav0_is_valid_ipv4_udp_pair_guarantee(
     api_MavlinkFramesOut0: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
   {
-    (api_MavlinkFramesOut0.is_some()) ==> (GumboLib::valid_header_payload_pair_spec(api_MavlinkFramesOut0.unwrap()))
+    (api_MavlinkFramesOut0.is_some()) ==> (GumboLib::valid_ipv4_udp_header_payload_pair_spec(api_MavlinkFramesOut0.unwrap()))
   }
 
-  /** integration guarantee hlr_18_mav1_is_well_sized (I-Guar, outgoing port MavlinkFramesOut1)
+  /** integration guarantee hlr_18_mav1_is_valid_ipv4_udp_pair (I-Guar, outgoing port MavlinkFramesOut1)
     */
-  pub open spec fn integration_spec_hlr_18_mav1_is_well_sized_guarantee(
+  pub open spec fn integration_spec_hlr_18_mav1_is_valid_ipv4_udp_pair_guarantee(
     api_MavlinkFramesOut1: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
   {
-    (api_MavlinkFramesOut1.is_some()) ==> (GumboLib::valid_header_payload_pair_spec(api_MavlinkFramesOut1.unwrap()))
+    (api_MavlinkFramesOut1.is_some()) ==> (GumboLib::valid_ipv4_udp_header_payload_pair_spec(api_MavlinkFramesOut1.unwrap()))
   }
 
-  /** integration guarantee hlr_18_mav2_is_well_sized (I-Guar, outgoing port MavlinkFramesOut2)
+  /** integration guarantee hlr_18_mav2_is_valid_ipv4_udp_pair (I-Guar, outgoing port MavlinkFramesOut2)
     */
-  pub open spec fn integration_spec_hlr_18_mav2_is_well_sized_guarantee(
+  pub open spec fn integration_spec_hlr_18_mav2_is_valid_ipv4_udp_pair_guarantee(
     api_MavlinkFramesOut2: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
   {
-    (api_MavlinkFramesOut2.is_some()) ==> (GumboLib::valid_header_payload_pair_spec(api_MavlinkFramesOut2.unwrap()))
+    (api_MavlinkFramesOut2.is_some()) ==> (GumboLib::valid_ipv4_udp_header_payload_pair_spec(api_MavlinkFramesOut2.unwrap()))
   }
 
-  /** integration guarantee hlr_18_mav3_is_well_sized (I-Guar, outgoing port MavlinkFramesOut3)
+  /** integration guarantee hlr_18_mav3_is_valid_ipv4_udp_pair (I-Guar, outgoing port MavlinkFramesOut3)
     */
-  pub open spec fn integration_spec_hlr_18_mav3_is_well_sized_guarantee(
+  pub open spec fn integration_spec_hlr_18_mav3_is_valid_ipv4_udp_pair_guarantee(
     api_MavlinkFramesOut3: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
   {
-    (api_MavlinkFramesOut3.is_some()) ==> (GumboLib::valid_header_payload_pair_spec(api_MavlinkFramesOut3.unwrap()))
+    (api_MavlinkFramesOut3.is_some()) ==> (GumboLib::valid_ipv4_udp_header_payload_pair_spec(api_MavlinkFramesOut3.unwrap()))
   }
 }
 
@@ -695,36 +695,36 @@ pub mod mav {
     !(api_MavlinkFramesIn3.is_some()) ==> api_EthernetFramesRxOut3.is_none()
   }
 
-  /** integration assume hlr_18_in0_is_well_sized (I-Assm, incoming port MavlinkFramesIn0)
+  /** integration assume hlr_18_in0_is_valid_ipv4_udp_pair (I-Assm, incoming port MavlinkFramesIn0)
     */
-  pub open spec fn integration_spec_hlr_18_in0_is_well_sized_assume(
+  pub open spec fn integration_spec_hlr_18_in0_is_valid_ipv4_udp_pair_assume(
     api_MavlinkFramesIn0: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
   {
-    (api_MavlinkFramesIn0.is_some()) ==> (GumboLib::valid_header_payload_pair_spec(api_MavlinkFramesIn0.unwrap()))
+    (api_MavlinkFramesIn0.is_some()) ==> (GumboLib::valid_ipv4_udp_header_payload_pair_spec(api_MavlinkFramesIn0.unwrap()))
   }
 
-  /** integration assume hlr_18_in1_is_well_sized (I-Assm, incoming port MavlinkFramesIn1)
+  /** integration assume hlr_18_in1_is_valid_ipv4_udp_pair (I-Assm, incoming port MavlinkFramesIn1)
     */
-  pub open spec fn integration_spec_hlr_18_in1_is_well_sized_assume(
+  pub open spec fn integration_spec_hlr_18_in1_is_valid_ipv4_udp_pair_assume(
     api_MavlinkFramesIn1: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
   {
-    (api_MavlinkFramesIn1.is_some()) ==> (GumboLib::valid_header_payload_pair_spec(api_MavlinkFramesIn1.unwrap()))
+    (api_MavlinkFramesIn1.is_some()) ==> (GumboLib::valid_ipv4_udp_header_payload_pair_spec(api_MavlinkFramesIn1.unwrap()))
   }
 
-  /** integration assume hlr_18_in2_is_well_sized (I-Assm, incoming port MavlinkFramesIn2)
+  /** integration assume hlr_18_in2_is_valid_ipv4_udp_pair (I-Assm, incoming port MavlinkFramesIn2)
     */
-  pub open spec fn integration_spec_hlr_18_in2_is_well_sized_assume(
+  pub open spec fn integration_spec_hlr_18_in2_is_valid_ipv4_udp_pair_assume(
     api_MavlinkFramesIn2: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
   {
-    (api_MavlinkFramesIn2.is_some()) ==> (GumboLib::valid_header_payload_pair_spec(api_MavlinkFramesIn2.unwrap()))
+    (api_MavlinkFramesIn2.is_some()) ==> (GumboLib::valid_ipv4_udp_header_payload_pair_spec(api_MavlinkFramesIn2.unwrap()))
   }
 
-  /** integration assume hlr_18_in3_is_well_sized (I-Assm, incoming port MavlinkFramesIn3)
+  /** integration assume hlr_18_in3_is_valid_ipv4_udp_pair (I-Assm, incoming port MavlinkFramesIn3)
     */
-  pub open spec fn integration_spec_hlr_18_in3_is_well_sized_assume(
+  pub open spec fn integration_spec_hlr_18_in3_is_valid_ipv4_udp_pair_assume(
     api_MavlinkFramesIn3: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
   {
-    (api_MavlinkFramesIn3.is_some()) ==> (GumboLib::valid_header_payload_pair_spec(api_MavlinkFramesIn3.unwrap()))
+    (api_MavlinkFramesIn3.is_some()) ==> (GumboLib::valid_ipv4_udp_header_payload_pair_spec(api_MavlinkFramesIn3.unwrap()))
   }
 
   /** integration guarantee hlr_22_out0_is_ipv4_udp (I-Guar, outgoing port EthernetFramesRxOut0)

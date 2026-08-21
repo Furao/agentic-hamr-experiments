@@ -50,8 +50,8 @@ verus! {
       ensures
         res == value@,
         (res.is_none() ||
-          // assume hlr_18_in0_is_well_sized
-          GumboLib::valid_header_payload_pair_spec(res.unwrap())),
+          // assume hlr_18_in0_is_valid_ipv4_udp_pair
+          GumboLib::valid_ipv4_udp_header_payload_pair_spec(res.unwrap())),
     {
       return extern_api::unsafe_get_MavlinkFramesIn0();
     }
@@ -63,8 +63,8 @@ verus! {
       ensures
         res == value@,
         (res.is_none() ||
-          // assume hlr_18_in1_is_well_sized
-          GumboLib::valid_header_payload_pair_spec(res.unwrap())),
+          // assume hlr_18_in1_is_valid_ipv4_udp_pair
+          GumboLib::valid_ipv4_udp_header_payload_pair_spec(res.unwrap())),
     {
       return extern_api::unsafe_get_MavlinkFramesIn1();
     }
@@ -76,8 +76,8 @@ verus! {
       ensures
         res == value@,
         (res.is_none() ||
-          // assume hlr_18_in2_is_well_sized
-          GumboLib::valid_header_payload_pair_spec(res.unwrap())),
+          // assume hlr_18_in2_is_valid_ipv4_udp_pair
+          GumboLib::valid_ipv4_udp_header_payload_pair_spec(res.unwrap())),
     {
       return extern_api::unsafe_get_MavlinkFramesIn2();
     }
@@ -89,8 +89,8 @@ verus! {
       ensures
         res == value@,
         (res.is_none() ||
-          // assume hlr_18_in3_is_well_sized
-          GumboLib::valid_header_payload_pair_spec(res.unwrap())),
+          // assume hlr_18_in3_is_valid_ipv4_udp_pair
+          GumboLib::valid_ipv4_udp_header_payload_pair_spec(res.unwrap())),
     {
       return extern_api::unsafe_get_MavlinkFramesIn3();
     }
@@ -203,8 +203,8 @@ verus! {
         old(self).EthernetFramesRxOut2 == self.EthernetFramesRxOut2,
         old(self).EthernetFramesRxOut3 == self.EthernetFramesRxOut3,
         (res.is_none() ||
-          // assume hlr_18_in0_is_well_sized
-          GumboLib::valid_header_payload_pair_spec(res.unwrap())),
+          // assume hlr_18_in0_is_valid_ipv4_udp_pair
+          GumboLib::valid_ipv4_udp_header_payload_pair_spec(res.unwrap())),
     {
       self.api.unverified_get_MavlinkFramesIn0(&Ghost(self.MavlinkFramesIn0))
     }
@@ -220,8 +220,8 @@ verus! {
         old(self).EthernetFramesRxOut2 == self.EthernetFramesRxOut2,
         old(self).EthernetFramesRxOut3 == self.EthernetFramesRxOut3,
         (res.is_none() ||
-          // assume hlr_18_in1_is_well_sized
-          GumboLib::valid_header_payload_pair_spec(res.unwrap())),
+          // assume hlr_18_in1_is_valid_ipv4_udp_pair
+          GumboLib::valid_ipv4_udp_header_payload_pair_spec(res.unwrap())),
     {
       self.api.unverified_get_MavlinkFramesIn1(&Ghost(self.MavlinkFramesIn1))
     }
@@ -237,8 +237,8 @@ verus! {
         old(self).EthernetFramesRxOut2 == self.EthernetFramesRxOut2,
         old(self).EthernetFramesRxOut3 == self.EthernetFramesRxOut3,
         (res.is_none() ||
-          // assume hlr_18_in2_is_well_sized
-          GumboLib::valid_header_payload_pair_spec(res.unwrap())),
+          // assume hlr_18_in2_is_valid_ipv4_udp_pair
+          GumboLib::valid_ipv4_udp_header_payload_pair_spec(res.unwrap())),
     {
       self.api.unverified_get_MavlinkFramesIn2(&Ghost(self.MavlinkFramesIn2))
     }
@@ -254,8 +254,8 @@ verus! {
         old(self).EthernetFramesRxOut2 == self.EthernetFramesRxOut2,
         old(self).EthernetFramesRxOut3 == self.EthernetFramesRxOut3,
         (res.is_none() ||
-          // assume hlr_18_in3_is_well_sized
-          GumboLib::valid_header_payload_pair_spec(res.unwrap())),
+          // assume hlr_18_in3_is_valid_ipv4_udp_pair
+          GumboLib::valid_ipv4_udp_header_payload_pair_spec(res.unwrap())),
     {
       self.api.unverified_get_MavlinkFramesIn3(&Ghost(self.MavlinkFramesIn3))
     }

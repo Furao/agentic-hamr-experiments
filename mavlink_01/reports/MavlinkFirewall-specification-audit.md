@@ -17,6 +17,12 @@ trace directly to HLR-19, HLR-21, or HLR-22.
 The audit ran in specification-only mode because the new component has not yet been
 generated. Demonstration tests are deferred to CompDev.3.
 
+The CompDev loop-back strengthened the HLR-18 producer/consumer handshake: RxFirewall
+now guarantees, and MavlinkFirewall assumes, a valid Ethernet/IPv4/UDP header whose
+IPv4 and UDP declared lengths agree with the paired payload length. Consequently,
+malformed headers are outside the accepted component boundary and reconstruction can
+satisfy the HLR-22 IPv4/UDP output invariant. The revised model is type-clean.
+
 ## 2. Findings
 
 No AP-1 through AP-9 finding was identified.
@@ -50,7 +56,7 @@ Required CompDev.3 follow-up:
 | AP-5 Incomplete partition | Clear | Malformed, well-formed blacklisted, and well-formed non-blacklisted cover every present input. |
 | AP-6 Missing output invariant | Clear | HLR-22 integration guarantees require IPv4/UDP outputs. |
 | AP-7 Overlap/contradiction | Clear | The three present-input classes are disjoint. |
-| AP-8 Asymmetric handshake | Clear | No unexported context-specific input assumption is embedded. |
+| AP-8 Asymmetric handshake | Clear | Rx HLR-18 output guarantees exactly match MavlinkFirewall HLR-18 input assumptions. |
 | AP-9 Variation | Not applicable | No freshness or randomness requirement exists. |
 
 ## 4. Demonstration Tests
@@ -58,3 +64,14 @@ Required CompDev.3 follow-up:
 Tests are deferred to `CompDev.3` after CodeGen creates the component crate. There are
 no scored finding IDs awaiting demonstration; the unscored reconstruction and framing
 cases above remain mandatory.
+
+### CompDev follow-up resolution (2026-08-21)
+
+The implementation reconstructs the fixed 42-byte header and 1558-byte payload into
+the existing 1600-byte raw frame only when the generated framing/blacklist predicate
+allows the pair. Its Verus boundary guarantees the concrete byte relation and valid
+IPv4/UDP output. Direct GUMBOX probes reject altered header bytes, altered payload
+bytes, inconsistent transport lengths, and cross-lane output. Manual and property
+tests cover MAVLink v1, unsigned v2, signed v2, malformed magic/length/flags, command
+truncation, all four HLR-19 command encodings, every lane, and exact reconstruction.
+The generated GUMBOX file has 36/36 functions and 240/240 executable lines covered.

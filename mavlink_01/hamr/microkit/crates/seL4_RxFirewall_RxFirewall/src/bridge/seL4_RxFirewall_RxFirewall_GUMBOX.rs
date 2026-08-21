@@ -100,16 +100,16 @@ pub fn I_Guar_Guard_EthernetFramesRxOut3(EthernetFramesRxOut3: Option<open_platf
 
 /** I-Guar: Integration constraint on RxFirewall's outgoing event data port MavlinkFramesOut0
   *
-  * guarantee hlr_18_mav0_is_well_sized
+  * guarantee hlr_18_mav0_is_valid_ipv4_udp_pair
   */
 pub fn I_Guar_MavlinkFramesOut0(MavlinkFramesOut0: open_platform_Data_Model::HeaderPayloadPair) -> bool
 {
-  GumboLib::valid_header_payload_pair(MavlinkFramesOut0)
+  GumboLib::valid_ipv4_udp_header_payload_pair(MavlinkFramesOut0)
 }
 
 /** I-Guar: Integration constraint on RxFirewall's outgoing event data port MavlinkFramesOut0
   *
-  * guarantee hlr_18_mav0_is_well_sized
+  * guarantee hlr_18_mav0_is_valid_ipv4_udp_pair
   */
 pub fn I_Guar_Guard_MavlinkFramesOut0(MavlinkFramesOut0: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
@@ -121,16 +121,16 @@ pub fn I_Guar_Guard_MavlinkFramesOut0(MavlinkFramesOut0: Option<open_platform_Da
 
 /** I-Guar: Integration constraint on RxFirewall's outgoing event data port MavlinkFramesOut1
   *
-  * guarantee hlr_18_mav1_is_well_sized
+  * guarantee hlr_18_mav1_is_valid_ipv4_udp_pair
   */
 pub fn I_Guar_MavlinkFramesOut1(MavlinkFramesOut1: open_platform_Data_Model::HeaderPayloadPair) -> bool
 {
-  GumboLib::valid_header_payload_pair(MavlinkFramesOut1)
+  GumboLib::valid_ipv4_udp_header_payload_pair(MavlinkFramesOut1)
 }
 
 /** I-Guar: Integration constraint on RxFirewall's outgoing event data port MavlinkFramesOut1
   *
-  * guarantee hlr_18_mav1_is_well_sized
+  * guarantee hlr_18_mav1_is_valid_ipv4_udp_pair
   */
 pub fn I_Guar_Guard_MavlinkFramesOut1(MavlinkFramesOut1: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
@@ -142,16 +142,16 @@ pub fn I_Guar_Guard_MavlinkFramesOut1(MavlinkFramesOut1: Option<open_platform_Da
 
 /** I-Guar: Integration constraint on RxFirewall's outgoing event data port MavlinkFramesOut2
   *
-  * guarantee hlr_18_mav2_is_well_sized
+  * guarantee hlr_18_mav2_is_valid_ipv4_udp_pair
   */
 pub fn I_Guar_MavlinkFramesOut2(MavlinkFramesOut2: open_platform_Data_Model::HeaderPayloadPair) -> bool
 {
-  GumboLib::valid_header_payload_pair(MavlinkFramesOut2)
+  GumboLib::valid_ipv4_udp_header_payload_pair(MavlinkFramesOut2)
 }
 
 /** I-Guar: Integration constraint on RxFirewall's outgoing event data port MavlinkFramesOut2
   *
-  * guarantee hlr_18_mav2_is_well_sized
+  * guarantee hlr_18_mav2_is_valid_ipv4_udp_pair
   */
 pub fn I_Guar_Guard_MavlinkFramesOut2(MavlinkFramesOut2: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
@@ -163,16 +163,16 @@ pub fn I_Guar_Guard_MavlinkFramesOut2(MavlinkFramesOut2: Option<open_platform_Da
 
 /** I-Guar: Integration constraint on RxFirewall's outgoing event data port MavlinkFramesOut3
   *
-  * guarantee hlr_18_mav3_is_well_sized
+  * guarantee hlr_18_mav3_is_valid_ipv4_udp_pair
   */
 pub fn I_Guar_MavlinkFramesOut3(MavlinkFramesOut3: open_platform_Data_Model::HeaderPayloadPair) -> bool
 {
-  GumboLib::valid_header_payload_pair(MavlinkFramesOut3)
+  GumboLib::valid_ipv4_udp_header_payload_pair(MavlinkFramesOut3)
 }
 
 /** I-Guar: Integration constraint on RxFirewall's outgoing event data port MavlinkFramesOut3
   *
-  * guarantee hlr_18_mav3_is_well_sized
+  * guarantee hlr_18_mav3_is_valid_ipv4_udp_pair
   */
 pub fn I_Guar_Guard_MavlinkFramesOut3(MavlinkFramesOut3: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {

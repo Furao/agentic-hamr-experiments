@@ -191,6 +191,20 @@ package GumboLib {
         (pair.header_length == 42[u16]) and
         (pair.payload_length <= 1558[u16]);
 
+      def valid_ipv4_udp_header_payload_pair(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean :=
+        valid_header_payload_pair(pair) and
+        not ((pair.header#(0) == 0[u8]) and (pair.header#(1) == 0[u8]) and
+          (pair.header#(2) == 0[u8]) and (pair.header#(3) == 0[u8]) and
+          (pair.header#(4) == 0[u8]) and (pair.header#(5) == 0[u8])) and
+        (pair.header#(12) == 8[u8]) and (pair.header#(13) == 0[u8]) and
+        (pair.header#(14) == 69[u8]) and (pair.header#(23) == 17[u8]) and
+        (two_bytes_to_u16_be(pair.header#(16), pair.header#(17)) >= 28[u16]) and
+        (two_bytes_to_u16_be(pair.header#(16), pair.header#(17)) <= 1586[u16]) and
+        (two_bytes_to_u16_be(pair.header#(38), pair.header#(39)) >= 8[u16]) and
+        (two_bytes_to_u16_be(pair.header#(38), pair.header#(39)) ==
+          two_bytes_to_u16_be(pair.header#(16), pair.header#(17)) - 20[u16]) and
+        (two_bytes_to_u16_be(pair.header#(38), pair.header#(39)) == pair.payload_length + 8[u16]);
+
       def frame_matches_header_payload_pair(
         aframe: open_platform_Data_Model::RawEthernetMessage,
         pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean;
@@ -230,7 +244,7 @@ package GumboLib {
         ((mavlink_is_v2(pair) and (mavlink_v2_message_id(pair) == 76[u32])) implies (pair.payload_length >= 14[u16]));
 
       def mavlink_wellformed(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean :=
-        valid_header_payload_pair(pair) and
+        valid_ipv4_udp_header_payload_pair(pair) and
         (((mavlink_is_v1(pair) and (pair.payload_length >= 8[u16]) and mavlink_v1_length_matches(pair)) or
           (mavlink_is_v2(pair) and (pair.payload_length >= 12[u16]) and mavlink_v2_length_matches(pair))) and
          mavlink_command_field_present(pair));

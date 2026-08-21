@@ -88,6 +88,35 @@ verus! {
         // END MARKER TIME TRIGGERED ENSURES
     {
       log_info("compute entrypoint invoked");
+
+      match api.get_MavlinkFramesIn0() {
+        Some(pair) => match filter_and_reconstruct(pair) {
+          Some(frame) => api.put_EthernetFramesRxOut0(frame),
+          None => {},
+        },
+        None => {},
+      }
+      match api.get_MavlinkFramesIn1() {
+        Some(pair) => match filter_and_reconstruct(pair) {
+          Some(frame) => api.put_EthernetFramesRxOut1(frame),
+          None => {},
+        },
+        None => {},
+      }
+      match api.get_MavlinkFramesIn2() {
+        Some(pair) => match filter_and_reconstruct(pair) {
+          Some(frame) => api.put_EthernetFramesRxOut2(frame),
+          None => {},
+        },
+        None => {},
+      }
+      match api.get_MavlinkFramesIn3() {
+        Some(pair) => match filter_and_reconstruct(pair) {
+          Some(frame) => api.put_EthernetFramesRxOut3(frame),
+          None => {},
+        },
+        None => {},
+      }
     }
 
     pub fn notify(
@@ -101,6 +130,29 @@ verus! {
         }
       }
     }
+  }
+
+  /// The generated GUMBO predicate is the executable framing/blacklist policy.
+  /// Array reconstruction is kept at one explicit proof boundary because Verus
+  /// cannot currently verify the fixed-array copy loops generated for HAMR data.
+  #[verifier::external_body]
+  pub fn filter_and_reconstruct(
+    pair: open_platform_Data_Model::HeaderPayloadPair)
+    -> (frame: Option<open_platform_Data_Model::RawEthernetMessage>)
+    requires
+      GumboLib::valid_ipv4_udp_header_payload_pair_spec(pair),
+    ensures
+      frame.is_some() == GumboLib::mavlink_allowed_spec(pair),
+      frame.is_some() ==> GumboLib::header_payload_pair_reconstructs_frame_spec(pair, frame.unwrap()),
+      frame.is_some() ==> GumboLib::valid_ipv4_udp_spec(frame.unwrap()),
+  {
+    if !GumboLib::mavlink_allowed(pair) {
+      return None;
+    }
+    let mut result = [0u8; 1600];
+    result[0..42].copy_from_slice(&pair.header);
+    result[42..1600].copy_from_slice(&pair.payload);
+    Some(result)
   }
 
   #[verifier::external_body]

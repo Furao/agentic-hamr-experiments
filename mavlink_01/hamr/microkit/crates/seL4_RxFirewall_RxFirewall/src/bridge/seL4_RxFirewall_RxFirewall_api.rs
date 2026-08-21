@@ -232,8 +232,8 @@ verus! {
       &mut self,
       value: open_platform_Data_Model::HeaderPayloadPair)
       requires
-        // guarantee hlr_18_mav0_is_well_sized
-        GumboLib::valid_header_payload_pair_spec(value),
+        // guarantee hlr_18_mav0_is_valid_ipv4_udp_pair
+        GumboLib::valid_ipv4_udp_header_payload_pair_spec(value),
       ensures
         old(self).EthernetFramesRxIn0 == self.EthernetFramesRxIn0,
         old(self).EthernetFramesRxIn1 == self.EthernetFramesRxIn1,
@@ -255,8 +255,8 @@ verus! {
       &mut self,
       value: open_platform_Data_Model::HeaderPayloadPair)
       requires
-        // guarantee hlr_18_mav1_is_well_sized
-        GumboLib::valid_header_payload_pair_spec(value),
+        // guarantee hlr_18_mav1_is_valid_ipv4_udp_pair
+        GumboLib::valid_ipv4_udp_header_payload_pair_spec(value),
       ensures
         old(self).EthernetFramesRxIn0 == self.EthernetFramesRxIn0,
         old(self).EthernetFramesRxIn1 == self.EthernetFramesRxIn1,
@@ -278,8 +278,8 @@ verus! {
       &mut self,
       value: open_platform_Data_Model::HeaderPayloadPair)
       requires
-        // guarantee hlr_18_mav2_is_well_sized
-        GumboLib::valid_header_payload_pair_spec(value),
+        // guarantee hlr_18_mav2_is_valid_ipv4_udp_pair
+        GumboLib::valid_ipv4_udp_header_payload_pair_spec(value),
       ensures
         old(self).EthernetFramesRxIn0 == self.EthernetFramesRxIn0,
         old(self).EthernetFramesRxIn1 == self.EthernetFramesRxIn1,
@@ -301,8 +301,8 @@ verus! {
       &mut self,
       value: open_platform_Data_Model::HeaderPayloadPair)
       requires
-        // guarantee hlr_18_mav3_is_well_sized
-        GumboLib::valid_header_payload_pair_spec(value),
+        // guarantee hlr_18_mav3_is_valid_ipv4_udp_pair
+        GumboLib::valid_ipv4_udp_header_payload_pair_spec(value),
       ensures
         old(self).EthernetFramesRxIn0 == self.EthernetFramesRxIn0,
         old(self).EthernetFramesRxIn1 == self.EthernetFramesRxIn1,

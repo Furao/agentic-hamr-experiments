@@ -46,8 +46,11 @@ verus! {
         payload_length: u16) -> (pair: open_platform_Data_Model::HeaderPayloadPair)
         requires
             payload_length <= 1558u16,
+            GumboLib::valid_ipv4_udp_spec(frame),
+            GumboLib::two_bytes_to_u16_be_spec(frame[38], frame[39]) == payload_length + 8u16,
         ensures
             GumboLib::frame_matches_header_payload_pair_spec(frame, pair),
+            GumboLib::valid_ipv4_udp_header_payload_pair_spec(pair),
             pair.payload_length == payload_length,
     {
         let mut header = [0u8; 42];
@@ -69,7 +72,8 @@ verus! {
                 route is Direct && route->Direct_0 == frame,
             GumboLib::rx_route_to_mavlink_spec(frame) ==>
                 route is Mavlink &&
-                GumboLib::frame_matches_header_payload_pair_spec(frame, route->Mavlink_0),
+                GumboLib::frame_matches_header_payload_pair_spec(frame, route->Mavlink_0) &&
+                GumboLib::valid_ipv4_udp_header_payload_pair_spec(route->Mavlink_0),
             !GumboLib::rx_allow_outbound_frame_spec(frame) ==> route is Drop,
     {
         seL4_RxFirewall_RxFirewall::classify_frame(frame)
@@ -103,7 +107,8 @@ impl seL4_RxFirewall_RxFirewall {
                 route is Direct && route->Direct_0 == frame,
             GumboLib::rx_route_to_mavlink_spec(frame) ==>
                 route is Mavlink &&
-                GumboLib::frame_matches_header_payload_pair_spec(frame, route->Mavlink_0),
+                GumboLib::frame_matches_header_payload_pair_spec(frame, route->Mavlink_0) &&
+                GumboLib::valid_ipv4_udp_header_payload_pair_spec(route->Mavlink_0),
             !GumboLib::rx_allow_outbound_frame_spec(frame) ==> route is Drop,
     {
         match Self::get_frame_packet(&frame) {

@@ -365,6 +365,25 @@ pub fn valid_header_payload_pair(pair: open_platform_Data_Model::HeaderPayloadPa
     (pair.payload_length <= 1558u16)
 }
 
+pub fn valid_ipv4_udp_header_payload_pair(pair: open_platform_Data_Model::HeaderPayloadPair) -> bool
+{
+  valid_header_payload_pair(pair) && !((pair.header[0] == 0u8) &&
+    (pair.header[1] == 0u8) &&
+    (pair.header[2] == 0u8) &&
+    (pair.header[3] == 0u8) &&
+    (pair.header[4] == 0u8) &&
+    (pair.header[5] == 0u8)) &&
+    (pair.header[12] == 8u8) &&
+    (pair.header[13] == 0u8) &&
+    (pair.header[14] == 69u8) &&
+    (pair.header[23] == 17u8) &&
+    (two_bytes_to_u16_be(pair.header[16], pair.header[17]) >= 28u16) &&
+    (two_bytes_to_u16_be(pair.header[16], pair.header[17]) <= 1586u16) &&
+    (two_bytes_to_u16_be(pair.header[38], pair.header[39]) >= 8u16) &&
+    (two_bytes_to_u16_be(pair.header[38], pair.header[39]) == two_bytes_to_u16_be(pair.header[16], pair.header[17]) - 20u16) &&
+    (two_bytes_to_u16_be(pair.header[38], pair.header[39]) == pair.payload_length + 8u16)
+}
+
 /// GUMBOX wrapper for the GUMBO spec function `test` that delegates to the developer-supplied GUMBOX
 /// specification function that must have the following signature:
 /// 
@@ -444,7 +463,7 @@ pub fn mavlink_command_field_present(pair: open_platform_Data_Model::HeaderPaylo
 
 pub fn mavlink_wellformed(pair: open_platform_Data_Model::HeaderPayloadPair) -> bool
 {
-  valid_header_payload_pair(pair) &&
+  valid_ipv4_udp_header_payload_pair(pair) &&
     ((mavlink_is_v1(pair) &&
       (pair.payload_length >= 8u16) &&
       mavlink_v1_length_matches(pair) ||
@@ -821,6 +840,25 @@ verus! {
       (pair.payload_length <= 1558u16)
   }
 
+  pub open spec fn valid_ipv4_udp_header_payload_pair_spec(pair: open_platform_Data_Model::HeaderPayloadPair) -> bool
+  {
+    valid_header_payload_pair_spec(pair) && !((pair.header[0] == 0u8) &&
+      (pair.header[1] == 0u8) &&
+      (pair.header[2] == 0u8) &&
+      (pair.header[3] == 0u8) &&
+      (pair.header[4] == 0u8) &&
+      (pair.header[5] == 0u8)) &&
+      (pair.header[12] == 8u8) &&
+      (pair.header[13] == 0u8) &&
+      (pair.header[14] == 69u8) &&
+      (pair.header[23] == 17u8) &&
+      (two_bytes_to_u16_be_spec(pair.header[16], pair.header[17]) >= 28u16) &&
+      (two_bytes_to_u16_be_spec(pair.header[16], pair.header[17]) <= 1586u16) &&
+      (two_bytes_to_u16_be_spec(pair.header[38], pair.header[39]) >= 8u16) &&
+      (two_bytes_to_u16_be_spec(pair.header[38], pair.header[39]) == two_bytes_to_u16_be_spec(pair.header[16], pair.header[17]) - 20u16) &&
+      (two_bytes_to_u16_be_spec(pair.header[38], pair.header[39]) == pair.payload_length + 8u16)
+  }
+
   /// Verus wrapper for the GUMBO spec function `test` that delegates to the developer-supplied Verus
   /// specification function that must have the following signature:
   /// 
@@ -896,7 +934,7 @@ verus! {
 
   pub open spec fn mavlink_wellformed_spec(pair: open_platform_Data_Model::HeaderPayloadPair) -> bool
   {
-    valid_header_payload_pair_spec(pair) &&
+    valid_ipv4_udp_header_payload_pair_spec(pair) &&
       ((mavlink_is_v1_spec(pair) &&
         (pair.payload_length >= 8u16) &&
         mavlink_v1_length_matches_spec(pair) ||

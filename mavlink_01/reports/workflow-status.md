@@ -19,14 +19,38 @@ Project: open_platform | Profile: audited | Updated: 2026-08-21
 | ChangeExec(CR-01).W1-gate | done | 2026-08-21 | CR trace present; tipe and integration clean; Rx/Mav test scaffolds compile; 1950 ms schedule covers domain 6; system proof 21 verified/0 errors |
 | ChangeExec(CR-01).W1-non-impact | done | 2026-08-21 | Driver/Tx/VMM application, interface, and contract sources unchanged; only global generated test-data generators changed for new shared types |
 | ChangeExec(CR-01).AP1-W1 | done | 2026-08-21 | Developer approved W1 and continuation to separate RxFirewall increment |
-| ChangeExec(CR-01).W2 | in-progress | 2026-08-21 | Running CompDev for seL4_RxFirewall_RxFirewall |
-| CompDev(seL4_RxFirewall_RxFirewall) | in-progress | 2026-08-21 | W2 Rx routing implementation, tests, coverage, and verification |
+| ChangeExec(CR-01).W2 | done | 2026-08-21 | RxFirewall routing implementation complete; test, coverage, specification-audit, and verification gates pass |
+| ChangeExec(CR-01).W2-gate | done | 2026-08-21 | 12 tests pass; application and GUMBOX coverage 100%; firewall_core 40 and RxFirewall 21 Verus obligations verified with 0 errors |
+| ChangeExec(CR-01).AP1-W2 | done | 2026-08-21 | Developer approved the RxFirewall wave and continuation to W3 |
+| ChangeExec(CR-01).W3 | in-progress | 2026-08-21 | Running MavlinkFirewall CompDev followed by whole-system and hardware verification |
+| CompDev(seL4_MavlinkFirewall_MavlinkFirewall) | in-progress | 2026-08-21 | W3 implementation and coverage complete; awaiting CompDev.AP1 |
+| CompDev(seL4_MavlinkFirewall_MavlinkFirewall).1 | done | 2026-08-21 | Model and generated scaffold inspected; contract/code boundary inconsistency found before implementation |
+| CompDev(seL4_MavlinkFirewall_MavlinkFirewall).2-loop1 | done | 2026-08-21 | Contract loop-back resolved; implemented fail-closed generated-policy check and exact fixed-array reconstruction |
+| CompDev(seL4_MavlinkFirewall_MavlinkFirewall).3 | done | 2026-08-21 | Added 10 manual, GUMBOX, property, and specification-audit tests covering framing, blacklist, reconstruction, and all lanes |
+| CompDev(seL4_MavlinkFirewall_MavlinkFirewall).4 | done | 2026-08-21 | All tests pass; initialize/timeTriggered 100%; GUMBOX 36/36 functions and 240/240 lines covered |
+| CompDev(seL4_MavlinkFirewall_MavlinkFirewall).5 | done | 2026-08-21 | Coverage iteration added initialization and per-lane malformed GUMBOX cases; no remaining gaps |
+| CompDev(seL4_MavlinkFirewall_MavlinkFirewall).AP1 | pending | 2026-08-21 | Awaiting approval of complete application and GUMBOX coverage |
+| CompGUMBOSpec(MavlinkFirewall)-W3-loop1 | done | 2026-08-21 | Strengthened HLR-18 Rx/Mav handshake and MAVLink well-formedness with valid header and declared-length agreement; approved |
+| CompGUMBOSpec(MavlinkFirewall)-W3-loop1.1 | done | 2026-08-21 | Added valid_ipv4_udp_header_payload_pair and applied it to Rx guarantees, Mav input assumptions, and MAVLink well-formedness |
+| CompGUMBOSpec(MavlinkFirewall)-W3-loop1.2 | done | 2026-08-21 | sireum hamr sysml tipe reports Well-formed |
+| CompGUMBOSpec(MavlinkFirewall)-W3-loop1.3 | done | 2026-08-21 | AP-1 through AP-9 re-audit: zero findings; HLR-18 producer/consumer handshake now symmetric |
+| CompGUMBOSpec(MavlinkFirewall)-W3-loop1.4 | done | 2026-08-21 | No further catalog revisions required; concrete reconstruction demonstrations remain assigned to CompDev.3 |
+| CompGUMBOSpec(MavlinkFirewall)-W3-loop1.AP1 | done | 2026-08-21 | Developer approved the revised HLR-18 contract |
+| CodeGen-W3-loop1 | done | 2026-08-21 | Regenerated Microkit artifacts with approved no-extra-flags command; editable regions preserved; output confined to hamr/microkit |
+| CodeGen-W3-loop1.1 | done | 2026-08-21 | Reused approved Microkit, ../../hamr, workspace-root, and Platform.sysml line 13 configuration |
+| CodeGen-W3-loop1.2 | done | 2026-08-21 | Code generation succeeded and emitted updated attestation/report |
+| CodeGen-W3-loop1.3 | done | 2026-08-21 | HLR-18 woven into Rx/Mav APIs, GUMBOX, GumboLib, and system proof artifacts; no removed components or orphan cleanup |
+| CodeGen-W3-loop1.4 | n/a | 2026-08-21 | Regeneration, not first generation; existing build.cmd retained |
+| CompDev(seL4_RxFirewall_RxFirewall) | done | 2026-08-21 | W2 Rx routing implementation, tests, coverage, and verification approved |
 | CompDev(seL4_RxFirewall_RxFirewall).1 | done | 2026-08-21 | Model Well-formed; generated crate current; missing build.cmd precondition repaired |
 | CompDev(seL4_RxFirewall_RxFirewall).2 | done | 2026-08-21 | firewall_core composes valid_udp_frame from named framing predicates; UdpRepr::parse guarantees use named source-port, destination-port, declared-length, and valid-length specs; Rx classifier proves routing from parsed facts; only array copy is external |
 | CompDev(seL4_RxFirewall_RxFirewall).3 | done | 2026-08-21 | Added 12 manual, GUMBOX, property, and specification-audit tests covering all lanes and failure cases |
 | CompDev(seL4_RxFirewall_RxFirewall).4 | done | 2026-08-21 | All tests pass; application initialize/timeTriggered 100%; GUMBOX 39/39 functions and 321/321 lines covered |
 | CompDev(seL4_RxFirewall_RxFirewall).5 | done | 2026-08-21 | Coverage iteration added per-lane direct/drop cases and initialization oracle; no remaining gaps |
-| CompDev(seL4_RxFirewall_RxFirewall).AP1 | pending | 2026-08-21 | Revised firewall_core-based implementation retains 100% application and GUMBOX coverage; awaiting approval |
+| CompDev(seL4_RxFirewall_RxFirewall).AP1 | done | 2026-08-21 | Developer approved 12 passing tests and 100% application/GUMBOX coverage |
+| CompDev(seL4_RxFirewall_RxFirewall).6 | done | 2026-08-21 | SYSTEM_MAKEFILE=custom.mk make verus: firewall_core 40 verified and RxFirewall 21 verified, 0 errors |
+| CompDev(seL4_RxFirewall_RxFirewall).7 | done | 2026-08-21 | No verification failures; named UDP parser/framing specs retained and all obligations discharge |
+| CompDev(seL4_RxFirewall_RxFirewall).AP2 | done | 2026-08-21 | Developer approved verification; split_frame is the sole non-logging external_body and has a concrete byte-copy postcondition |
 | SysPlanAndReq | done | 2026-08-21 | CR-01 ConOps, system/component requirements, and data dictionary approved |
 | SysPlanAndReq.1 | done | 2026-08-21 | ConOps drafted with verbatim concept/clarifications and CR-01 operational scenarios |
 | SysPlanAndReq.2 | done | 2026-08-21 | REQ-001..REQ-025 drafted; TCP HLR-6 retired; audited gaps resolved |

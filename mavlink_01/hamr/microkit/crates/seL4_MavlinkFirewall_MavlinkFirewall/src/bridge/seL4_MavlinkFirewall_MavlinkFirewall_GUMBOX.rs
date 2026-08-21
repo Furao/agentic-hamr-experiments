@@ -16,16 +16,16 @@ macro_rules! impliesL {
 
 /** I-Assm: Integration constraint on MavlinkFirewall's incoming event data port MavlinkFramesIn0
   *
-  * assume hlr_18_in0_is_well_sized
+  * assume hlr_18_in0_is_valid_ipv4_udp_pair
   */
 pub fn I_Assm_MavlinkFramesIn0(MavlinkFramesIn0: open_platform_Data_Model::HeaderPayloadPair) -> bool
 {
-  GumboLib::valid_header_payload_pair(MavlinkFramesIn0)
+  GumboLib::valid_ipv4_udp_header_payload_pair(MavlinkFramesIn0)
 }
 
 /** I-Assm: Integration constraint on MavlinkFirewall's incoming event data port MavlinkFramesIn0
   *
-  * assume hlr_18_in0_is_well_sized
+  * assume hlr_18_in0_is_valid_ipv4_udp_pair
   */
 pub fn I_Assm_Guard_MavlinkFramesIn0(MavlinkFramesIn0: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
@@ -37,16 +37,16 @@ pub fn I_Assm_Guard_MavlinkFramesIn0(MavlinkFramesIn0: Option<open_platform_Data
 
 /** I-Assm: Integration constraint on MavlinkFirewall's incoming event data port MavlinkFramesIn1
   *
-  * assume hlr_18_in1_is_well_sized
+  * assume hlr_18_in1_is_valid_ipv4_udp_pair
   */
 pub fn I_Assm_MavlinkFramesIn1(MavlinkFramesIn1: open_platform_Data_Model::HeaderPayloadPair) -> bool
 {
-  GumboLib::valid_header_payload_pair(MavlinkFramesIn1)
+  GumboLib::valid_ipv4_udp_header_payload_pair(MavlinkFramesIn1)
 }
 
 /** I-Assm: Integration constraint on MavlinkFirewall's incoming event data port MavlinkFramesIn1
   *
-  * assume hlr_18_in1_is_well_sized
+  * assume hlr_18_in1_is_valid_ipv4_udp_pair
   */
 pub fn I_Assm_Guard_MavlinkFramesIn1(MavlinkFramesIn1: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
@@ -58,16 +58,16 @@ pub fn I_Assm_Guard_MavlinkFramesIn1(MavlinkFramesIn1: Option<open_platform_Data
 
 /** I-Assm: Integration constraint on MavlinkFirewall's incoming event data port MavlinkFramesIn2
   *
-  * assume hlr_18_in2_is_well_sized
+  * assume hlr_18_in2_is_valid_ipv4_udp_pair
   */
 pub fn I_Assm_MavlinkFramesIn2(MavlinkFramesIn2: open_platform_Data_Model::HeaderPayloadPair) -> bool
 {
-  GumboLib::valid_header_payload_pair(MavlinkFramesIn2)
+  GumboLib::valid_ipv4_udp_header_payload_pair(MavlinkFramesIn2)
 }
 
 /** I-Assm: Integration constraint on MavlinkFirewall's incoming event data port MavlinkFramesIn2
   *
-  * assume hlr_18_in2_is_well_sized
+  * assume hlr_18_in2_is_valid_ipv4_udp_pair
   */
 pub fn I_Assm_Guard_MavlinkFramesIn2(MavlinkFramesIn2: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {
@@ -79,16 +79,16 @@ pub fn I_Assm_Guard_MavlinkFramesIn2(MavlinkFramesIn2: Option<open_platform_Data
 
 /** I-Assm: Integration constraint on MavlinkFirewall's incoming event data port MavlinkFramesIn3
   *
-  * assume hlr_18_in3_is_well_sized
+  * assume hlr_18_in3_is_valid_ipv4_udp_pair
   */
 pub fn I_Assm_MavlinkFramesIn3(MavlinkFramesIn3: open_platform_Data_Model::HeaderPayloadPair) -> bool
 {
-  GumboLib::valid_header_payload_pair(MavlinkFramesIn3)
+  GumboLib::valid_ipv4_udp_header_payload_pair(MavlinkFramesIn3)
 }
 
 /** I-Assm: Integration constraint on MavlinkFirewall's incoming event data port MavlinkFramesIn3
   *
-  * assume hlr_18_in3_is_well_sized
+  * assume hlr_18_in3_is_valid_ipv4_udp_pair
   */
 pub fn I_Assm_Guard_MavlinkFramesIn3(MavlinkFramesIn3: Option<open_platform_Data_Model::HeaderPayloadPair>) -> bool
 {

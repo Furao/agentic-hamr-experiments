@@ -46,10 +46,10 @@ package open_platform_Software {
             guarantee hlr_05_13_direct1_is_allowed: GumboLib::GUMBO__Library::rx_direct_allowed(EthernetFramesRxOut1);
             guarantee hlr_05_13_direct2_is_allowed: GumboLib::GUMBO__Library::rx_direct_allowed(EthernetFramesRxOut2);
             guarantee hlr_05_13_direct3_is_allowed: GumboLib::GUMBO__Library::rx_direct_allowed(EthernetFramesRxOut3);
-            guarantee hlr_18_mav0_is_well_sized: GumboLib::GUMBO__Library::valid_header_payload_pair(MavlinkFramesOut0);
-            guarantee hlr_18_mav1_is_well_sized: GumboLib::GUMBO__Library::valid_header_payload_pair(MavlinkFramesOut1);
-            guarantee hlr_18_mav2_is_well_sized: GumboLib::GUMBO__Library::valid_header_payload_pair(MavlinkFramesOut2);
-            guarantee hlr_18_mav3_is_well_sized: GumboLib::GUMBO__Library::valid_header_payload_pair(MavlinkFramesOut3);
+            guarantee hlr_18_mav0_is_valid_ipv4_udp_pair: GumboLib::GUMBO__Library::valid_ipv4_udp_header_payload_pair(MavlinkFramesOut0);
+            guarantee hlr_18_mav1_is_valid_ipv4_udp_pair: GumboLib::GUMBO__Library::valid_ipv4_udp_header_payload_pair(MavlinkFramesOut1);
+            guarantee hlr_18_mav2_is_valid_ipv4_udp_pair: GumboLib::GUMBO__Library::valid_ipv4_udp_header_payload_pair(MavlinkFramesOut2);
+            guarantee hlr_18_mav3_is_valid_ipv4_udp_pair: GumboLib::GUMBO__Library::valid_ipv4_udp_header_payload_pair(MavlinkFramesOut3);
 
         compute
             guarantee hlr_05_rx0_copy_arp:
@@ -137,10 +137,10 @@ package open_platform_Software {
         language "GUMBO" /*{
 
         integration
-            assume hlr_18_in0_is_well_sized: GumboLib::GUMBO__Library::valid_header_payload_pair(MavlinkFramesIn0);
-            assume hlr_18_in1_is_well_sized: GumboLib::GUMBO__Library::valid_header_payload_pair(MavlinkFramesIn1);
-            assume hlr_18_in2_is_well_sized: GumboLib::GUMBO__Library::valid_header_payload_pair(MavlinkFramesIn2);
-            assume hlr_18_in3_is_well_sized: GumboLib::GUMBO__Library::valid_header_payload_pair(MavlinkFramesIn3);
+            assume hlr_18_in0_is_valid_ipv4_udp_pair: GumboLib::GUMBO__Library::valid_ipv4_udp_header_payload_pair(MavlinkFramesIn0);
+            assume hlr_18_in1_is_valid_ipv4_udp_pair: GumboLib::GUMBO__Library::valid_ipv4_udp_header_payload_pair(MavlinkFramesIn1);
+            assume hlr_18_in2_is_valid_ipv4_udp_pair: GumboLib::GUMBO__Library::valid_ipv4_udp_header_payload_pair(MavlinkFramesIn2);
+            assume hlr_18_in3_is_valid_ipv4_udp_pair: GumboLib::GUMBO__Library::valid_ipv4_udp_header_payload_pair(MavlinkFramesIn3);
             guarantee hlr_22_out0_is_ipv4_udp: GumboLib::GUMBO__Library::valid_ipv4_udp(EthernetFramesRxOut0);
             guarantee hlr_22_out1_is_ipv4_udp: GumboLib::GUMBO__Library::valid_ipv4_udp(EthernetFramesRxOut1);
             guarantee hlr_22_out2_is_ipv4_udp: GumboLib::GUMBO__Library::valid_ipv4_udp(EthernetFramesRxOut2);

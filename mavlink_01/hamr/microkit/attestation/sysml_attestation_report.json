@@ -24,7 +24,7 @@
                   "beginCol": 12,
                   "endLine": 57,
                   "endCol": 124,
-                  "offset": 3572,
+                  "offset": 3644,
                   "length": 268
                 }
             },
@@ -244,11 +244,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 219,
+                  "beginLine": 169,
                   "beginCol": 11,
-                  "endLine": 223,
+                  "endLine": 173,
                   "endCol": 43,
-                  "offset": 7266,
+                  "offset": 6731,
                   "length": 287
                 }
             }
@@ -272,7 +272,7 @@
                   "beginCol": 12,
                   "endLine": 60,
                   "endCol": 124,
-                  "offset": 3854,
+                  "offset": 3926,
                   "length": 288
                 }
             },
@@ -636,11 +636,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 224,
+                  "beginLine": 174,
                   "beginCol": 11,
-                  "endLine": 228,
+                  "endLine": 178,
                   "endCol": 43,
-                  "offset": 7603,
+                  "offset": 7068,
                   "length": 299
                 }
             }
@@ -664,7 +664,7 @@
                   "beginCol": 12,
                   "endLine": 64,
                   "endCol": 115,
-                  "offset": 4156,
+                  "offset": 4228,
                   "length": 355
                 }
             },
@@ -692,11 +692,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 194,
+                  "beginLine": 208,
                   "beginCol": 6,
-                  "endLine": 196,
+                  "endLine": 210,
                   "endCol": 72,
-                  "offset": 10120,
+                  "offset": 11143,
                   "length": 173
                 }
             },
@@ -996,11 +996,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 229,
+                  "beginLine": 179,
                   "beginCol": 11,
-                  "endLine": 232,
+                  "endLine": 182,
                   "endCol": 93,
-                  "offset": 7949,
+                  "offset": 7414,
                   "length": 295
                 }
             }
@@ -1024,7 +1024,7 @@
                   "beginCol": 12,
                   "endLine": 67,
                   "endCol": 74,
-                  "offset": 4525,
+                  "offset": 4597,
                   "length": 243
                 }
             },
@@ -1036,11 +1036,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 268,
+                  "beginLine": 282,
                   "beginCol": 6,
-                  "endLine": 269,
+                  "endLine": 283,
                   "endCol": 63,
-                  "offset": 14828,
+                  "offset": 15860,
                   "length": 169
                 }
             },
@@ -1548,11 +1548,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 233,
+                  "beginLine": 183,
                   "beginCol": 11,
-                  "endLine": 235,
+                  "endLine": 185,
                   "endCol": 79,
-                  "offset": 8326,
+                  "offset": 7791,
                   "length": 205
                 }
             }
@@ -1576,7 +1576,7 @@
                   "beginCol": 12,
                   "endLine": 69,
                   "endCol": 114,
-                  "offset": 4782,
+                  "offset": 4854,
                   "length": 145
                 }
             },
@@ -1588,11 +1588,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 236,
+                  "beginLine": 186,
                   "beginCol": 11,
-                  "endLine": 238,
+                  "endLine": 188,
                   "endCol": 79,
-                  "offset": 8573,
+                  "offset": 8038,
                   "length": 129
                 }
             }
@@ -1616,7 +1616,7 @@
                   "beginCol": 12,
                   "endLine": 73,
                   "endCol": 124,
-                  "offset": 4942,
+                  "offset": 5014,
                   "length": 268
                 }
             },
@@ -1836,11 +1836,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 239,
+                  "beginLine": 189,
                   "beginCol": 11,
-                  "endLine": 243,
+                  "endLine": 193,
                   "endCol": 43,
-                  "offset": 8744,
+                  "offset": 8209,
                   "length": 287
                 }
             }
@@ -1864,7 +1864,7 @@
                   "beginCol": 12,
                   "endLine": 76,
                   "endCol": 124,
-                  "offset": 5224,
+                  "offset": 5296,
                   "length": 288
                 }
             },
@@ -2228,11 +2228,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 244,
+                  "beginLine": 194,
                   "beginCol": 11,
-                  "endLine": 248,
+                  "endLine": 198,
                   "endCol": 43,
-                  "offset": 9081,
+                  "offset": 8546,
                   "length": 299
                 }
             }
@@ -2256,7 +2256,7 @@
                   "beginCol": 12,
                   "endLine": 80,
                   "endCol": 115,
-                  "offset": 5526,
+                  "offset": 5598,
                   "length": 355
                 }
             },
@@ -2284,11 +2284,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 194,
+                  "beginLine": 208,
                   "beginCol": 6,
-                  "endLine": 196,
+                  "endLine": 210,
                   "endCol": 72,
-                  "offset": 10120,
+                  "offset": 11143,
                   "length": 173
                 }
             },
@@ -2588,11 +2588,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 249,
+                  "beginLine": 199,
                   "beginCol": 11,
-                  "endLine": 252,
+                  "endLine": 202,
                   "endCol": 93,
-                  "offset": 9427,
+                  "offset": 8892,
                   "length": 295
                 }
             }
@@ -2616,7 +2616,7 @@
                   "beginCol": 12,
                   "endLine": 83,
                   "endCol": 74,
-                  "offset": 5895,
+                  "offset": 5967,
                   "length": 243
                 }
             },
@@ -2628,11 +2628,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 268,
+                  "beginLine": 282,
                   "beginCol": 6,
-                  "endLine": 269,
+                  "endLine": 283,
                   "endCol": 63,
-                  "offset": 14828,
+                  "offset": 15860,
                   "length": 169
                 }
             },
@@ -3140,11 +3140,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 253,
+                  "beginLine": 203,
                   "beginCol": 11,
-                  "endLine": 255,
+                  "endLine": 205,
                   "endCol": 79,
-                  "offset": 9804,
+                  "offset": 9269,
                   "length": 205
                 }
             }
@@ -3168,7 +3168,7 @@
                   "beginCol": 12,
                   "endLine": 85,
                   "endCol": 114,
-                  "offset": 6152,
+                  "offset": 6224,
                   "length": 145
                 }
             },
@@ -3180,11 +3180,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 256,
+                  "beginLine": 206,
                   "beginCol": 11,
-                  "endLine": 258,
+                  "endLine": 208,
                   "endCol": 79,
-                  "offset": 10051,
+                  "offset": 9516,
                   "length": 129
                 }
             }
@@ -3208,7 +3208,7 @@
                   "beginCol": 12,
                   "endLine": 89,
                   "endCol": 124,
-                  "offset": 6312,
+                  "offset": 6384,
                   "length": 268
                 }
             },
@@ -3428,11 +3428,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 259,
+                  "beginLine": 209,
                   "beginCol": 11,
-                  "endLine": 263,
+                  "endLine": 213,
                   "endCol": 43,
-                  "offset": 10222,
+                  "offset": 9687,
                   "length": 287
                 }
             }
@@ -3456,7 +3456,7 @@
                   "beginCol": 12,
                   "endLine": 92,
                   "endCol": 124,
-                  "offset": 6594,
+                  "offset": 6666,
                   "length": 288
                 }
             },
@@ -3820,11 +3820,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 264,
+                  "beginLine": 214,
                   "beginCol": 11,
-                  "endLine": 268,
+                  "endLine": 218,
                   "endCol": 43,
-                  "offset": 10559,
+                  "offset": 10024,
                   "length": 299
                 }
             }
@@ -3848,7 +3848,7 @@
                   "beginCol": 12,
                   "endLine": 96,
                   "endCol": 115,
-                  "offset": 6896,
+                  "offset": 6968,
                   "length": 355
                 }
             },
@@ -3876,11 +3876,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 194,
+                  "beginLine": 208,
                   "beginCol": 6,
-                  "endLine": 196,
+                  "endLine": 210,
                   "endCol": 72,
-                  "offset": 10120,
+                  "offset": 11143,
                   "length": 173
                 }
             },
@@ -4180,11 +4180,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 269,
+                  "beginLine": 219,
                   "beginCol": 11,
-                  "endLine": 272,
+                  "endLine": 222,
                   "endCol": 93,
-                  "offset": 10905,
+                  "offset": 10370,
                   "length": 295
                 }
             }
@@ -4208,7 +4208,7 @@
                   "beginCol": 12,
                   "endLine": 99,
                   "endCol": 74,
-                  "offset": 7265,
+                  "offset": 7337,
                   "length": 243
                 }
             },
@@ -4220,11 +4220,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 268,
+                  "beginLine": 282,
                   "beginCol": 6,
-                  "endLine": 269,
+                  "endLine": 283,
                   "endCol": 63,
-                  "offset": 14828,
+                  "offset": 15860,
                   "length": 169
                 }
             },
@@ -4732,11 +4732,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 273,
+                  "beginLine": 223,
                   "beginCol": 11,
-                  "endLine": 275,
+                  "endLine": 225,
                   "endCol": 79,
-                  "offset": 11282,
+                  "offset": 10747,
                   "length": 205
                 }
             }
@@ -4760,7 +4760,7 @@
                   "beginCol": 12,
                   "endLine": 101,
                   "endCol": 114,
-                  "offset": 7522,
+                  "offset": 7594,
                   "length": 145
                 }
             },
@@ -4772,11 +4772,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 276,
+                  "beginLine": 226,
                   "beginCol": 11,
-                  "endLine": 278,
+                  "endLine": 228,
                   "endCol": 79,
-                  "offset": 11529,
+                  "offset": 10994,
                   "length": 129
                 }
             }
@@ -4800,7 +4800,7 @@
                   "beginCol": 12,
                   "endLine": 105,
                   "endCol": 124,
-                  "offset": 7682,
+                  "offset": 7754,
                   "length": 268
                 }
             },
@@ -5020,11 +5020,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 279,
+                  "beginLine": 229,
                   "beginCol": 11,
-                  "endLine": 283,
+                  "endLine": 233,
                   "endCol": 43,
-                  "offset": 11700,
+                  "offset": 11165,
                   "length": 287
                 }
             }
@@ -5048,7 +5048,7 @@
                   "beginCol": 12,
                   "endLine": 108,
                   "endCol": 124,
-                  "offset": 7964,
+                  "offset": 8036,
                   "length": 288
                 }
             },
@@ -5412,11 +5412,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 284,
+                  "beginLine": 234,
                   "beginCol": 11,
-                  "endLine": 288,
+                  "endLine": 238,
                   "endCol": 43,
-                  "offset": 12037,
+                  "offset": 11502,
                   "length": 299
                 }
             }
@@ -5440,7 +5440,7 @@
                   "beginCol": 12,
                   "endLine": 112,
                   "endCol": 115,
-                  "offset": 8266,
+                  "offset": 8338,
                   "length": 355
                 }
             },
@@ -5468,11 +5468,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 194,
+                  "beginLine": 208,
                   "beginCol": 6,
-                  "endLine": 196,
+                  "endLine": 210,
                   "endCol": 72,
-                  "offset": 10120,
+                  "offset": 11143,
                   "length": 173
                 }
             },
@@ -5772,11 +5772,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 289,
+                  "beginLine": 239,
                   "beginCol": 11,
-                  "endLine": 292,
+                  "endLine": 242,
                   "endCol": 93,
-                  "offset": 12383,
+                  "offset": 11848,
                   "length": 295
                 }
             }
@@ -5800,7 +5800,7 @@
                   "beginCol": 12,
                   "endLine": 115,
                   "endCol": 74,
-                  "offset": 8635,
+                  "offset": 8707,
                   "length": 243
                 }
             },
@@ -5812,11 +5812,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 268,
+                  "beginLine": 282,
                   "beginCol": 6,
-                  "endLine": 269,
+                  "endLine": 283,
                   "endCol": 63,
-                  "offset": 14828,
+                  "offset": 15860,
                   "length": 169
                 }
             },
@@ -6324,11 +6324,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 293,
+                  "beginLine": 243,
                   "beginCol": 11,
-                  "endLine": 295,
+                  "endLine": 245,
                   "endCol": 79,
-                  "offset": 12760,
+                  "offset": 12225,
                   "length": 205
                 }
             }
@@ -6352,7 +6352,7 @@
                   "beginCol": 12,
                   "endLine": 117,
                   "endCol": 114,
-                  "offset": 8892,
+                  "offset": 8964,
                   "length": 145
                 }
             },
@@ -6364,11 +6364,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/crates\/seL4_RxFirewall_RxFirewall\/src\/component\/seL4_RxFirewall_RxFirewall_app.rs",
-                  "beginLine": 296,
+                  "beginLine": 246,
                   "beginCol": 11,
-                  "endLine": 298,
+                  "endLine": 248,
                   "endCol": 79,
-                  "offset": 13007,
+                  "offset": 12472,
                   "length": 129
                 }
             }
@@ -6399,7 +6399,7 @@
                   "beginCol": 12,
                   "endLine": 226,
                   "endCol": 182,
-                  "offset": 15884,
+                  "offset": 16028,
                   "length": 337
                 }
             },
@@ -6663,7 +6663,7 @@
                   "beginCol": 12,
                   "endLine": 229,
                   "endCol": 205,
-                  "offset": 16235,
+                  "offset": 16379,
                   "length": 362
                 }
             },
@@ -6911,7 +6911,7 @@
                   "beginCol": 12,
                   "endLine": 232,
                   "endCol": 42,
-                  "offset": 16611,
+                  "offset": 16755,
                   "length": 204
                 }
             },
@@ -7271,7 +7271,7 @@
                   "beginCol": 12,
                   "endLine": 234,
                   "endCol": 74,
-                  "offset": 16829,
+                  "offset": 16973,
                   "length": 105
                 }
             },
@@ -7311,7 +7311,7 @@
                   "beginCol": 12,
                   "endLine": 238,
                   "endCol": 183,
-                  "offset": 16953,
+                  "offset": 17097,
                   "length": 338
                 }
             },
@@ -7575,7 +7575,7 @@
                   "beginCol": 12,
                   "endLine": 241,
                   "endCol": 205,
-                  "offset": 17305,
+                  "offset": 17449,
                   "length": 362
                 }
             },
@@ -7823,7 +7823,7 @@
                   "beginCol": 12,
                   "endLine": 244,
                   "endCol": 42,
-                  "offset": 17681,
+                  "offset": 17825,
                   "length": 204
                 }
             },
@@ -8183,7 +8183,7 @@
                   "beginCol": 12,
                   "endLine": 246,
                   "endCol": 74,
-                  "offset": 17899,
+                  "offset": 18043,
                   "length": 105
                 }
             },
@@ -8223,7 +8223,7 @@
                   "beginCol": 12,
                   "endLine": 250,
                   "endCol": 183,
-                  "offset": 18023,
+                  "offset": 18167,
                   "length": 338
                 }
             },
@@ -8487,7 +8487,7 @@
                   "beginCol": 12,
                   "endLine": 253,
                   "endCol": 205,
-                  "offset": 18375,
+                  "offset": 18519,
                   "length": 362
                 }
             },
@@ -8735,7 +8735,7 @@
                   "beginCol": 12,
                   "endLine": 256,
                   "endCol": 46,
-                  "offset": 18751,
+                  "offset": 18895,
                   "length": 208
                 }
             },
@@ -9095,7 +9095,7 @@
                   "beginCol": 12,
                   "endLine": 258,
                   "endCol": 74,
-                  "offset": 18973,
+                  "offset": 19117,
                   "length": 105
                 }
             },
@@ -9135,7 +9135,7 @@
                   "beginCol": 12,
                   "endLine": 262,
                   "endCol": 183,
-                  "offset": 19097,
+                  "offset": 19241,
                   "length": 338
                 }
             },
@@ -9399,7 +9399,7 @@
                   "beginCol": 12,
                   "endLine": 265,
                   "endCol": 205,
-                  "offset": 19449,
+                  "offset": 19593,
                   "length": 362
                 }
             },
@@ -9647,7 +9647,7 @@
                   "beginCol": 12,
                   "endLine": 268,
                   "endCol": 46,
-                  "offset": 19825,
+                  "offset": 19969,
                   "length": 208
                 }
             },
@@ -10007,7 +10007,7 @@
                   "beginCol": 12,
                   "endLine": 270,
                   "endCol": 74,
-                  "offset": 20047,
+                  "offset": 20191,
                   "length": 105
                 }
             },
@@ -10054,7 +10054,7 @@
                   "beginCol": 12,
                   "endLine": 152,
                   "endCol": 44,
-                  "offset": 11070,
+                  "offset": 11214,
                   "length": 222
                 }
             },
@@ -10066,11 +10066,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 254,
+                  "beginLine": 268,
                   "beginCol": 6,
-                  "endLine": 259,
+                  "endLine": 273,
                   "endCol": 58,
-                  "offset": 14044,
+                  "offset": 15076,
                   "length": 394
                 }
             },
@@ -10082,12 +10082,12 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 232,
+                  "beginLine": 246,
                   "beginCol": 6,
-                  "endLine": 236,
+                  "endLine": 250,
                   "endCol": 44,
-                  "offset": 12476,
-                  "length": 403
+                  "offset": 13499,
+                  "length": 412
                 }
             },
             {
@@ -10098,11 +10098,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 238,
+                  "beginLine": 252,
                   "beginCol": 6,
-                  "endLine": 240,
+                  "endLine": 254,
                   "endCol": 79,
-                  "offset": 12889,
+                  "offset": 13921,
                   "length": 278
                 }
             },
@@ -10114,11 +10114,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 242,
+                  "beginLine": 256,
                   "beginCol": 6,
-                  "endLine": 244,
+                  "endLine": 258,
                   "endCol": 78,
-                  "offset": 13177,
+                  "offset": 14209,
                   "length": 278
                 }
             },
@@ -10130,11 +10130,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 246,
+                  "beginLine": 260,
                   "beginCol": 6,
-                  "endLine": 248,
+                  "endLine": 262,
                   "endCol": 80,
-                  "offset": 13465,
+                  "offset": 14497,
                   "length": 279
                 }
             },
@@ -10146,28 +10146,28 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 250,
+                  "beginLine": 264,
                   "beginCol": 6,
-                  "endLine": 252,
+                  "endLine": 266,
                   "endCol": 80,
-                  "offset": 13754,
+                  "offset": 14786,
                   "length": 280
                 }
             },
             {
               "type": "Slice",
               "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_header_payload_pair",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_ipv4_udp_header_payload_pair",
               "pos":
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 190,
+                  "beginLine": 194,
                   "beginCol": 6,
-                  "endLine": 192,
-                  "endCol": 41,
-                  "offset": 9920,
-                  "length": 190
+                  "endLine": 206,
+                  "endCol": 96,
+                  "offset": 10120,
+                  "length": 1013
                 }
             },
             {
@@ -10178,11 +10178,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 200,
+                  "beginLine": 214,
                   "beginCol": 6,
-                  "endLine": 201,
+                  "endLine": 215,
                   "endCol": 34,
-                  "offset": 10335,
+                  "offset": 11358,
                   "length": 127
                 }
             },
@@ -10194,11 +10194,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 206,
+                  "beginLine": 220,
                   "beginCol": 6,
-                  "endLine": 207,
+                  "endLine": 221,
                   "endCol": 83,
-                  "offset": 10609,
+                  "offset": 11632,
                   "length": 188
                 }
             },
@@ -10210,11 +10210,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 203,
+                  "beginLine": 217,
                   "beginCol": 6,
-                  "endLine": 204,
+                  "endLine": 218,
                   "endCol": 34,
-                  "offset": 10472,
+                  "offset": 11495,
                   "length": 127
                 }
             },
@@ -10226,11 +10226,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 217,
+                  "beginLine": 231,
                   "beginCol": 6,
-                  "endLine": 218,
+                  "endLine": 232,
                   "endCol": 89,
-                  "offset": 11305,
+                  "offset": 12328,
                   "length": 194
                 }
             },
@@ -10242,11 +10242,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 226,
+                  "beginLine": 240,
                   "beginCol": 6,
-                  "endLine": 230,
+                  "endLine": 244,
                   "endCol": 116,
-                  "offset": 11875,
+                  "offset": 12898,
                   "length": 591
                 }
             },
@@ -10258,11 +10258,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 220,
+                  "beginLine": 234,
                   "beginCol": 6,
-                  "endLine": 221,
+                  "endLine": 235,
                   "endCol": 57,
-                  "offset": 11509,
+                  "offset": 12532,
                   "length": 162
                 }
             },
@@ -10290,12 +10290,44 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 223,
+                  "beginLine": 237,
                   "beginCol": 6,
-                  "endLine": 224,
+                  "endLine": 238,
                   "endCol": 79,
-                  "offset": 11681,
+                  "offset": 12704,
                   "length": 184
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_header_payload_pair",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 190,
+                  "beginCol": 6,
+                  "endLine": 192,
+                  "endCol": 41,
+                  "offset": 9920,
+                  "length": 190
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::two_bytes_to_u16_be",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 16,
+                  "beginCol": 6,
+                  "endLine": 17,
+                  "endCol": 39,
+                  "offset": 549,
+                  "length": 153
                 }
             },
             {
@@ -10306,11 +10338,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 209,
+                  "beginLine": 223,
                   "beginCol": 6,
-                  "endLine": 211,
+                  "endLine": 225,
                   "endCol": 86,
-                  "offset": 10807,
+                  "offset": 11830,
                   "length": 240
                 }
             },
@@ -10322,11 +10354,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 213,
+                  "beginLine": 227,
                   "beginCol": 6,
-                  "endLine": 215,
+                  "endLine": 229,
                   "endCol": 86,
-                  "offset": 11057,
+                  "offset": 12080,
                   "length": 238
                 }
             },
@@ -10382,7 +10414,7 @@
                   "beginCol": 12,
                   "endLine": 156,
                   "endCol": 120,
-                  "offset": 11306,
+                  "offset": 11450,
                   "length": 320
                 }
             },
@@ -10394,11 +10426,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 261,
+                  "beginLine": 275,
                   "beginCol": 6,
-                  "endLine": 262,
+                  "endLine": 276,
                   "endCol": 81,
-                  "offset": 14448,
+                  "offset": 15480,
                   "length": 176
                 }
             },
@@ -10410,11 +10442,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 264,
+                  "beginLine": 278,
                   "beginCol": 6,
-                  "endLine": 266,
+                  "endLine": 280,
                   "endCol": 75,
-                  "offset": 14634,
+                  "offset": 15666,
                   "length": 178
                 }
             },
@@ -10426,12 +10458,12 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 232,
+                  "beginLine": 246,
                   "beginCol": 6,
-                  "endLine": 236,
+                  "endLine": 250,
                   "endCol": 44,
-                  "offset": 12476,
-                  "length": 403
+                  "offset": 13499,
+                  "length": 412
                 }
             },
             {
@@ -10442,12 +10474,172 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 254,
+                  "beginLine": 268,
                   "beginCol": 6,
-                  "endLine": 259,
+                  "endLine": 273,
                   "endCol": 58,
-                  "offset": 14044,
+                  "offset": 15076,
                   "length": 394
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_ipv4_udp_header_payload_pair",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 194,
+                  "beginCol": 6,
+                  "endLine": 206,
+                  "endCol": 96,
+                  "offset": 10120,
+                  "length": 1013
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v1",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 214,
+                  "beginCol": 6,
+                  "endLine": 215,
+                  "endCol": 34,
+                  "offset": 11358,
+                  "length": 127
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_length_matches",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 220,
+                  "beginCol": 6,
+                  "endLine": 221,
+                  "endCol": 83,
+                  "offset": 11632,
+                  "length": 188
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v2",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 217,
+                  "beginCol": 6,
+                  "endLine": 218,
+                  "endCol": 34,
+                  "offset": 11495,
+                  "length": 127
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_length_matches",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 231,
+                  "beginCol": 6,
+                  "endLine": 232,
+                  "endCol": 89,
+                  "offset": 12328,
+                  "length": 194
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_command_field_present",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 240,
+                  "beginCol": 6,
+                  "endLine": 244,
+                  "endCol": 116,
+                  "offset": 12898,
+                  "length": 591
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_command_int_is_flash_bootloader",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 252,
+                  "beginCol": 6,
+                  "endLine": 254,
+                  "endCol": 79,
+                  "offset": 13921,
+                  "length": 278
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_command_long_is_flash_bootloader",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 256,
+                  "beginCol": 6,
+                  "endLine": 258,
+                  "endCol": 78,
+                  "offset": 14209,
+                  "length": 278
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_command_int_is_flash_bootloader",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 260,
+                  "beginCol": 6,
+                  "endLine": 262,
+                  "endCol": 80,
+                  "offset": 14497,
+                  "length": 279
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_command_long_is_flash_bootloader",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 264,
+                  "beginCol": 6,
+                  "endLine": 266,
+                  "endCol": 80,
+                  "offset": 14786,
+                  "length": 280
                 }
             },
             {
@@ -10469,145 +10661,17 @@
             {
               "type": "Slice",
               "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v1",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::two_bytes_to_u16_be",
               "pos":
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 200,
+                  "beginLine": 16,
                   "beginCol": 6,
-                  "endLine": 201,
-                  "endCol": 34,
-                  "offset": 10335,
-                  "length": 127
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_length_matches",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 206,
-                  "beginCol": 6,
-                  "endLine": 207,
-                  "endCol": 83,
-                  "offset": 10609,
-                  "length": 188
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v2",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 203,
-                  "beginCol": 6,
-                  "endLine": 204,
-                  "endCol": 34,
-                  "offset": 10472,
-                  "length": 127
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_length_matches",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 217,
-                  "beginCol": 6,
-                  "endLine": 218,
-                  "endCol": 89,
-                  "offset": 11305,
-                  "length": 194
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_command_field_present",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 226,
-                  "beginCol": 6,
-                  "endLine": 230,
-                  "endCol": 116,
-                  "offset": 11875,
-                  "length": 591
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_command_int_is_flash_bootloader",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 238,
-                  "beginCol": 6,
-                  "endLine": 240,
-                  "endCol": 79,
-                  "offset": 12889,
-                  "length": 278
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_command_long_is_flash_bootloader",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 242,
-                  "beginCol": 6,
-                  "endLine": 244,
-                  "endCol": 78,
-                  "offset": 13177,
-                  "length": 278
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_command_int_is_flash_bootloader",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 246,
-                  "beginCol": 6,
-                  "endLine": 248,
-                  "endCol": 80,
-                  "offset": 13465,
-                  "length": 279
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_command_long_is_flash_bootloader",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 250,
-                  "beginCol": 6,
-                  "endLine": 252,
-                  "endCol": 80,
-                  "offset": 13754,
-                  "length": 280
+                  "endLine": 17,
+                  "endCol": 39,
+                  "offset": 549,
+                  "length": 153
                 }
             },
             {
@@ -10634,11 +10698,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 209,
+                  "beginLine": 223,
                   "beginCol": 6,
-                  "endLine": 211,
+                  "endLine": 225,
                   "endCol": 86,
-                  "offset": 10807,
+                  "offset": 11830,
                   "length": 240
                 }
             },
@@ -10650,11 +10714,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 213,
+                  "beginLine": 227,
                   "beginCol": 6,
-                  "endLine": 215,
+                  "endLine": 229,
                   "endCol": 86,
-                  "offset": 11057,
+                  "offset": 12080,
                   "length": 238
                 }
             },
@@ -10666,11 +10730,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 220,
+                  "beginLine": 234,
                   "beginCol": 6,
-                  "endLine": 221,
+                  "endLine": 235,
                   "endCol": 57,
-                  "offset": 11509,
+                  "offset": 12532,
                   "length": 162
                 }
             },
@@ -10682,11 +10746,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 223,
+                  "beginLine": 237,
                   "beginCol": 6,
-                  "endLine": 224,
+                  "endLine": 238,
                   "endCol": 79,
-                  "offset": 11681,
+                  "offset": 12704,
                   "length": 184
                 }
             },
@@ -10742,7 +10806,7 @@
                   "beginCol": 12,
                   "endLine": 159,
                   "endCol": 44,
-                  "offset": 11640,
+                  "offset": 11784,
                   "length": 202
                 }
             },
@@ -10754,12 +10818,108 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 232,
+                  "beginLine": 246,
                   "beginCol": 6,
-                  "endLine": 236,
+                  "endLine": 250,
                   "endCol": 44,
-                  "offset": 12476,
-                  "length": 403
+                  "offset": 13499,
+                  "length": 412
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_ipv4_udp_header_payload_pair",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 194,
+                  "beginCol": 6,
+                  "endLine": 206,
+                  "endCol": 96,
+                  "offset": 10120,
+                  "length": 1013
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v1",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 214,
+                  "beginCol": 6,
+                  "endLine": 215,
+                  "endCol": 34,
+                  "offset": 11358,
+                  "length": 127
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_length_matches",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 220,
+                  "beginCol": 6,
+                  "endLine": 221,
+                  "endCol": 83,
+                  "offset": 11632,
+                  "length": 188
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v2",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 217,
+                  "beginCol": 6,
+                  "endLine": 218,
+                  "endCol": 34,
+                  "offset": 11495,
+                  "length": 127
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_length_matches",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 231,
+                  "beginCol": 6,
+                  "endLine": 232,
+                  "endCol": 89,
+                  "offset": 12328,
+                  "length": 194
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_command_field_present",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 240,
+                  "beginCol": 6,
+                  "endLine": 244,
+                  "endCol": 116,
+                  "offset": 12898,
+                  "length": 591
                 }
             },
             {
@@ -10781,81 +10941,17 @@
             {
               "type": "Slice",
               "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v1",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::two_bytes_to_u16_be",
               "pos":
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 200,
+                  "beginLine": 16,
                   "beginCol": 6,
-                  "endLine": 201,
-                  "endCol": 34,
-                  "offset": 10335,
-                  "length": 127
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_length_matches",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 206,
-                  "beginCol": 6,
-                  "endLine": 207,
-                  "endCol": 83,
-                  "offset": 10609,
-                  "length": 188
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v2",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 203,
-                  "beginCol": 6,
-                  "endLine": 204,
-                  "endCol": 34,
-                  "offset": 10472,
-                  "length": 127
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_length_matches",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 217,
-                  "beginCol": 6,
-                  "endLine": 218,
-                  "endCol": 89,
-                  "offset": 11305,
-                  "length": 194
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_command_field_present",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 226,
-                  "beginCol": 6,
-                  "endLine": 230,
-                  "endCol": 116,
-                  "offset": 11875,
-                  "length": 591
+                  "endLine": 17,
+                  "endCol": 39,
+                  "offset": 549,
+                  "length": 153
                 }
             },
             {
@@ -10882,11 +10978,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 209,
+                  "beginLine": 223,
                   "beginCol": 6,
-                  "endLine": 211,
+                  "endLine": 225,
                   "endCol": 86,
-                  "offset": 10807,
+                  "offset": 11830,
                   "length": 240
                 }
             },
@@ -10898,11 +10994,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 213,
+                  "beginLine": 227,
                   "beginCol": 6,
-                  "endLine": 215,
+                  "endLine": 229,
                   "endCol": 86,
-                  "offset": 11057,
+                  "offset": 12080,
                   "length": 238
                 }
             },
@@ -10914,11 +11010,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 220,
+                  "beginLine": 234,
                   "beginCol": 6,
-                  "endLine": 221,
+                  "endLine": 235,
                   "endCol": 57,
-                  "offset": 11509,
+                  "offset": 12532,
                   "length": 162
                 }
             },
@@ -10930,11 +11026,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 223,
+                  "beginLine": 237,
                   "beginCol": 6,
-                  "endLine": 224,
+                  "endLine": 238,
                   "endCol": 79,
-                  "offset": 11681,
+                  "offset": 12704,
                   "length": 184
                 }
             },
@@ -10990,7 +11086,7 @@
                   "beginCol": 12,
                   "endLine": 161,
                   "endCol": 81,
-                  "offset": 11856,
+                  "offset": 12000,
                   "length": 113
                 }
             },
@@ -11030,7 +11126,7 @@
                   "beginCol": 12,
                   "endLine": 165,
                   "endCol": 44,
-                  "offset": 11984,
+                  "offset": 12128,
                   "length": 222
                 }
             },
@@ -11042,11 +11138,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 254,
+                  "beginLine": 268,
                   "beginCol": 6,
-                  "endLine": 259,
+                  "endLine": 273,
                   "endCol": 58,
-                  "offset": 14044,
+                  "offset": 15076,
                   "length": 394
                 }
             },
@@ -11058,12 +11154,12 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 232,
+                  "beginLine": 246,
                   "beginCol": 6,
-                  "endLine": 236,
+                  "endLine": 250,
                   "endCol": 44,
-                  "offset": 12476,
-                  "length": 403
+                  "offset": 13499,
+                  "length": 412
                 }
             },
             {
@@ -11074,11 +11170,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 238,
+                  "beginLine": 252,
                   "beginCol": 6,
-                  "endLine": 240,
+                  "endLine": 254,
                   "endCol": 79,
-                  "offset": 12889,
+                  "offset": 13921,
                   "length": 278
                 }
             },
@@ -11090,11 +11186,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 242,
+                  "beginLine": 256,
                   "beginCol": 6,
-                  "endLine": 244,
+                  "endLine": 258,
                   "endCol": 78,
-                  "offset": 13177,
+                  "offset": 14209,
                   "length": 278
                 }
             },
@@ -11106,11 +11202,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 246,
+                  "beginLine": 260,
                   "beginCol": 6,
-                  "endLine": 248,
+                  "endLine": 262,
                   "endCol": 80,
-                  "offset": 13465,
+                  "offset": 14497,
                   "length": 279
                 }
             },
@@ -11122,28 +11218,28 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 250,
+                  "beginLine": 264,
                   "beginCol": 6,
-                  "endLine": 252,
+                  "endLine": 266,
                   "endCol": 80,
-                  "offset": 13754,
+                  "offset": 14786,
                   "length": 280
                 }
             },
             {
               "type": "Slice",
               "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_header_payload_pair",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_ipv4_udp_header_payload_pair",
               "pos":
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 190,
+                  "beginLine": 194,
                   "beginCol": 6,
-                  "endLine": 192,
-                  "endCol": 41,
-                  "offset": 9920,
-                  "length": 190
+                  "endLine": 206,
+                  "endCol": 96,
+                  "offset": 10120,
+                  "length": 1013
                 }
             },
             {
@@ -11154,11 +11250,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 200,
+                  "beginLine": 214,
                   "beginCol": 6,
-                  "endLine": 201,
+                  "endLine": 215,
                   "endCol": 34,
-                  "offset": 10335,
+                  "offset": 11358,
                   "length": 127
                 }
             },
@@ -11170,11 +11266,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 206,
+                  "beginLine": 220,
                   "beginCol": 6,
-                  "endLine": 207,
+                  "endLine": 221,
                   "endCol": 83,
-                  "offset": 10609,
+                  "offset": 11632,
                   "length": 188
                 }
             },
@@ -11186,11 +11282,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 203,
+                  "beginLine": 217,
                   "beginCol": 6,
-                  "endLine": 204,
+                  "endLine": 218,
                   "endCol": 34,
-                  "offset": 10472,
+                  "offset": 11495,
                   "length": 127
                 }
             },
@@ -11202,11 +11298,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 217,
+                  "beginLine": 231,
                   "beginCol": 6,
-                  "endLine": 218,
+                  "endLine": 232,
                   "endCol": 89,
-                  "offset": 11305,
+                  "offset": 12328,
                   "length": 194
                 }
             },
@@ -11218,11 +11314,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 226,
+                  "beginLine": 240,
                   "beginCol": 6,
-                  "endLine": 230,
+                  "endLine": 244,
                   "endCol": 116,
-                  "offset": 11875,
+                  "offset": 12898,
                   "length": 591
                 }
             },
@@ -11234,11 +11330,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 220,
+                  "beginLine": 234,
                   "beginCol": 6,
-                  "endLine": 221,
+                  "endLine": 235,
                   "endCol": 57,
-                  "offset": 11509,
+                  "offset": 12532,
                   "length": 162
                 }
             },
@@ -11266,12 +11362,44 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 223,
+                  "beginLine": 237,
                   "beginCol": 6,
-                  "endLine": 224,
+                  "endLine": 238,
                   "endCol": 79,
-                  "offset": 11681,
+                  "offset": 12704,
                   "length": 184
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_header_payload_pair",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 190,
+                  "beginCol": 6,
+                  "endLine": 192,
+                  "endCol": 41,
+                  "offset": 9920,
+                  "length": 190
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::two_bytes_to_u16_be",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 16,
+                  "beginCol": 6,
+                  "endLine": 17,
+                  "endCol": 39,
+                  "offset": 549,
+                  "length": 153
                 }
             },
             {
@@ -11282,11 +11410,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 209,
+                  "beginLine": 223,
                   "beginCol": 6,
-                  "endLine": 211,
+                  "endLine": 225,
                   "endCol": 86,
-                  "offset": 10807,
+                  "offset": 11830,
                   "length": 240
                 }
             },
@@ -11298,11 +11426,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 213,
+                  "beginLine": 227,
                   "beginCol": 6,
-                  "endLine": 215,
+                  "endLine": 229,
                   "endCol": 86,
-                  "offset": 11057,
+                  "offset": 12080,
                   "length": 238
                 }
             },
@@ -11358,7 +11486,7 @@
                   "beginCol": 12,
                   "endLine": 169,
                   "endCol": 120,
-                  "offset": 12220,
+                  "offset": 12364,
                   "length": 320
                 }
             },
@@ -11370,11 +11498,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 261,
+                  "beginLine": 275,
                   "beginCol": 6,
-                  "endLine": 262,
+                  "endLine": 276,
                   "endCol": 81,
-                  "offset": 14448,
+                  "offset": 15480,
                   "length": 176
                 }
             },
@@ -11386,11 +11514,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 264,
+                  "beginLine": 278,
                   "beginCol": 6,
-                  "endLine": 266,
+                  "endLine": 280,
                   "endCol": 75,
-                  "offset": 14634,
+                  "offset": 15666,
                   "length": 178
                 }
             },
@@ -11402,12 +11530,12 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 232,
+                  "beginLine": 246,
                   "beginCol": 6,
-                  "endLine": 236,
+                  "endLine": 250,
                   "endCol": 44,
-                  "offset": 12476,
-                  "length": 403
+                  "offset": 13499,
+                  "length": 412
                 }
             },
             {
@@ -11418,12 +11546,172 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 254,
+                  "beginLine": 268,
                   "beginCol": 6,
-                  "endLine": 259,
+                  "endLine": 273,
                   "endCol": 58,
-                  "offset": 14044,
+                  "offset": 15076,
                   "length": 394
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_ipv4_udp_header_payload_pair",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 194,
+                  "beginCol": 6,
+                  "endLine": 206,
+                  "endCol": 96,
+                  "offset": 10120,
+                  "length": 1013
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v1",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 214,
+                  "beginCol": 6,
+                  "endLine": 215,
+                  "endCol": 34,
+                  "offset": 11358,
+                  "length": 127
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_length_matches",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 220,
+                  "beginCol": 6,
+                  "endLine": 221,
+                  "endCol": 83,
+                  "offset": 11632,
+                  "length": 188
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v2",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 217,
+                  "beginCol": 6,
+                  "endLine": 218,
+                  "endCol": 34,
+                  "offset": 11495,
+                  "length": 127
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_length_matches",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 231,
+                  "beginCol": 6,
+                  "endLine": 232,
+                  "endCol": 89,
+                  "offset": 12328,
+                  "length": 194
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_command_field_present",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 240,
+                  "beginCol": 6,
+                  "endLine": 244,
+                  "endCol": 116,
+                  "offset": 12898,
+                  "length": 591
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_command_int_is_flash_bootloader",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 252,
+                  "beginCol": 6,
+                  "endLine": 254,
+                  "endCol": 79,
+                  "offset": 13921,
+                  "length": 278
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_command_long_is_flash_bootloader",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 256,
+                  "beginCol": 6,
+                  "endLine": 258,
+                  "endCol": 78,
+                  "offset": 14209,
+                  "length": 278
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_command_int_is_flash_bootloader",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 260,
+                  "beginCol": 6,
+                  "endLine": 262,
+                  "endCol": 80,
+                  "offset": 14497,
+                  "length": 279
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_command_long_is_flash_bootloader",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 264,
+                  "beginCol": 6,
+                  "endLine": 266,
+                  "endCol": 80,
+                  "offset": 14786,
+                  "length": 280
                 }
             },
             {
@@ -11445,145 +11733,17 @@
             {
               "type": "Slice",
               "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v1",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::two_bytes_to_u16_be",
               "pos":
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 200,
+                  "beginLine": 16,
                   "beginCol": 6,
-                  "endLine": 201,
-                  "endCol": 34,
-                  "offset": 10335,
-                  "length": 127
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_length_matches",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 206,
-                  "beginCol": 6,
-                  "endLine": 207,
-                  "endCol": 83,
-                  "offset": 10609,
-                  "length": 188
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v2",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 203,
-                  "beginCol": 6,
-                  "endLine": 204,
-                  "endCol": 34,
-                  "offset": 10472,
-                  "length": 127
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_length_matches",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 217,
-                  "beginCol": 6,
-                  "endLine": 218,
-                  "endCol": 89,
-                  "offset": 11305,
-                  "length": 194
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_command_field_present",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 226,
-                  "beginCol": 6,
-                  "endLine": 230,
-                  "endCol": 116,
-                  "offset": 11875,
-                  "length": 591
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_command_int_is_flash_bootloader",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 238,
-                  "beginCol": 6,
-                  "endLine": 240,
-                  "endCol": 79,
-                  "offset": 12889,
-                  "length": 278
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_command_long_is_flash_bootloader",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 242,
-                  "beginCol": 6,
-                  "endLine": 244,
-                  "endCol": 78,
-                  "offset": 13177,
-                  "length": 278
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_command_int_is_flash_bootloader",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 246,
-                  "beginCol": 6,
-                  "endLine": 248,
-                  "endCol": 80,
-                  "offset": 13465,
-                  "length": 279
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_command_long_is_flash_bootloader",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 250,
-                  "beginCol": 6,
-                  "endLine": 252,
-                  "endCol": 80,
-                  "offset": 13754,
-                  "length": 280
+                  "endLine": 17,
+                  "endCol": 39,
+                  "offset": 549,
+                  "length": 153
                 }
             },
             {
@@ -11610,11 +11770,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 209,
+                  "beginLine": 223,
                   "beginCol": 6,
-                  "endLine": 211,
+                  "endLine": 225,
                   "endCol": 86,
-                  "offset": 10807,
+                  "offset": 11830,
                   "length": 240
                 }
             },
@@ -11626,11 +11786,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 213,
+                  "beginLine": 227,
                   "beginCol": 6,
-                  "endLine": 215,
+                  "endLine": 229,
                   "endCol": 86,
-                  "offset": 11057,
+                  "offset": 12080,
                   "length": 238
                 }
             },
@@ -11642,11 +11802,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 220,
+                  "beginLine": 234,
                   "beginCol": 6,
-                  "endLine": 221,
+                  "endLine": 235,
                   "endCol": 57,
-                  "offset": 11509,
+                  "offset": 12532,
                   "length": 162
                 }
             },
@@ -11658,11 +11818,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 223,
+                  "beginLine": 237,
                   "beginCol": 6,
-                  "endLine": 224,
+                  "endLine": 238,
                   "endCol": 79,
-                  "offset": 11681,
+                  "offset": 12704,
                   "length": 184
                 }
             },
@@ -11718,7 +11878,7 @@
                   "beginCol": 12,
                   "endLine": 172,
                   "endCol": 44,
-                  "offset": 12554,
+                  "offset": 12698,
                   "length": 202
                 }
             },
@@ -11730,12 +11890,108 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 232,
+                  "beginLine": 246,
                   "beginCol": 6,
-                  "endLine": 236,
+                  "endLine": 250,
                   "endCol": 44,
-                  "offset": 12476,
-                  "length": 403
+                  "offset": 13499,
+                  "length": 412
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_ipv4_udp_header_payload_pair",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 194,
+                  "beginCol": 6,
+                  "endLine": 206,
+                  "endCol": 96,
+                  "offset": 10120,
+                  "length": 1013
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v1",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 214,
+                  "beginCol": 6,
+                  "endLine": 215,
+                  "endCol": 34,
+                  "offset": 11358,
+                  "length": 127
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_length_matches",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 220,
+                  "beginCol": 6,
+                  "endLine": 221,
+                  "endCol": 83,
+                  "offset": 11632,
+                  "length": 188
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v2",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 217,
+                  "beginCol": 6,
+                  "endLine": 218,
+                  "endCol": 34,
+                  "offset": 11495,
+                  "length": 127
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_length_matches",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 231,
+                  "beginCol": 6,
+                  "endLine": 232,
+                  "endCol": 89,
+                  "offset": 12328,
+                  "length": 194
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_command_field_present",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 240,
+                  "beginCol": 6,
+                  "endLine": 244,
+                  "endCol": 116,
+                  "offset": 12898,
+                  "length": 591
                 }
             },
             {
@@ -11757,81 +12013,17 @@
             {
               "type": "Slice",
               "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v1",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::two_bytes_to_u16_be",
               "pos":
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 200,
+                  "beginLine": 16,
                   "beginCol": 6,
-                  "endLine": 201,
-                  "endCol": 34,
-                  "offset": 10335,
-                  "length": 127
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_length_matches",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 206,
-                  "beginCol": 6,
-                  "endLine": 207,
-                  "endCol": 83,
-                  "offset": 10609,
-                  "length": 188
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v2",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 203,
-                  "beginCol": 6,
-                  "endLine": 204,
-                  "endCol": 34,
-                  "offset": 10472,
-                  "length": 127
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_length_matches",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 217,
-                  "beginCol": 6,
-                  "endLine": 218,
-                  "endCol": 89,
-                  "offset": 11305,
-                  "length": 194
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_command_field_present",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 226,
-                  "beginCol": 6,
-                  "endLine": 230,
-                  "endCol": 116,
-                  "offset": 11875,
-                  "length": 591
+                  "endLine": 17,
+                  "endCol": 39,
+                  "offset": 549,
+                  "length": 153
                 }
             },
             {
@@ -11858,11 +12050,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 209,
+                  "beginLine": 223,
                   "beginCol": 6,
-                  "endLine": 211,
+                  "endLine": 225,
                   "endCol": 86,
-                  "offset": 10807,
+                  "offset": 11830,
                   "length": 240
                 }
             },
@@ -11874,11 +12066,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 213,
+                  "beginLine": 227,
                   "beginCol": 6,
-                  "endLine": 215,
+                  "endLine": 229,
                   "endCol": 86,
-                  "offset": 11057,
+                  "offset": 12080,
                   "length": 238
                 }
             },
@@ -11890,11 +12082,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 220,
+                  "beginLine": 234,
                   "beginCol": 6,
-                  "endLine": 221,
+                  "endLine": 235,
                   "endCol": 57,
-                  "offset": 11509,
+                  "offset": 12532,
                   "length": 162
                 }
             },
@@ -11906,11 +12098,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 223,
+                  "beginLine": 237,
                   "beginCol": 6,
-                  "endLine": 224,
+                  "endLine": 238,
                   "endCol": 79,
-                  "offset": 11681,
+                  "offset": 12704,
                   "length": 184
                 }
             },
@@ -11966,7 +12158,7 @@
                   "beginCol": 12,
                   "endLine": 174,
                   "endCol": 81,
-                  "offset": 12770,
+                  "offset": 12914,
                   "length": 113
                 }
             },
@@ -12006,7 +12198,7 @@
                   "beginCol": 12,
                   "endLine": 178,
                   "endCol": 44,
-                  "offset": 12898,
+                  "offset": 13042,
                   "length": 222
                 }
             },
@@ -12018,11 +12210,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 254,
+                  "beginLine": 268,
                   "beginCol": 6,
-                  "endLine": 259,
+                  "endLine": 273,
                   "endCol": 58,
-                  "offset": 14044,
+                  "offset": 15076,
                   "length": 394
                 }
             },
@@ -12034,12 +12226,12 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 232,
+                  "beginLine": 246,
                   "beginCol": 6,
-                  "endLine": 236,
+                  "endLine": 250,
                   "endCol": 44,
-                  "offset": 12476,
-                  "length": 403
+                  "offset": 13499,
+                  "length": 412
                 }
             },
             {
@@ -12050,11 +12242,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 238,
+                  "beginLine": 252,
                   "beginCol": 6,
-                  "endLine": 240,
+                  "endLine": 254,
                   "endCol": 79,
-                  "offset": 12889,
+                  "offset": 13921,
                   "length": 278
                 }
             },
@@ -12066,11 +12258,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 242,
+                  "beginLine": 256,
                   "beginCol": 6,
-                  "endLine": 244,
+                  "endLine": 258,
                   "endCol": 78,
-                  "offset": 13177,
+                  "offset": 14209,
                   "length": 278
                 }
             },
@@ -12082,11 +12274,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 246,
+                  "beginLine": 260,
                   "beginCol": 6,
-                  "endLine": 248,
+                  "endLine": 262,
                   "endCol": 80,
-                  "offset": 13465,
+                  "offset": 14497,
                   "length": 279
                 }
             },
@@ -12098,28 +12290,28 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 250,
+                  "beginLine": 264,
                   "beginCol": 6,
-                  "endLine": 252,
+                  "endLine": 266,
                   "endCol": 80,
-                  "offset": 13754,
+                  "offset": 14786,
                   "length": 280
                 }
             },
             {
               "type": "Slice",
               "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_header_payload_pair",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_ipv4_udp_header_payload_pair",
               "pos":
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 190,
+                  "beginLine": 194,
                   "beginCol": 6,
-                  "endLine": 192,
-                  "endCol": 41,
-                  "offset": 9920,
-                  "length": 190
+                  "endLine": 206,
+                  "endCol": 96,
+                  "offset": 10120,
+                  "length": 1013
                 }
             },
             {
@@ -12130,11 +12322,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 200,
+                  "beginLine": 214,
                   "beginCol": 6,
-                  "endLine": 201,
+                  "endLine": 215,
                   "endCol": 34,
-                  "offset": 10335,
+                  "offset": 11358,
                   "length": 127
                 }
             },
@@ -12146,11 +12338,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 206,
+                  "beginLine": 220,
                   "beginCol": 6,
-                  "endLine": 207,
+                  "endLine": 221,
                   "endCol": 83,
-                  "offset": 10609,
+                  "offset": 11632,
                   "length": 188
                 }
             },
@@ -12162,11 +12354,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 203,
+                  "beginLine": 217,
                   "beginCol": 6,
-                  "endLine": 204,
+                  "endLine": 218,
                   "endCol": 34,
-                  "offset": 10472,
+                  "offset": 11495,
                   "length": 127
                 }
             },
@@ -12178,11 +12370,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 217,
+                  "beginLine": 231,
                   "beginCol": 6,
-                  "endLine": 218,
+                  "endLine": 232,
                   "endCol": 89,
-                  "offset": 11305,
+                  "offset": 12328,
                   "length": 194
                 }
             },
@@ -12194,11 +12386,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 226,
+                  "beginLine": 240,
                   "beginCol": 6,
-                  "endLine": 230,
+                  "endLine": 244,
                   "endCol": 116,
-                  "offset": 11875,
+                  "offset": 12898,
                   "length": 591
                 }
             },
@@ -12210,11 +12402,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 220,
+                  "beginLine": 234,
                   "beginCol": 6,
-                  "endLine": 221,
+                  "endLine": 235,
                   "endCol": 57,
-                  "offset": 11509,
+                  "offset": 12532,
                   "length": 162
                 }
             },
@@ -12242,12 +12434,44 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 223,
+                  "beginLine": 237,
                   "beginCol": 6,
-                  "endLine": 224,
+                  "endLine": 238,
                   "endCol": 79,
-                  "offset": 11681,
+                  "offset": 12704,
                   "length": 184
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_header_payload_pair",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 190,
+                  "beginCol": 6,
+                  "endLine": 192,
+                  "endCol": 41,
+                  "offset": 9920,
+                  "length": 190
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::two_bytes_to_u16_be",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 16,
+                  "beginCol": 6,
+                  "endLine": 17,
+                  "endCol": 39,
+                  "offset": 549,
+                  "length": 153
                 }
             },
             {
@@ -12258,11 +12482,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 209,
+                  "beginLine": 223,
                   "beginCol": 6,
-                  "endLine": 211,
+                  "endLine": 225,
                   "endCol": 86,
-                  "offset": 10807,
+                  "offset": 11830,
                   "length": 240
                 }
             },
@@ -12274,11 +12498,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 213,
+                  "beginLine": 227,
                   "beginCol": 6,
-                  "endLine": 215,
+                  "endLine": 229,
                   "endCol": 86,
-                  "offset": 11057,
+                  "offset": 12080,
                   "length": 238
                 }
             },
@@ -12334,7 +12558,7 @@
                   "beginCol": 12,
                   "endLine": 182,
                   "endCol": 120,
-                  "offset": 13134,
+                  "offset": 13278,
                   "length": 320
                 }
             },
@@ -12346,11 +12570,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 261,
+                  "beginLine": 275,
                   "beginCol": 6,
-                  "endLine": 262,
+                  "endLine": 276,
                   "endCol": 81,
-                  "offset": 14448,
+                  "offset": 15480,
                   "length": 176
                 }
             },
@@ -12362,11 +12586,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 264,
+                  "beginLine": 278,
                   "beginCol": 6,
-                  "endLine": 266,
+                  "endLine": 280,
                   "endCol": 75,
-                  "offset": 14634,
+                  "offset": 15666,
                   "length": 178
                 }
             },
@@ -12378,12 +12602,12 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 232,
+                  "beginLine": 246,
                   "beginCol": 6,
-                  "endLine": 236,
+                  "endLine": 250,
                   "endCol": 44,
-                  "offset": 12476,
-                  "length": 403
+                  "offset": 13499,
+                  "length": 412
                 }
             },
             {
@@ -12394,12 +12618,172 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 254,
+                  "beginLine": 268,
                   "beginCol": 6,
-                  "endLine": 259,
+                  "endLine": 273,
                   "endCol": 58,
-                  "offset": 14044,
+                  "offset": 15076,
                   "length": 394
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_ipv4_udp_header_payload_pair",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 194,
+                  "beginCol": 6,
+                  "endLine": 206,
+                  "endCol": 96,
+                  "offset": 10120,
+                  "length": 1013
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v1",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 214,
+                  "beginCol": 6,
+                  "endLine": 215,
+                  "endCol": 34,
+                  "offset": 11358,
+                  "length": 127
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_length_matches",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 220,
+                  "beginCol": 6,
+                  "endLine": 221,
+                  "endCol": 83,
+                  "offset": 11632,
+                  "length": 188
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v2",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 217,
+                  "beginCol": 6,
+                  "endLine": 218,
+                  "endCol": 34,
+                  "offset": 11495,
+                  "length": 127
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_length_matches",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 231,
+                  "beginCol": 6,
+                  "endLine": 232,
+                  "endCol": 89,
+                  "offset": 12328,
+                  "length": 194
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_command_field_present",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 240,
+                  "beginCol": 6,
+                  "endLine": 244,
+                  "endCol": 116,
+                  "offset": 12898,
+                  "length": 591
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_command_int_is_flash_bootloader",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 252,
+                  "beginCol": 6,
+                  "endLine": 254,
+                  "endCol": 79,
+                  "offset": 13921,
+                  "length": 278
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_command_long_is_flash_bootloader",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 256,
+                  "beginCol": 6,
+                  "endLine": 258,
+                  "endCol": 78,
+                  "offset": 14209,
+                  "length": 278
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_command_int_is_flash_bootloader",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 260,
+                  "beginCol": 6,
+                  "endLine": 262,
+                  "endCol": 80,
+                  "offset": 14497,
+                  "length": 279
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_command_long_is_flash_bootloader",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 264,
+                  "beginCol": 6,
+                  "endLine": 266,
+                  "endCol": 80,
+                  "offset": 14786,
+                  "length": 280
                 }
             },
             {
@@ -12421,145 +12805,17 @@
             {
               "type": "Slice",
               "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v1",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::two_bytes_to_u16_be",
               "pos":
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 200,
+                  "beginLine": 16,
                   "beginCol": 6,
-                  "endLine": 201,
-                  "endCol": 34,
-                  "offset": 10335,
-                  "length": 127
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_length_matches",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 206,
-                  "beginCol": 6,
-                  "endLine": 207,
-                  "endCol": 83,
-                  "offset": 10609,
-                  "length": 188
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v2",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 203,
-                  "beginCol": 6,
-                  "endLine": 204,
-                  "endCol": 34,
-                  "offset": 10472,
-                  "length": 127
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_length_matches",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 217,
-                  "beginCol": 6,
-                  "endLine": 218,
-                  "endCol": 89,
-                  "offset": 11305,
-                  "length": 194
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_command_field_present",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 226,
-                  "beginCol": 6,
-                  "endLine": 230,
-                  "endCol": 116,
-                  "offset": 11875,
-                  "length": 591
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_command_int_is_flash_bootloader",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 238,
-                  "beginCol": 6,
-                  "endLine": 240,
-                  "endCol": 79,
-                  "offset": 12889,
-                  "length": 278
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_command_long_is_flash_bootloader",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 242,
-                  "beginCol": 6,
-                  "endLine": 244,
-                  "endCol": 78,
-                  "offset": 13177,
-                  "length": 278
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_command_int_is_flash_bootloader",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 246,
-                  "beginCol": 6,
-                  "endLine": 248,
-                  "endCol": 80,
-                  "offset": 13465,
-                  "length": 279
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_command_long_is_flash_bootloader",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 250,
-                  "beginCol": 6,
-                  "endLine": 252,
-                  "endCol": 80,
-                  "offset": 13754,
-                  "length": 280
+                  "endLine": 17,
+                  "endCol": 39,
+                  "offset": 549,
+                  "length": 153
                 }
             },
             {
@@ -12586,11 +12842,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 209,
+                  "beginLine": 223,
                   "beginCol": 6,
-                  "endLine": 211,
+                  "endLine": 225,
                   "endCol": 86,
-                  "offset": 10807,
+                  "offset": 11830,
                   "length": 240
                 }
             },
@@ -12602,11 +12858,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 213,
+                  "beginLine": 227,
                   "beginCol": 6,
-                  "endLine": 215,
+                  "endLine": 229,
                   "endCol": 86,
-                  "offset": 11057,
+                  "offset": 12080,
                   "length": 238
                 }
             },
@@ -12618,11 +12874,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 220,
+                  "beginLine": 234,
                   "beginCol": 6,
-                  "endLine": 221,
+                  "endLine": 235,
                   "endCol": 57,
-                  "offset": 11509,
+                  "offset": 12532,
                   "length": 162
                 }
             },
@@ -12634,11 +12890,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 223,
+                  "beginLine": 237,
                   "beginCol": 6,
-                  "endLine": 224,
+                  "endLine": 238,
                   "endCol": 79,
-                  "offset": 11681,
+                  "offset": 12704,
                   "length": 184
                 }
             },
@@ -12694,7 +12950,7 @@
                   "beginCol": 12,
                   "endLine": 185,
                   "endCol": 44,
-                  "offset": 13468,
+                  "offset": 13612,
                   "length": 202
                 }
             },
@@ -12706,12 +12962,108 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 232,
+                  "beginLine": 246,
                   "beginCol": 6,
-                  "endLine": 236,
+                  "endLine": 250,
                   "endCol": 44,
-                  "offset": 12476,
-                  "length": 403
+                  "offset": 13499,
+                  "length": 412
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_ipv4_udp_header_payload_pair",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 194,
+                  "beginCol": 6,
+                  "endLine": 206,
+                  "endCol": 96,
+                  "offset": 10120,
+                  "length": 1013
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v1",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 214,
+                  "beginCol": 6,
+                  "endLine": 215,
+                  "endCol": 34,
+                  "offset": 11358,
+                  "length": 127
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_length_matches",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 220,
+                  "beginCol": 6,
+                  "endLine": 221,
+                  "endCol": 83,
+                  "offset": 11632,
+                  "length": 188
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v2",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 217,
+                  "beginCol": 6,
+                  "endLine": 218,
+                  "endCol": 34,
+                  "offset": 11495,
+                  "length": 127
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_length_matches",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 231,
+                  "beginCol": 6,
+                  "endLine": 232,
+                  "endCol": 89,
+                  "offset": 12328,
+                  "length": 194
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_command_field_present",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 240,
+                  "beginCol": 6,
+                  "endLine": 244,
+                  "endCol": 116,
+                  "offset": 12898,
+                  "length": 591
                 }
             },
             {
@@ -12733,81 +13085,17 @@
             {
               "type": "Slice",
               "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v1",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::two_bytes_to_u16_be",
               "pos":
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 200,
+                  "beginLine": 16,
                   "beginCol": 6,
-                  "endLine": 201,
-                  "endCol": 34,
-                  "offset": 10335,
-                  "length": 127
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_length_matches",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 206,
-                  "beginCol": 6,
-                  "endLine": 207,
-                  "endCol": 83,
-                  "offset": 10609,
-                  "length": 188
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v2",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 203,
-                  "beginCol": 6,
-                  "endLine": 204,
-                  "endCol": 34,
-                  "offset": 10472,
-                  "length": 127
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_length_matches",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 217,
-                  "beginCol": 6,
-                  "endLine": 218,
-                  "endCol": 89,
-                  "offset": 11305,
-                  "length": 194
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_command_field_present",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 226,
-                  "beginCol": 6,
-                  "endLine": 230,
-                  "endCol": 116,
-                  "offset": 11875,
-                  "length": 591
+                  "endLine": 17,
+                  "endCol": 39,
+                  "offset": 549,
+                  "length": 153
                 }
             },
             {
@@ -12834,11 +13122,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 209,
+                  "beginLine": 223,
                   "beginCol": 6,
-                  "endLine": 211,
+                  "endLine": 225,
                   "endCol": 86,
-                  "offset": 10807,
+                  "offset": 11830,
                   "length": 240
                 }
             },
@@ -12850,11 +13138,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 213,
+                  "beginLine": 227,
                   "beginCol": 6,
-                  "endLine": 215,
+                  "endLine": 229,
                   "endCol": 86,
-                  "offset": 11057,
+                  "offset": 12080,
                   "length": 238
                 }
             },
@@ -12866,11 +13154,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 220,
+                  "beginLine": 234,
                   "beginCol": 6,
-                  "endLine": 221,
+                  "endLine": 235,
                   "endCol": 57,
-                  "offset": 11509,
+                  "offset": 12532,
                   "length": 162
                 }
             },
@@ -12882,11 +13170,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 223,
+                  "beginLine": 237,
                   "beginCol": 6,
-                  "endLine": 224,
+                  "endLine": 238,
                   "endCol": 79,
-                  "offset": 11681,
+                  "offset": 12704,
                   "length": 184
                 }
             },
@@ -12942,7 +13230,7 @@
                   "beginCol": 12,
                   "endLine": 187,
                   "endCol": 81,
-                  "offset": 13684,
+                  "offset": 13828,
                   "length": 113
                 }
             },
@@ -12982,7 +13270,7 @@
                   "beginCol": 12,
                   "endLine": 191,
                   "endCol": 44,
-                  "offset": 13812,
+                  "offset": 13956,
                   "length": 222
                 }
             },
@@ -12994,11 +13282,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 254,
+                  "beginLine": 268,
                   "beginCol": 6,
-                  "endLine": 259,
+                  "endLine": 273,
                   "endCol": 58,
-                  "offset": 14044,
+                  "offset": 15076,
                   "length": 394
                 }
             },
@@ -13010,12 +13298,12 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 232,
+                  "beginLine": 246,
                   "beginCol": 6,
-                  "endLine": 236,
+                  "endLine": 250,
                   "endCol": 44,
-                  "offset": 12476,
-                  "length": 403
+                  "offset": 13499,
+                  "length": 412
                 }
             },
             {
@@ -13026,11 +13314,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 238,
+                  "beginLine": 252,
                   "beginCol": 6,
-                  "endLine": 240,
+                  "endLine": 254,
                   "endCol": 79,
-                  "offset": 12889,
+                  "offset": 13921,
                   "length": 278
                 }
             },
@@ -13042,11 +13330,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 242,
+                  "beginLine": 256,
                   "beginCol": 6,
-                  "endLine": 244,
+                  "endLine": 258,
                   "endCol": 78,
-                  "offset": 13177,
+                  "offset": 14209,
                   "length": 278
                 }
             },
@@ -13058,11 +13346,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 246,
+                  "beginLine": 260,
                   "beginCol": 6,
-                  "endLine": 248,
+                  "endLine": 262,
                   "endCol": 80,
-                  "offset": 13465,
+                  "offset": 14497,
                   "length": 279
                 }
             },
@@ -13074,28 +13362,28 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 250,
+                  "beginLine": 264,
                   "beginCol": 6,
-                  "endLine": 252,
+                  "endLine": 266,
                   "endCol": 80,
-                  "offset": 13754,
+                  "offset": 14786,
                   "length": 280
                 }
             },
             {
               "type": "Slice",
               "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_header_payload_pair",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_ipv4_udp_header_payload_pair",
               "pos":
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 190,
+                  "beginLine": 194,
                   "beginCol": 6,
-                  "endLine": 192,
-                  "endCol": 41,
-                  "offset": 9920,
-                  "length": 190
+                  "endLine": 206,
+                  "endCol": 96,
+                  "offset": 10120,
+                  "length": 1013
                 }
             },
             {
@@ -13106,11 +13394,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 200,
+                  "beginLine": 214,
                   "beginCol": 6,
-                  "endLine": 201,
+                  "endLine": 215,
                   "endCol": 34,
-                  "offset": 10335,
+                  "offset": 11358,
                   "length": 127
                 }
             },
@@ -13122,11 +13410,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 206,
+                  "beginLine": 220,
                   "beginCol": 6,
-                  "endLine": 207,
+                  "endLine": 221,
                   "endCol": 83,
-                  "offset": 10609,
+                  "offset": 11632,
                   "length": 188
                 }
             },
@@ -13138,11 +13426,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 203,
+                  "beginLine": 217,
                   "beginCol": 6,
-                  "endLine": 204,
+                  "endLine": 218,
                   "endCol": 34,
-                  "offset": 10472,
+                  "offset": 11495,
                   "length": 127
                 }
             },
@@ -13154,11 +13442,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 217,
+                  "beginLine": 231,
                   "beginCol": 6,
-                  "endLine": 218,
+                  "endLine": 232,
                   "endCol": 89,
-                  "offset": 11305,
+                  "offset": 12328,
                   "length": 194
                 }
             },
@@ -13170,11 +13458,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 226,
+                  "beginLine": 240,
                   "beginCol": 6,
-                  "endLine": 230,
+                  "endLine": 244,
                   "endCol": 116,
-                  "offset": 11875,
+                  "offset": 12898,
                   "length": 591
                 }
             },
@@ -13186,11 +13474,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 220,
+                  "beginLine": 234,
                   "beginCol": 6,
-                  "endLine": 221,
+                  "endLine": 235,
                   "endCol": 57,
-                  "offset": 11509,
+                  "offset": 12532,
                   "length": 162
                 }
             },
@@ -13218,12 +13506,44 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 223,
+                  "beginLine": 237,
                   "beginCol": 6,
-                  "endLine": 224,
+                  "endLine": 238,
                   "endCol": 79,
-                  "offset": 11681,
+                  "offset": 12704,
                   "length": 184
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_header_payload_pair",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 190,
+                  "beginCol": 6,
+                  "endLine": 192,
+                  "endCol": 41,
+                  "offset": 9920,
+                  "length": 190
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::two_bytes_to_u16_be",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 16,
+                  "beginCol": 6,
+                  "endLine": 17,
+                  "endCol": 39,
+                  "offset": 549,
+                  "length": 153
                 }
             },
             {
@@ -13234,11 +13554,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 209,
+                  "beginLine": 223,
                   "beginCol": 6,
-                  "endLine": 211,
+                  "endLine": 225,
                   "endCol": 86,
-                  "offset": 10807,
+                  "offset": 11830,
                   "length": 240
                 }
             },
@@ -13250,11 +13570,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 213,
+                  "beginLine": 227,
                   "beginCol": 6,
-                  "endLine": 215,
+                  "endLine": 229,
                   "endCol": 86,
-                  "offset": 11057,
+                  "offset": 12080,
                   "length": 238
                 }
             },
@@ -13310,7 +13630,7 @@
                   "beginCol": 12,
                   "endLine": 195,
                   "endCol": 120,
-                  "offset": 14048,
+                  "offset": 14192,
                   "length": 320
                 }
             },
@@ -13322,11 +13642,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 261,
+                  "beginLine": 275,
                   "beginCol": 6,
-                  "endLine": 262,
+                  "endLine": 276,
                   "endCol": 81,
-                  "offset": 14448,
+                  "offset": 15480,
                   "length": 176
                 }
             },
@@ -13338,11 +13658,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 264,
+                  "beginLine": 278,
                   "beginCol": 6,
-                  "endLine": 266,
+                  "endLine": 280,
                   "endCol": 75,
-                  "offset": 14634,
+                  "offset": 15666,
                   "length": 178
                 }
             },
@@ -13354,12 +13674,12 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 232,
+                  "beginLine": 246,
                   "beginCol": 6,
-                  "endLine": 236,
+                  "endLine": 250,
                   "endCol": 44,
-                  "offset": 12476,
-                  "length": 403
+                  "offset": 13499,
+                  "length": 412
                 }
             },
             {
@@ -13370,12 +13690,172 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 254,
+                  "beginLine": 268,
                   "beginCol": 6,
-                  "endLine": 259,
+                  "endLine": 273,
                   "endCol": 58,
-                  "offset": 14044,
+                  "offset": 15076,
                   "length": 394
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_ipv4_udp_header_payload_pair",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 194,
+                  "beginCol": 6,
+                  "endLine": 206,
+                  "endCol": 96,
+                  "offset": 10120,
+                  "length": 1013
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v1",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 214,
+                  "beginCol": 6,
+                  "endLine": 215,
+                  "endCol": 34,
+                  "offset": 11358,
+                  "length": 127
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_length_matches",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 220,
+                  "beginCol": 6,
+                  "endLine": 221,
+                  "endCol": 83,
+                  "offset": 11632,
+                  "length": 188
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v2",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 217,
+                  "beginCol": 6,
+                  "endLine": 218,
+                  "endCol": 34,
+                  "offset": 11495,
+                  "length": 127
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_length_matches",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 231,
+                  "beginCol": 6,
+                  "endLine": 232,
+                  "endCol": 89,
+                  "offset": 12328,
+                  "length": 194
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_command_field_present",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 240,
+                  "beginCol": 6,
+                  "endLine": 244,
+                  "endCol": 116,
+                  "offset": 12898,
+                  "length": 591
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_command_int_is_flash_bootloader",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 252,
+                  "beginCol": 6,
+                  "endLine": 254,
+                  "endCol": 79,
+                  "offset": 13921,
+                  "length": 278
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_command_long_is_flash_bootloader",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 256,
+                  "beginCol": 6,
+                  "endLine": 258,
+                  "endCol": 78,
+                  "offset": 14209,
+                  "length": 278
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_command_int_is_flash_bootloader",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 260,
+                  "beginCol": 6,
+                  "endLine": 262,
+                  "endCol": 80,
+                  "offset": 14497,
+                  "length": 279
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_command_long_is_flash_bootloader",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 264,
+                  "beginCol": 6,
+                  "endLine": 266,
+                  "endCol": 80,
+                  "offset": 14786,
+                  "length": 280
                 }
             },
             {
@@ -13397,145 +13877,17 @@
             {
               "type": "Slice",
               "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v1",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::two_bytes_to_u16_be",
               "pos":
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 200,
+                  "beginLine": 16,
                   "beginCol": 6,
-                  "endLine": 201,
-                  "endCol": 34,
-                  "offset": 10335,
-                  "length": 127
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_length_matches",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 206,
-                  "beginCol": 6,
-                  "endLine": 207,
-                  "endCol": 83,
-                  "offset": 10609,
-                  "length": 188
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v2",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 203,
-                  "beginCol": 6,
-                  "endLine": 204,
-                  "endCol": 34,
-                  "offset": 10472,
-                  "length": 127
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_length_matches",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 217,
-                  "beginCol": 6,
-                  "endLine": 218,
-                  "endCol": 89,
-                  "offset": 11305,
-                  "length": 194
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_command_field_present",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 226,
-                  "beginCol": 6,
-                  "endLine": 230,
-                  "endCol": 116,
-                  "offset": 11875,
-                  "length": 591
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_command_int_is_flash_bootloader",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 238,
-                  "beginCol": 6,
-                  "endLine": 240,
-                  "endCol": 79,
-                  "offset": 12889,
-                  "length": 278
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_command_long_is_flash_bootloader",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 242,
-                  "beginCol": 6,
-                  "endLine": 244,
-                  "endCol": 78,
-                  "offset": 13177,
-                  "length": 278
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_command_int_is_flash_bootloader",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 246,
-                  "beginCol": 6,
-                  "endLine": 248,
-                  "endCol": 80,
-                  "offset": 13465,
-                  "length": 279
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_command_long_is_flash_bootloader",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 250,
-                  "beginCol": 6,
-                  "endLine": 252,
-                  "endCol": 80,
-                  "offset": 13754,
-                  "length": 280
+                  "endLine": 17,
+                  "endCol": 39,
+                  "offset": 549,
+                  "length": 153
                 }
             },
             {
@@ -13562,11 +13914,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 209,
+                  "beginLine": 223,
                   "beginCol": 6,
-                  "endLine": 211,
+                  "endLine": 225,
                   "endCol": 86,
-                  "offset": 10807,
+                  "offset": 11830,
                   "length": 240
                 }
             },
@@ -13578,11 +13930,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 213,
+                  "beginLine": 227,
                   "beginCol": 6,
-                  "endLine": 215,
+                  "endLine": 229,
                   "endCol": 86,
-                  "offset": 11057,
+                  "offset": 12080,
                   "length": 238
                 }
             },
@@ -13594,11 +13946,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 220,
+                  "beginLine": 234,
                   "beginCol": 6,
-                  "endLine": 221,
+                  "endLine": 235,
                   "endCol": 57,
-                  "offset": 11509,
+                  "offset": 12532,
                   "length": 162
                 }
             },
@@ -13610,11 +13962,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 223,
+                  "beginLine": 237,
                   "beginCol": 6,
-                  "endLine": 224,
+                  "endLine": 238,
                   "endCol": 79,
-                  "offset": 11681,
+                  "offset": 12704,
                   "length": 184
                 }
             },
@@ -13670,7 +14022,7 @@
                   "beginCol": 12,
                   "endLine": 198,
                   "endCol": 44,
-                  "offset": 14382,
+                  "offset": 14526,
                   "length": 202
                 }
             },
@@ -13682,12 +14034,108 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 232,
+                  "beginLine": 246,
                   "beginCol": 6,
-                  "endLine": 236,
+                  "endLine": 250,
                   "endCol": 44,
-                  "offset": 12476,
-                  "length": 403
+                  "offset": 13499,
+                  "length": 412
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::valid_ipv4_udp_header_payload_pair",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 194,
+                  "beginCol": 6,
+                  "endLine": 206,
+                  "endCol": 96,
+                  "offset": 10120,
+                  "length": 1013
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v1",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 214,
+                  "beginCol": 6,
+                  "endLine": 215,
+                  "endCol": 34,
+                  "offset": 11358,
+                  "length": 127
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_length_matches",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 220,
+                  "beginCol": 6,
+                  "endLine": 221,
+                  "endCol": 83,
+                  "offset": 11632,
+                  "length": 188
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v2",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 217,
+                  "beginCol": 6,
+                  "endLine": 218,
+                  "endCol": 34,
+                  "offset": 11495,
+                  "length": 127
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_length_matches",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 231,
+                  "beginCol": 6,
+                  "endLine": 232,
+                  "endCol": 89,
+                  "offset": 12328,
+                  "length": 194
+                }
+            },
+            {
+              "type": "Slice",
+              "kind": "Model",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_command_field_present",
+              "pos":
+                {
+                  "type": "Position",
+                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
+                  "beginLine": 240,
+                  "beginCol": 6,
+                  "endLine": 244,
+                  "endCol": 116,
+                  "offset": 12898,
+                  "length": 591
                 }
             },
             {
@@ -13709,81 +14157,17 @@
             {
               "type": "Slice",
               "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v1",
+              "meta": "Invoked GUMBO Annex Library Method: GumboLib::two_bytes_to_u16_be",
               "pos":
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 200,
+                  "beginLine": 16,
                   "beginCol": 6,
-                  "endLine": 201,
-                  "endCol": 34,
-                  "offset": 10335,
-                  "length": 127
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v1_length_matches",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 206,
-                  "beginCol": 6,
-                  "endLine": 207,
-                  "endCol": 83,
-                  "offset": 10609,
-                  "length": 188
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_is_v2",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 203,
-                  "beginCol": 6,
-                  "endLine": 204,
-                  "endCol": 34,
-                  "offset": 10472,
-                  "length": 127
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_v2_length_matches",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 217,
-                  "beginCol": 6,
-                  "endLine": 218,
-                  "endCol": 89,
-                  "offset": 11305,
-                  "length": 194
-                }
-            },
-            {
-              "type": "Slice",
-              "kind": "Model",
-              "meta": "Invoked GUMBO Annex Library Method: GumboLib::mavlink_command_field_present",
-              "pos":
-                {
-                  "type": "Position",
-                  "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 226,
-                  "beginCol": 6,
-                  "endLine": 230,
-                  "endCol": 116,
-                  "offset": 11875,
-                  "length": 591
+                  "endLine": 17,
+                  "endCol": 39,
+                  "offset": 549,
+                  "length": 153
                 }
             },
             {
@@ -13810,11 +14194,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 209,
+                  "beginLine": 223,
                   "beginCol": 6,
-                  "endLine": 211,
+                  "endLine": 225,
                   "endCol": 86,
-                  "offset": 10807,
+                  "offset": 11830,
                   "length": 240
                 }
             },
@@ -13826,11 +14210,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 213,
+                  "beginLine": 227,
                   "beginCol": 6,
-                  "endLine": 215,
+                  "endLine": 229,
                   "endCol": 86,
-                  "offset": 11057,
+                  "offset": 12080,
                   "length": 238
                 }
             },
@@ -13842,11 +14226,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 220,
+                  "beginLine": 234,
                   "beginCol": 6,
-                  "endLine": 221,
+                  "endLine": 235,
                   "endCol": 57,
-                  "offset": 11509,
+                  "offset": 12532,
                   "length": 162
                 }
             },
@@ -13858,11 +14242,11 @@
                 {
                   "type": "Position",
                   "uri": "..\/..\/..\/sysmlv2\/open_platform\/GumboLib.sysml",
-                  "beginLine": 223,
+                  "beginLine": 237,
                   "beginCol": 6,
-                  "endLine": 224,
+                  "endLine": 238,
                   "endCol": 79,
-                  "offset": 11681,
+                  "offset": 12704,
                   "length": 184
                 }
             },
@@ -13918,7 +14302,7 @@
                   "beginCol": 12,
                   "endLine": 200,
                   "endCol": 81,
-                  "offset": 14598,
+                  "offset": 14742,
                   "length": 113
                 }
             },
