@@ -1,3 +1,21 @@
+# Architecture
+This is a virtualized UAS system that runs on the ZCU102 and is built on seL4, Microkit, Rust, and HAMR.
+
+There are 4 components in this system: The Low-level ethernet driver, a network RxFirewall, a network TxFirewall, and a Virtual Machine Manager (VMM) hosting a Virtual Machine (VM) running Linux and the Ardupilot software.
+
+Data received in the Ethernet device (via the driver) is sent to the RxFirewall and if it passes the policy according to the components requirements, then it is sent on to the VMM, which injects it into the VM through virtio-net.
+
+When Data is transmitted from the VM to the virtio-net interface, the VMM sends it to the TxFirewall and if it passes the policy according to the components requirements, then it is sent on to the Ethernet Driver component and then sent through the device.
+
+All of the components are Rust, except for the VMM, which is C.
+
+# Other Notes
+All makefile commands are to be prepended with `SYSTEM_MAKEFILE=custom.mk `.
+
+The VMM is manually configured outside of HAMR and lives in the `hamr/microkit/vmm` directory.
+
+All connections between components have 4 separate corresponding input and output ports. This is a workaround to address that HAMR does not support a queue size larger than 1.
+
 # RX_Firewall requirements
 ## Rx_firewall: Copy through any ARP frame (RC_INSPECTA_00-HLR-5)
 The RX firewall shall copy a frame from an input port to its output port if that frame has a wellformed ethheader, the ethernet type is ARP, and the ARP packet is wellformed.
