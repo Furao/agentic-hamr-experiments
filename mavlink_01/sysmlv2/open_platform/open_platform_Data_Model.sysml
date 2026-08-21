@@ -15,6 +15,27 @@ package open_platform_Data_Model {
         attribute :>> Data_Size = 1600[byte];
     }
 
+    part def EthernetUdpHeader :> Array {
+        part :>> Base_Type : Unsigned_8;
+        attribute :>> Dimensions = 42;
+        attribute :>> Array_Size_Kind = Fixed;
+        attribute :>> Data_Size = 42[byte];
+    }
+
+    part def MavlinkPayload :> Array {
+        part :>> Base_Type : Unsigned_8;
+        attribute :>> Dimensions = 1558;
+        attribute :>> Array_Size_Kind = Fixed;
+        attribute :>> Data_Size = 1558[byte];
+    }
+
+    part def HeaderPayloadPair :> Struct {
+        part header : EthernetUdpHeader;
+        part header_length : Unsigned_16;
+        part payload : MavlinkPayload;
+        part payload_length : Unsigned_16;
+    }
+
     part def SizedEthernetMessage_Impl :> Struct {
         part amessage : RawEthernetMessage;
         part sz : Unsigned_16;

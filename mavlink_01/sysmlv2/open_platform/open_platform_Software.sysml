@@ -28,6 +28,10 @@ package open_platform_Software {
         port EthernetFramesRxOut1 : EventDataPort { out :>> type : RawEthernetMessage; }
         port EthernetFramesRxOut2 : EventDataPort { out :>> type : RawEthernetMessage; }
         port EthernetFramesRxOut3 : EventDataPort { out :>> type : RawEthernetMessage; }
+        port MavlinkFramesOut0 : EventDataPort { out :>> type : HeaderPayloadPair; }
+        port MavlinkFramesOut1 : EventDataPort { out :>> type : HeaderPayloadPair; }
+        port MavlinkFramesOut2 : EventDataPort { out :>> type : HeaderPayloadPair; }
+        port MavlinkFramesOut3 : EventDataPort { out :>> type : HeaderPayloadPair; }
 
         attribute :>> Dispatch_Protocol = Supported_Dispatch_Protocols::Periodic;
         attribute :>> Period = 1000[ms]; 
@@ -99,6 +103,23 @@ package open_platform_Software {
             guarantee hlr_17_rx3_no_input:
             (HasEvent(EthernetFramesRxIn3) | NoSend(EthernetFramesRxOut3));
         }*/
+    }
+
+    part def MavlinkFirewall :> Thread {
+        port MavlinkFramesIn0 : EventDataPort { in :>> type : HeaderPayloadPair; }
+        port MavlinkFramesIn1 : EventDataPort { in :>> type : HeaderPayloadPair; }
+        port MavlinkFramesIn2 : EventDataPort { in :>> type : HeaderPayloadPair; }
+        port MavlinkFramesIn3 : EventDataPort { in :>> type : HeaderPayloadPair; }
+        port EthernetFramesRxOut0 : EventDataPort { out :>> type : RawEthernetMessage; }
+        port EthernetFramesRxOut1 : EventDataPort { out :>> type : RawEthernetMessage; }
+        port EthernetFramesRxOut2 : EventDataPort { out :>> type : RawEthernetMessage; }
+        port EthernetFramesRxOut3 : EventDataPort { out :>> type : RawEthernetMessage; }
+
+        attribute :>> Dispatch_Protocol = Supported_Dispatch_Protocols::Periodic;
+        attribute :>> Period = 1000[ms];
+        attribute :>> Compute_Execution_Time = 300[ms] .. 300[ms];
+        attribute :>> Stack_Size = 1048576[byte];
+        attribute :>> Implementation_Language = Rust;
     }
 
     part def TxFirewall :> Thread {
@@ -177,6 +198,10 @@ package open_platform_Software {
         port FirewallRx1 : EventDataPort { in :>> type : RawEthernetMessage; }
         port FirewallRx2 : EventDataPort { in :>> type : RawEthernetMessage; }
         port FirewallRx3 : EventDataPort { in :>> type : RawEthernetMessage; }
+        port MavlinkFirewallRx0 : EventDataPort { in :>> type : RawEthernetMessage; }
+        port MavlinkFirewallRx1 : EventDataPort { in :>> type : RawEthernetMessage; }
+        port MavlinkFirewallRx2 : EventDataPort { in :>> type : RawEthernetMessage; }
+        port MavlinkFirewallRx3 : EventDataPort { in :>> type : RawEthernetMessage; }
         port EthernetFramesTx0 : EventDataPort { out :>> type : RawEthernetMessage; }
         port EthernetFramesTx1 : EventDataPort { out :>> type : RawEthernetMessage; }
         port EthernetFramesTx2 : EventDataPort { out :>> type : RawEthernetMessage; }

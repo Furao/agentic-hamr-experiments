@@ -49,6 +49,10 @@ package open_platform {
         port EthernetFramesRxOut1 : EventDataPort { out :>> type : RawEthernetMessage; }
         port EthernetFramesRxOut2 : EventDataPort { out :>> type : RawEthernetMessage; }
         port EthernetFramesRxOut3 : EventDataPort { out :>> type : RawEthernetMessage; }
+        port MavlinkFramesOut0 : EventDataPort { out :>> type : HeaderPayloadPair; }
+        port MavlinkFramesOut1 : EventDataPort { out :>> type : HeaderPayloadPair; }
+        port MavlinkFramesOut2 : EventDataPort { out :>> type : HeaderPayloadPair; }
+        port MavlinkFramesOut3 : EventDataPort { out :>> type : HeaderPayloadPair; }
 
         part RxFirewall : open_platform_Software::RxFirewall;
         connection c1 : PortConnection 
@@ -67,9 +71,40 @@ package open_platform {
             connect RxFirewall.EthernetFramesRxOut2 to EthernetFramesRxOut2;
         connection c8 : PortConnection
             connect RxFirewall.EthernetFramesRxOut3 to EthernetFramesRxOut3;
+        connection c9 : PortConnection
+            connect RxFirewall.MavlinkFramesOut0 to MavlinkFramesOut0;
+        connection c10 : PortConnection
+            connect RxFirewall.MavlinkFramesOut1 to MavlinkFramesOut1;
+        connection c11 : PortConnection
+            connect RxFirewall.MavlinkFramesOut2 to MavlinkFramesOut2;
+        connection c12 : PortConnection
+            connect RxFirewall.MavlinkFramesOut3 to MavlinkFramesOut3;
 
             
         attribute :>> Domain = open_platform_Properties::Domain_RxFirewall;
+    }
+
+    part def MavlinkFirewall_seL4 :> Process {
+        port MavlinkFramesIn0 : EventDataPort { in :>> type : HeaderPayloadPair; }
+        port MavlinkFramesIn1 : EventDataPort { in :>> type : HeaderPayloadPair; }
+        port MavlinkFramesIn2 : EventDataPort { in :>> type : HeaderPayloadPair; }
+        port MavlinkFramesIn3 : EventDataPort { in :>> type : HeaderPayloadPair; }
+        port EthernetFramesRxOut0 : EventDataPort { out :>> type : RawEthernetMessage; }
+        port EthernetFramesRxOut1 : EventDataPort { out :>> type : RawEthernetMessage; }
+        port EthernetFramesRxOut2 : EventDataPort { out :>> type : RawEthernetMessage; }
+        port EthernetFramesRxOut3 : EventDataPort { out :>> type : RawEthernetMessage; }
+
+        part MavlinkFirewall : open_platform_Software::MavlinkFirewall;
+        connection c1 : PortConnection connect MavlinkFramesIn0 to MavlinkFirewall.MavlinkFramesIn0;
+        connection c2 : PortConnection connect MavlinkFramesIn1 to MavlinkFirewall.MavlinkFramesIn1;
+        connection c3 : PortConnection connect MavlinkFramesIn2 to MavlinkFirewall.MavlinkFramesIn2;
+        connection c4 : PortConnection connect MavlinkFramesIn3 to MavlinkFirewall.MavlinkFramesIn3;
+        connection c5 : PortConnection connect MavlinkFirewall.EthernetFramesRxOut0 to EthernetFramesRxOut0;
+        connection c6 : PortConnection connect MavlinkFirewall.EthernetFramesRxOut1 to EthernetFramesRxOut1;
+        connection c7 : PortConnection connect MavlinkFirewall.EthernetFramesRxOut2 to EthernetFramesRxOut2;
+        connection c8 : PortConnection connect MavlinkFirewall.EthernetFramesRxOut3 to EthernetFramesRxOut3;
+
+        attribute :>> Domain = open_platform_Properties::Domain_MavlinkFirewall;
     }
 
     part def TxFirewall_seL4 :> Process {
@@ -109,6 +144,10 @@ package open_platform {
         port FirewallRx1 : EventDataPort { in :>> type : RawEthernetMessage; }
         port FirewallRx2 : EventDataPort { in :>> type : RawEthernetMessage; }
         port FirewallRx3 : EventDataPort { in :>> type : RawEthernetMessage; }
+        port MavlinkFirewallRx0 : EventDataPort { in :>> type : RawEthernetMessage; }
+        port MavlinkFirewallRx1 : EventDataPort { in :>> type : RawEthernetMessage; }
+        port MavlinkFirewallRx2 : EventDataPort { in :>> type : RawEthernetMessage; }
+        port MavlinkFirewallRx3 : EventDataPort { in :>> type : RawEthernetMessage; }
         port EthernetFramesTx0 : EventDataPort { out :>> type : RawEthernetMessage; }
         port EthernetFramesTx1 : EventDataPort { out :>> type : RawEthernetMessage; }
         port EthernetFramesTx2 : EventDataPort { out :>> type : RawEthernetMessage; }
@@ -124,13 +163,17 @@ package open_platform {
             connect FirewallRx2 to ArduPilot.FirewallRx2;
         connection c4 : PortConnection 
             connect FirewallRx3 to ArduPilot.FirewallRx3;
-        connection c5 : PortConnection
+        connection c5 : PortConnection connect MavlinkFirewallRx0 to ArduPilot.MavlinkFirewallRx0;
+        connection c6 : PortConnection connect MavlinkFirewallRx1 to ArduPilot.MavlinkFirewallRx1;
+        connection c7 : PortConnection connect MavlinkFirewallRx2 to ArduPilot.MavlinkFirewallRx2;
+        connection c8 : PortConnection connect MavlinkFirewallRx3 to ArduPilot.MavlinkFirewallRx3;
+        connection c9 : PortConnection
             connect ArduPilot.EthernetFramesTx0 to EthernetFramesTx0;
-        connection c6 : PortConnection
+        connection c10 : PortConnection
             connect ArduPilot.EthernetFramesTx1 to EthernetFramesTx1;
-        connection c7 : PortConnection
+        connection c11 : PortConnection
             connect ArduPilot.EthernetFramesTx2 to EthernetFramesTx2;
-        connection c8 : PortConnection
+        connection c12 : PortConnection
             connect ArduPilot.EthernetFramesTx3 to EthernetFramesTx3;
             
         attribute :>> Domain = open_platform_Properties::Domain_ArduPilot;
@@ -149,6 +192,7 @@ package open_platform {
         part TxFirewall : TxFirewall_seL4;
         part LowLevelEthernetDriver : LowLevelEthernetDriver_seL4;
         part ArduPilot : ArduPilot_seL4;
+        part MavlinkFirewall : MavlinkFirewall_seL4;
 
         attribute Domain : CASE_Scheduling::Domain = 2;
         connection c1 : PortConnection
@@ -168,6 +212,24 @@ package open_platform {
         connect RxFirewall.EthernetFramesRxOut2 to ArduPilot.FirewallRx2;
         connection c8 : PortConnection
         connect RxFirewall.EthernetFramesRxOut3 to ArduPilot.FirewallRx3;
+
+        connection c17 : PortConnection
+        connect RxFirewall.MavlinkFramesOut0 to MavlinkFirewall.MavlinkFramesIn0;
+        connection c18 : PortConnection
+        connect RxFirewall.MavlinkFramesOut1 to MavlinkFirewall.MavlinkFramesIn1;
+        connection c19 : PortConnection
+        connect RxFirewall.MavlinkFramesOut2 to MavlinkFirewall.MavlinkFramesIn2;
+        connection c20 : PortConnection
+        connect RxFirewall.MavlinkFramesOut3 to MavlinkFirewall.MavlinkFramesIn3;
+
+        connection c21 : PortConnection
+        connect MavlinkFirewall.EthernetFramesRxOut0 to ArduPilot.MavlinkFirewallRx0;
+        connection c22 : PortConnection
+        connect MavlinkFirewall.EthernetFramesRxOut1 to ArduPilot.MavlinkFirewallRx1;
+        connection c23 : PortConnection
+        connect MavlinkFirewall.EthernetFramesRxOut2 to ArduPilot.MavlinkFirewallRx2;
+        connection c24 : PortConnection
+        connect MavlinkFirewall.EthernetFramesRxOut3 to ArduPilot.MavlinkFirewallRx3;
         
         connection c9 : PortConnection
         connect ArduPilot.EthernetFramesTx0 to TxFirewall.EthernetFramesTxIn0;

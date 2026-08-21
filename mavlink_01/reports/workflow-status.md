@@ -12,3 +12,20 @@ Project: open_platform | Profile: audited | Updated: 2026-08-21
 | ChangePlan(CR-01).5 | done | 2026-08-21 | Three increments: architecture/contracts/scaffold; Rx implementation; MAVLink implementation plus whole-system/hardware gates |
 | ChangePlan(CR-01).6 | done | 2026-08-21 | Draft change-plan.md written with no open Review Record decisions |
 | ChangePlan(CR-01).AP1 | done | 2026-08-21 | Developer approved the plan |
+| ChangeExec(CR-01) | in-progress | 2026-08-21 | Draft workflow warning issued; executing approved CR-01 plan under audited profile |
+| ChangeExec(CR-01).1 | done | 2026-08-21 | Approved/no open decisions; drift to 386007af contains only CR plan, archived sketch, and workflow status and is disjoint from implementation impact |
+| ChangeExec(CR-01).2 | in-progress | 2026-08-21 | Executing W1 requirements/model/contracts/scaffold/schedule wave |
+| ChangeExec(CR-01).W1 | in-progress | 2026-08-21 | Starting SysPlanAndReq delta |
+| SysPlanAndReq | done | 2026-08-21 | CR-01 ConOps, system/component requirements, and data dictionary approved |
+| SysPlanAndReq.1 | done | 2026-08-21 | ConOps drafted with verbatim concept/clarifications and CR-01 operational scenarios |
+| SysPlanAndReq.2 | done | 2026-08-21 | REQ-001..REQ-025 drafted; TCP HLR-6 retired; audited gaps resolved |
+| SysPlanAndReq.3 | done | 2026-08-21 | Rx, MAVLink, non-impact, and integration component requirements decomposed |
+| SysPlanAndReq.4 | done | 2026-08-21 | 1600-byte raw, 42-byte header, 1558-byte MAVLink, lengths, and atomic pair defined |
+| SysPlanAndReq.AP1 | done | 2026-08-21 | Developer approved requirements artifacts |
+| SysModeling | in-progress | 2026-08-21 | CR-01 delta model: atomic header/MAVLink transport and new firewall path |
+| SysModeling.1 | done | 2026-08-21 | Existing concern-separated SysMLv2 project structure retained |
+| SysModeling.2 | done | 2026-08-21 | Added 42-byte header, 1558-byte MAVLink payload, and atomic sized pair types |
+| SysModeling.3 | done | 2026-08-21 | Added MavlinkFirewall thread/process ports and VMM filtered-input ports; Rx/Tx/driver behavior ports otherwise retained |
+| SysModeling.4 | done | 2026-08-21 | Added four Rx-to-MAVLink and four MAVLink-to-VMM connections plus domain 6 |
+| SysModeling.5 | done | 2026-08-21 | `sireum hamr sysml tipe --sourcepath ../aadl-lib:. open_platform.sysml` reports Well-formed |
+| SysModeling.AP1 | blocked | 2026-08-21 | Awaiting audited architecture approval |
