@@ -42,6 +42,14 @@ bool FirewallRx0_is_empty(void);
 bool FirewallRx1_is_empty(void);
 bool FirewallRx2_is_empty(void);
 bool FirewallRx3_is_empty(void);
+bool get_MavlinkFirewallRx0(open_platform_Data_Model_RawEthernetMessage *data);
+bool get_MavlinkFirewallRx1(open_platform_Data_Model_RawEthernetMessage *data);
+bool get_MavlinkFirewallRx2(open_platform_Data_Model_RawEthernetMessage *data);
+bool get_MavlinkFirewallRx3(open_platform_Data_Model_RawEthernetMessage *data);
+bool MavlinkFirewallRx0_is_empty(void);
+bool MavlinkFirewallRx1_is_empty(void);
+bool MavlinkFirewallRx2_is_empty(void);
+bool MavlinkFirewallRx3_is_empty(void);
 bool put_EthernetFramesTx0(const open_platform_Data_Model_RawEthernetMessage *data);
 bool put_EthernetFramesTx1(const open_platform_Data_Model_RawEthernetMessage *data);
 bool put_EthernetFramesTx2(const open_platform_Data_Model_RawEthernetMessage *data);
@@ -204,24 +212,44 @@ bool get_FirewallRx(uint8_t idx, open_platform_Data_Model_RawEthernetMessage *da
             avail = !FirewallRx0_is_empty();
             if (avail) {
                 get_FirewallRx0(data);
+            } else {
+                avail = !MavlinkFirewallRx0_is_empty();
+                if (avail) {
+                    get_MavlinkFirewallRx0(data);
+                }
             }
             return avail;
         case 1:
             avail = !FirewallRx1_is_empty();
             if (avail) {
                 get_FirewallRx1(data);
+            } else {
+                avail = !MavlinkFirewallRx1_is_empty();
+                if (avail) {
+                    get_MavlinkFirewallRx1(data);
+                }
             }
             return avail;
         case 2:
             avail = !FirewallRx2_is_empty();
             if (avail) {
                 get_FirewallRx2(data);
+            } else {
+                avail = !MavlinkFirewallRx2_is_empty();
+                if (avail) {
+                    get_MavlinkFirewallRx2(data);
+                }
             }
             return avail;
         case 3:
             avail = !FirewallRx3_is_empty();
             if (avail) {
                 get_FirewallRx3(data);
+            } else {
+                avail = !MavlinkFirewallRx3_is_empty();
+                if (avail) {
+                    get_MavlinkFirewallRx3(data);
+                }
             }
             return avail;
         default:
