@@ -15,7 +15,18 @@ Project: open_platform | Profile: audited | Updated: 2026-08-21
 | ChangeExec(CR-01) | in-progress | 2026-08-21 | Draft workflow warning issued; executing approved CR-01 plan under audited profile |
 | ChangeExec(CR-01).1 | done | 2026-08-21 | Approved/no open decisions; drift to 386007af contains only CR plan, archived sketch, and workflow status and is disjoint from implementation impact |
 | ChangeExec(CR-01).2 | in-progress | 2026-08-21 | Executing W1 requirements/model/contracts/scaffold/schedule wave |
-| ChangeExec(CR-01).W1 | in-progress | 2026-08-21 | Starting SysPlanAndReq delta |
+| ChangeExec(CR-01).W1 | done | 2026-08-21 | Requirements/model/contracts/codegen/schedule/system-proof wave approved |
+| ChangeExec(CR-01).W1-gate | done | 2026-08-21 | CR trace present; tipe and integration clean; Rx/Mav test scaffolds compile; 1950 ms schedule covers domain 6; system proof 21 verified/0 errors |
+| ChangeExec(CR-01).W1-non-impact | done | 2026-08-21 | Driver/Tx/VMM application, interface, and contract sources unchanged; only global generated test-data generators changed for new shared types |
+| ChangeExec(CR-01).AP1-W1 | done | 2026-08-21 | Developer approved W1 and continuation to separate RxFirewall increment |
+| ChangeExec(CR-01).W2 | in-progress | 2026-08-21 | Running CompDev for seL4_RxFirewall_RxFirewall |
+| CompDev(seL4_RxFirewall_RxFirewall) | in-progress | 2026-08-21 | W2 Rx routing implementation, tests, coverage, and verification |
+| CompDev(seL4_RxFirewall_RxFirewall).1 | done | 2026-08-21 | Model Well-formed; generated crate current; missing build.cmd precondition repaired |
+| CompDev(seL4_RxFirewall_RxFirewall).2 | done | 2026-08-21 | firewall_core composes valid_udp_frame from named framing predicates; UdpRepr::parse guarantees use named source-port, destination-port, declared-length, and valid-length specs; Rx classifier proves routing from parsed facts; only array copy is external |
+| CompDev(seL4_RxFirewall_RxFirewall).3 | done | 2026-08-21 | Added 12 manual, GUMBOX, property, and specification-audit tests covering all lanes and failure cases |
+| CompDev(seL4_RxFirewall_RxFirewall).4 | done | 2026-08-21 | All tests pass; application initialize/timeTriggered 100%; GUMBOX 39/39 functions and 321/321 lines covered |
+| CompDev(seL4_RxFirewall_RxFirewall).5 | done | 2026-08-21 | Coverage iteration added per-lane direct/drop cases and initialization oracle; no remaining gaps |
+| CompDev(seL4_RxFirewall_RxFirewall).AP1 | pending | 2026-08-21 | Revised firewall_core-based implementation retains 100% application and GUMBOX coverage; awaiting approval |
 | SysPlanAndReq | done | 2026-08-21 | CR-01 ConOps, system/component requirements, and data dictionary approved |
 | SysPlanAndReq.1 | done | 2026-08-21 | ConOps drafted with verbatim concept/clarifications and CR-01 operational scenarios |
 | SysPlanAndReq.2 | done | 2026-08-21 | REQ-001..REQ-025 drafted; TCP HLR-6 retired; audited gaps resolved |
@@ -53,9 +64,9 @@ Project: open_platform | Profile: audited | Updated: 2026-08-21
 | SysSchedDef | done | 2026-08-21 | Draft workflow: domain 6 follows Rx domain 5; slots total configured 1950 ms frame |
 | SysSchedDef.1 | done | 2026-08-21 | Added 30 ms pacer and 300 ms MavlinkFirewall monitor slot after RxFirewall |
 | SysSchedDef.2 | n/a | 2026-08-21 | Workflow step is explicitly TBD |
-| SysGUMBOSysSpecCheck | awaiting-approval | 2026-08-21 | HLR-19 whole-system drop property type-checks and all 21 generated VCs verify |
+| SysGUMBOSysSpecCheck | done | 2026-08-21 | HLR-19 whole-system drop property approved; all 21 generated VCs verify |
 | SysGUMBOSysSpecCheck.1 | done | 2026-08-21 | Added top-level ZCU102 composition aliases and exact deployment-order schema for all five threads |
 | SysGUMBOSysSpecCheck.2 | done | 2026-08-21 | Added four-lane HLR-19 property: prohibited MAVLink input implies absent MavlinkFirewall output |
 | SysGUMBOSysSpecCheck.3 | done | 2026-08-21 | `sireum hamr sysml tipe` reports Well-formed |
 | SysGUMBOSysSpecCheck.4 | done | 2026-08-21 | Generated `sys_mavlink_firewall_proof`; concrete split/reconstruction library relations supplied; Verus: 21 verified, 0 errors |
-| SysGUMBOSysSpecCheck.AP1 | pending | 2026-08-21 | Awaiting developer approval of system property and proof evidence |
+| SysGUMBOSysSpecCheck.AP1 | done | 2026-08-21 | Developer approved system property and proof evidence |

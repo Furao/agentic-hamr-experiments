@@ -59,13 +59,13 @@ impl EthFrame {
             frame@.len() >= ARP_TOTAL
         ensures
             valid_arp_frame(frame) == res_is_arp(r),
-            valid_ipv4_frame(frame) == res_is_ipv4(r),
             valid_ipv6_frame(frame) == res_is_ipv6(r),
             valid_tcp_frame(frame) == res_is_tcp(r),
             valid_udp_frame(frame) == res_is_udp(r),
             valid_tcp_frame(frame) ==> tcp_port_bytes_match(frame, r),
             valid_udp_frame(frame) ==> udp_port_bytes_match(frame, r),
-            valid_ipv4_frame(frame) ==> ipv4_length_bytes_match(frame, r),
+            valid_udp_frame(frame) ==> udp_source_port_bytes_match(frame, r),
+            valid_udp_frame(frame) ==> udp_length_bytes_match(frame, r),
     {
         let header = EthernetRepr::parse(slice_subrange(frame, 0, EthernetRepr::SIZE))?;
         let eth_type = match header.ethertype {
@@ -80,9 +80,13 @@ impl EthFrame {
                     IpProtocol::Tcp => Ipv4ProtoPacket::Tcp(TcpRepr::parse(
                         slice_subrange(frame, IPV4_TOTAL, TCP_TOTAL),
                     )),
-                    IpProtocol::Udp => Ipv4ProtoPacket::Udp(UdpRepr::parse(
-                        slice_subrange(frame, IPV4_TOTAL, UDP_TOTAL),
-                    )),
+                    IpProtocol::Udp => {
+                        let udp = UdpRepr::parse(slice_subrange(frame, IPV4_TOTAL, UDP_TOTAL))?;
+                        if udp.length != ip.length - Ipv4Repr::SIZE as u16 {
+                            return None;
+                        }
+                        Ipv4ProtoPacket::Udp(udp)
+                    },
                     IpProtocol::HopByHop => Ipv4ProtoPacket::HopByHop,
                     IpProtocol::Icmp => Ipv4ProtoPacket::Icmp,
                     IpProtocol::Igmp => Ipv4ProtoPacket::Igmp,
@@ -140,7 +144,23 @@ pub open spec fn valid_tcp_frame(frame: &[u8]) -> bool
 
 pub open spec fn valid_udp_frame(frame: &[u8]) -> bool
 {
-    valid_ipv4_frame(frame) && net::ipv4_is_udp(frame@)
+    valid_ipv4_frame(frame) && net::ipv4_is_udp(frame@) && wellformed_udp_segment(frame)
+}
+
+pub open spec fn udp_length_has_header(frame: &[u8]) -> bool
+{
+    net::spec_u16_from_be_bytes(frame@.subrange(38, 40)) >= UdpRepr::SIZE as u16
+}
+
+pub open spec fn udp_length_matches_ipv4(frame: &[u8]) -> bool
+{
+    net::spec_u16_from_be_bytes(frame@.subrange(38, 40)) ==
+        net::spec_u16_from_be_bytes(frame@.subrange(16, 18)) - Ipv4Repr::SIZE as u16
+}
+
+pub open spec fn wellformed_udp_segment(frame: &[u8]) -> bool
+{
+    udp_length_has_header(frame) && udp_length_matches_ipv4(frame)
 }
 
 pub open spec fn res_is_arp(r: Option<EthFrame>) -> bool
@@ -180,6 +200,18 @@ pub open spec fn udp_port_bytes_match(frame: &[u8], r: Option<EthFrame>) -> bool
 {
     net::spec_u16_from_be_bytes(frame@.subrange(36, 38)) ==
         r.unwrap().eth_type->Ipv4_0.protocol->Udp_0.dst_port
+}
+
+pub open spec fn udp_source_port_bytes_match(frame: &[u8], r: Option<EthFrame>) -> bool
+{
+    net::spec_u16_from_be_bytes(frame@.subrange(34, 36)) ==
+        r.unwrap().eth_type->Ipv4_0.protocol->Udp_0.src_port
+}
+
+pub open spec fn udp_length_bytes_match(frame: &[u8], r: Option<EthFrame>) -> bool
+{
+    net::spec_u16_from_be_bytes(frame@.subrange(38, 40)) ==
+        r.unwrap().eth_type->Ipv4_0.protocol->Udp_0.length
 }
 
 pub open spec fn ipv4_length_bytes_match(frame: &[u8], r: Option<EthFrame>) -> bool
@@ -449,9 +481,14 @@ mod eth_frame_tests {
 
         // UDP
         frame[23] = 0x11;
+        frame[38..40].copy_from_slice(&21u16.to_be_bytes());
         if let PacketType::Ipv4(pack) = &mut expected.eth_type {
             pack.header.protocol = IpProtocol::Udp;
-            pack.protocol = Ipv4ProtoPacket::Udp(UdpRepr { dst_port: 443 });
+            pack.protocol = Ipv4ProtoPacket::Udp(UdpRepr {
+                src_port: 50291,
+                dst_port: 443,
+                length: 21,
+            });
         }
         let res = EthFrame::parse(&frame);
         assert_eq!(res.as_ref(), Some(&expected));

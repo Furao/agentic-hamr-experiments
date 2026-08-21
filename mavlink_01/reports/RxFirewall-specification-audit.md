@@ -52,6 +52,21 @@ Required follow-up in `CompDev.3`:
 3. Re-run this audit against regenerated GUMBOX functions and do not waive any
    admitted mismatch between input bytes and the emitted pair.
 
+### CompDev follow-up resolution (2026-08-21)
+
+The generated Verus and executable predicates now define the split relation
+concretely: bytes 0–41 equal the header array, bytes 42–1599 equal the payload
+array, `header_length == 42`, and `payload_length <= 1558`. `firewall_core` now
+defines `valid_udp_frame` through named predicates for IPv4/UDP framing, the
+minimum UDP-header length, and UDP/IPv4 declared-length consistency, and
+verifiably parses the bounded IPv4 and exact UDP lengths plus both UDP ports;
+RxFirewall proves its direct/MAVLink/drop classification from those parsed facts.
+Only the mechanical fixed-array copy is an `external_body`, with the concrete
+byte relation as its postcondition. The required incorrect-header,
+incorrect-payload, invalid-length, cross-lane, and truncation demonstrations all
+pass. The regenerated Rx GUMBOX file has 39/39 functions and 321/321 executable
+lines covered.
+
 ## 3. Catalog Coverage Summary
 
 | Anti-pattern | Result | Evidence |

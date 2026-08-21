@@ -9,8 +9,9 @@ verus! {
 #[derive(Debug)]
 pub struct Ipv4Address(pub [u8; 4]);
 
-/// Define the max possible MTU. Use standard Jumbo size as maximum possible.
-pub const MAX_MTU: u16 = 9000;
+/// Maximum IPv4 bytes that fit after the 14-byte Ethernet header.
+pub const MAX_MTU: u16 = 1586;
+pub const MIN_IPV4_HEADER: u16 = 20;
 
 impl Ipv4Address {
     pub fn from_bytes(data: &[u8]) -> (r: Ipv4Address)
@@ -553,7 +554,7 @@ impl Ipv4Repr {
         if packet[0] != 0x45 {
             return None;
         }
-        if length > MAX_MTU {
+        if length < MIN_IPV4_HEADER || length > MAX_MTU {
             return None;
         }
         Some(Ipv4Repr { protocol, length })
@@ -584,20 +585,46 @@ impl TcpRepr {
 #[cfg_attr(test, derive(PartialEq))]
 #[derive(Debug)]
 pub struct UdpRepr {
+    pub src_port: u16,
     pub dst_port: u16,
+    pub length: u16,
+}
+
+pub open spec fn udp_source_port(packet: Seq<u8>) -> u16 {
+    spec_u16_from_be_bytes(packet.subrange(0, 2))
+}
+
+pub open spec fn udp_destination_port(packet: Seq<u8>) -> u16 {
+    spec_u16_from_be_bytes(packet.subrange(2, 4))
+}
+
+pub open spec fn udp_declared_length(packet: Seq<u8>) -> u16 {
+    spec_u16_from_be_bytes(packet.subrange(4, 6))
+}
+
+pub open spec fn valid_udp_declared_length(packet: Seq<u8>) -> bool {
+    udp_declared_length(packet) >= UdpRepr::SIZE as u16
 }
 
 impl UdpRepr {
-    pub const SIZE: usize = 20;
+    pub const SIZE: usize = 8;
 
-    pub fn parse(packet: &[u8]) -> (r: UdpRepr)
+    pub fn parse(packet: &[u8]) -> (r: Option<UdpRepr>)
         requires
             packet@.len() >= Self::SIZE,
         ensures
-            r.dst_port == spec_u16_from_be_bytes(packet@.subrange(2, 4)),
+            r.is_some() ==> r.unwrap().src_port == udp_source_port(packet@),
+            r.is_some() ==> r.unwrap().dst_port == udp_destination_port(packet@),
+            r.is_some() ==> r.unwrap().length == udp_declared_length(packet@),
+            r.is_some() == valid_udp_declared_length(packet@),
     {
+        let src_port = u16_from_be_bytes(slice_subrange(packet, 0, 2));
         let dst_port =  u16_from_be_bytes(slice_subrange(packet, 2, 4));
-        UdpRepr { dst_port }
+        let length = u16_from_be_bytes(slice_subrange(packet, 4, 6));
+        if length < 8u16 {
+            return None;
+        }
+        Some(UdpRepr { src_port, dst_port, length })
     }
 }
 
@@ -755,6 +782,7 @@ pub open spec fn ipv4_is_udp(frame: Seq<u8>) -> bool
 }
 
 pub open spec fn valid_ipv4_length(frame: Seq<u8>) -> bool {
+    MIN_IPV4_HEADER <= spec_u16_from_be_bytes(frame.subrange(16,18)) &&
     spec_u16_from_be_bytes(frame.subrange(16,18)) <= MAX_MTU
 }
 
@@ -786,7 +814,7 @@ pub open spec fn ipv4_length_subrange(bytes: Seq<u8>) -> u16 {
 }
 
 pub open spec fn valid_ipv4_length_subrange(bytes: Seq<u8>) -> bool {
-    ipv4_length_subrange(bytes) <= MAX_MTU
+    MIN_IPV4_HEADER <= ipv4_length_subrange(bytes) && ipv4_length_subrange(bytes) <= MAX_MTU
 }
 
 pub open spec fn valid_ipv4_protocol_subrange(bytes: Seq<u8>) -> bool {
