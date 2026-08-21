@@ -87,8 +87,6 @@ verus! {
         !(api.MavlinkFramesIn3.is_some()) ==> api.EthernetFramesRxOut3.is_none(),
         // END MARKER TIME TRIGGERED ENSURES
     {
-      log_info("compute entrypoint invoked");
-
       match api.get_MavlinkFramesIn0() {
         Some(pair) => match filter_and_reconstruct(pair) {
           Some(frame) => api.put_EthernetFramesRxOut0(frame),
