@@ -19,9 +19,10 @@ The RX firewall shall copy a frame from an input port to its output port's messa
 - An ethernet header is wellformed if the ethernet type is valid and the destination address is valid.
   - The ethernet type is valid if bytes 12-13 of the frame are 0x0800 or 0x0806 or 0x86DD.
   - The destination address is valid if bytes 0-5 of the frame are not 0x0000000000.
-- An IPv4 packet is wellformed if the IPv4 protocol is valid and the IPv4 length is valid.
+- An IPv4 packet is wellformed if the IPv4 protocol is valid, the IHL indicates no IPv4 options in the header, and the IPv4 length is valid.
   - The IPv4 protocol is valid if byte 23 of the frame is 0x00 or 0x01 or 0x02 or 0x06 or 0x11 or 0x2B or 0x2C or 0x3A or 0x3B or 0x3C.
   - The IPv4 length is valid if bytes 16-17 of the frame are <= 9000.
+  - The IPv4 version is 4 and the IHL indicates no IPv4 options in the header if byte 14 is 0x45.
 - An IPv4 packet uses the TCP protocol if byte 23 of the frame is 0x06.
 - The TCP port is in the whitelist if bytes 36-37 of the frame are one of the following:
   - [5760]
@@ -34,9 +35,10 @@ The RX firewall shall copy a frame from an input port to its output port's messa
 - An ethernet header is wellformed if the ethernet type is valid and the destination address is valid.
   - The ethernet type is valid if bytes 12-13 of the frame are 0x0800 or 0x0806 or 0x86DD.
   - The destination address is valid if bytes 0-5 of the frame are not 0x0000000000.
-- An IPv4 packet is wellformed if the IPv4 protocol is valid and the IPv4 length is valid.
+- An IPv4 packet is wellformed if the IPv4 protocol is valid, the IHL indicates no IPv4 options in the header, and the IPv4 length is valid.
   - The IPv4 protocol is valid if byte 23 of the frame is 0x00 or 0x01 or 0x02 or 0x06 or 0x11 or 0x2B or 0x2C or 0x3A or 0x3B or 0x3C.
   - The IPv4 length is valid if bytes 16-17 of the frame are <= 9000.
+  - The IPv4 version is 4 and the IHL indicates no IPv4 options in the header if byte 14 is 0x45.
 - An IPv4 packet uses the UDP protocol if byte 23 of the frame is 0x11.
 - The UDP port is in the whitelist if bytes 36-37 of the frame are one of the following:
   - [68]
@@ -70,9 +72,10 @@ The TX firewall shall copy a frame from an input port to its output port's messa
   - The ethernet type is valid if bytes 12-13 of the frame are 0x0800 or 0x0806 or 0x86DD.
   - The destination address is valid if bytes 0-5 of the frame are not 0x0000000000.
 - An ethernet type is IPv4 if bytes 12-13 of the frame are 0x0800.
-- An IPv4 packet is wellformed if the IPv4 protocol is valid and the IPv4 length is valid.
-  - The IPv4 protocol is valid if byte 23 of the frame are 0x00 or 0x01 or 0x02 or 0x06 or 0x11 or 0x2B or 0x2C or 0x3A or 0x3B or 0x3C.
+- An IPv4 packet is wellformed if the IPv4 protocol is valid, the IHL indicates no IPv4 options in the header, and the IPv4 length is valid.
+  - The IPv4 protocol is valid if byte 23 of the frame is 0x00 or 0x01 or 0x02 or 0x06 or 0x11 or 0x2B or 0x2C or 0x3A or 0x3B or 0x3C.
   - The IPv4 length is valid if bytes 16-17 of the frame are <= 9000.
+  - The IPv4 version is 4 and the IHL indicates no IPv4 options in the header if byte 14 is 0x45.
 
 Note: A maximum IPv4 length of 9000 is selected since it is the standard JUMBO frame size for Maximum Transmission Unit (MTU). In most cases it will be closer to 1500.
 
