@@ -29,9 +29,15 @@ Project: open_platform | Profile: audited | Updated: 2026-08-21
 | SysModeling.4 | done | 2026-08-21 | Added four Rx-to-MAVLink and four MAVLink-to-VMM connections plus domain 6 |
 | SysModeling.5 | done | 2026-08-21 | `sireum hamr sysml tipe --sourcepath ../aadl-lib:. open_platform.sysml` reports Well-formed |
 | SysModeling.AP1 | done | 2026-08-21 | Developer approved architecture |
-| CompGUMBOSpec(RxFirewall) | in-progress | 2026-08-21 | Revising Rx routing and fail-closed contracts for CR-01 |
+| CompGUMBOSpec(RxFirewall) | done | 2026-08-21 | Developer approved revised HLR-traced Rx contract |
 | CompGUMBOSpec(RxFirewall).1 | done | 2026-08-21 | Complete four-lane direct/MAVLink/drop/no-input contracts and output integration invariants written |
 | CompGUMBOSpec(RxFirewall).2 | done | 2026-08-21 | Array-index crash resolved via abstract predicate; clean after UDP-helper refactor and HLR-ID guarantee split |
 | CompGUMBOSpec(RxFirewall).3 | done | 2026-08-21 | Catalog audit: zero scored findings; specification-only because baseline GUMBOX is stale; abstract predicate follow-up recorded |
 | CompGUMBOSpec(RxFirewall).4 | done | 2026-08-21 | UDP abstractions and HLR-5/13/18/15/17 identifiers applied; no catalog findings; CompDev concrete-copy follow-up retained |
-| CompGUMBOSpec(RxFirewall).AP1 | blocked | 2026-08-21 | Revised contract type-check clean; awaiting audited sign-off |
+| CompGUMBOSpec(RxFirewall).AP1 | done | 2026-08-21 | Developer approved contract with mandatory CompDev concrete-copy follow-up |
+| CompGUMBOSpec(MavlinkFirewall) | in-progress | 2026-08-21 | Writing HLR-19/21/22 framing, blacklist, reconstruction, and fail-closed contracts |
+| CompGUMBOSpec(MavlinkFirewall).1 | done | 2026-08-21 | HLR-19/21/22 four-lane framing, blacklist, malformed, allowed reconstruction, no-input, and output invariants written |
+| CompGUMBOSpec(MavlinkFirewall).2 | done | 2026-08-21 | Type-check clean after replacing unsupported array-element casts with conversion helpers |
+| CompGUMBOSpec(MavlinkFirewall).3 | done | 2026-08-21 | Specification-only catalog audit: zero scored findings; abstract reconstruction follow-up recorded |
+| CompGUMBOSpec(MavlinkFirewall).4 | done | 2026-08-21 | No catalog revisions required; mandatory CompDev concrete reconstruction/framing tests retained |
+| CompGUMBOSpec(MavlinkFirewall).AP1 | blocked | 2026-08-21 | Awaiting audited contract sign-off |

@@ -133,6 +133,68 @@ package open_platform_Software {
         attribute :>> Compute_Execution_Time = 300[ms] .. 300[ms];
         attribute :>> Stack_Size = 1048576[byte];
         attribute :>> Implementation_Language = Rust;
+
+        language "GUMBO" /*{
+
+        integration
+            guarantee hlr_22_out0_is_ipv4_udp: GumboLib::GUMBO__Library::valid_ipv4_udp(EthernetFramesRxOut0);
+            guarantee hlr_22_out1_is_ipv4_udp: GumboLib::GUMBO__Library::valid_ipv4_udp(EthernetFramesRxOut1);
+            guarantee hlr_22_out2_is_ipv4_udp: GumboLib::GUMBO__Library::valid_ipv4_udp(EthernetFramesRxOut2);
+            guarantee hlr_22_out3_is_ipv4_udp: GumboLib::GUMBO__Library::valid_ipv4_udp(EthernetFramesRxOut3);
+
+        compute
+            guarantee hlr_19_mav0_drop_flash_bootloader:
+              HasEvent(MavlinkFramesIn0) and GumboLib::GUMBO__Library::mavlink_is_flash_bootloader_command(MavlinkFramesIn0) implies
+                NoSend(EthernetFramesRxOut0);
+            guarantee hlr_22_mav0_copy_allowed:
+              HasEvent(MavlinkFramesIn0) and GumboLib::GUMBO__Library::mavlink_allowed(MavlinkFramesIn0) implies
+                HasEvent(EthernetFramesRxOut0) and
+                GumboLib::GUMBO__Library::header_payload_pair_reconstructs_frame(MavlinkFramesIn0, EthernetFramesRxOut0);
+            guarantee hlr_22_mav0_drop_malformed:
+              HasEvent(MavlinkFramesIn0) and not GumboLib::GUMBO__Library::mavlink_wellformed(MavlinkFramesIn0) implies
+                NoSend(EthernetFramesRxOut0);
+            guarantee hlr_21_mav0_no_input:
+              not HasEvent(MavlinkFramesIn0) implies NoSend(EthernetFramesRxOut0);
+
+            guarantee hlr_19_mav1_drop_flash_bootloader:
+              HasEvent(MavlinkFramesIn1) and GumboLib::GUMBO__Library::mavlink_is_flash_bootloader_command(MavlinkFramesIn1) implies
+                NoSend(EthernetFramesRxOut1);
+            guarantee hlr_22_mav1_copy_allowed:
+              HasEvent(MavlinkFramesIn1) and GumboLib::GUMBO__Library::mavlink_allowed(MavlinkFramesIn1) implies
+                HasEvent(EthernetFramesRxOut1) and
+                GumboLib::GUMBO__Library::header_payload_pair_reconstructs_frame(MavlinkFramesIn1, EthernetFramesRxOut1);
+            guarantee hlr_22_mav1_drop_malformed:
+              HasEvent(MavlinkFramesIn1) and not GumboLib::GUMBO__Library::mavlink_wellformed(MavlinkFramesIn1) implies
+                NoSend(EthernetFramesRxOut1);
+            guarantee hlr_21_mav1_no_input:
+              not HasEvent(MavlinkFramesIn1) implies NoSend(EthernetFramesRxOut1);
+
+            guarantee hlr_19_mav2_drop_flash_bootloader:
+              HasEvent(MavlinkFramesIn2) and GumboLib::GUMBO__Library::mavlink_is_flash_bootloader_command(MavlinkFramesIn2) implies
+                NoSend(EthernetFramesRxOut2);
+            guarantee hlr_22_mav2_copy_allowed:
+              HasEvent(MavlinkFramesIn2) and GumboLib::GUMBO__Library::mavlink_allowed(MavlinkFramesIn2) implies
+                HasEvent(EthernetFramesRxOut2) and
+                GumboLib::GUMBO__Library::header_payload_pair_reconstructs_frame(MavlinkFramesIn2, EthernetFramesRxOut2);
+            guarantee hlr_22_mav2_drop_malformed:
+              HasEvent(MavlinkFramesIn2) and not GumboLib::GUMBO__Library::mavlink_wellformed(MavlinkFramesIn2) implies
+                NoSend(EthernetFramesRxOut2);
+            guarantee hlr_21_mav2_no_input:
+              not HasEvent(MavlinkFramesIn2) implies NoSend(EthernetFramesRxOut2);
+
+            guarantee hlr_19_mav3_drop_flash_bootloader:
+              HasEvent(MavlinkFramesIn3) and GumboLib::GUMBO__Library::mavlink_is_flash_bootloader_command(MavlinkFramesIn3) implies
+                NoSend(EthernetFramesRxOut3);
+            guarantee hlr_22_mav3_copy_allowed:
+              HasEvent(MavlinkFramesIn3) and GumboLib::GUMBO__Library::mavlink_allowed(MavlinkFramesIn3) implies
+                HasEvent(EthernetFramesRxOut3) and
+                GumboLib::GUMBO__Library::header_payload_pair_reconstructs_frame(MavlinkFramesIn3, EthernetFramesRxOut3);
+            guarantee hlr_22_mav3_drop_malformed:
+              HasEvent(MavlinkFramesIn3) and not GumboLib::GUMBO__Library::mavlink_wellformed(MavlinkFramesIn3) implies
+                NoSend(EthernetFramesRxOut3);
+            guarantee hlr_21_mav3_no_input:
+              not HasEvent(MavlinkFramesIn3) implies NoSend(EthernetFramesRxOut3);
+        }*/
     }
 
     part def TxFirewall :> Thread {

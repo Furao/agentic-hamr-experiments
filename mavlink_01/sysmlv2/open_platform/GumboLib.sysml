@@ -198,6 +198,76 @@ package GumboLib {
         aframe: open_platform_Data_Model::RawEthernetMessage,
         pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean;
 
+      // MavlinkFirewall
+
+      def mavlink_is_v1(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean :=
+        pair.payload#(0) == 254[u8];
+
+      def mavlink_is_v2(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean :=
+        pair.payload#(0) == 253[u8];
+
+      def mavlink_v1_length_matches(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean :=
+        pair.payload_length == two_bytes_to_u16_le(pair.payload#(1), 0[u8]) + 8[u16];
+
+      def mavlink_v2_unsigned_length_matches(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean :=
+        (pair.payload#(2) == 0[u8]) and
+        (pair.payload_length == two_bytes_to_u16_le(pair.payload#(1), 0[u8]) + 12[u16]);
+
+      def mavlink_v2_signed_length_matches(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean :=
+        (pair.payload#(2) == 1[u8]) and
+        (pair.payload_length == two_bytes_to_u16_le(pair.payload#(1), 0[u8]) + 25[u16]);
+
+      def mavlink_v2_length_matches(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean :=
+        mavlink_v2_unsigned_length_matches(pair) or mavlink_v2_signed_length_matches(pair);
+
+      def mavlink_v1_message_id(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Unsigned_32 :=
+        three_bytes_to_u32(pair.payload#(5), 0[u8], 0[u8]);
+
+      def mavlink_v2_message_id(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Unsigned_32 :=
+        three_bytes_to_u32(pair.payload#(7), pair.payload#(8), pair.payload#(9));
+
+      def mavlink_command_field_present(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean :=
+        ((mavlink_is_v1(pair) and (mavlink_v1_message_id(pair) == 75[u32])) implies (pair.payload_length >= 11[u16])) and
+        ((mavlink_is_v1(pair) and (mavlink_v1_message_id(pair) == 76[u32])) implies (pair.payload_length >= 10[u16])) and
+        ((mavlink_is_v2(pair) and (mavlink_v2_message_id(pair) == 75[u32])) implies (pair.payload_length >= 15[u16])) and
+        ((mavlink_is_v2(pair) and (mavlink_v2_message_id(pair) == 76[u32])) implies (pair.payload_length >= 14[u16]));
+
+      def mavlink_wellformed(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean :=
+        valid_header_payload_pair(pair) and
+        (((mavlink_is_v1(pair) and (pair.payload_length >= 8[u16]) and mavlink_v1_length_matches(pair)) or
+          (mavlink_is_v2(pair) and (pair.payload_length >= 12[u16]) and mavlink_v2_length_matches(pair))) and
+         mavlink_command_field_present(pair));
+
+      def mavlink_v1_command_int_is_flash_bootloader(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean :=
+        mavlink_is_v1(pair) and (mavlink_v1_message_id(pair) == 75[u32]) and
+        (two_bytes_to_u16_le(pair.payload#(9), pair.payload#(10)) == 42650[u16]);
+
+      def mavlink_v1_command_long_is_flash_bootloader(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean :=
+        mavlink_is_v1(pair) and (mavlink_v1_message_id(pair) == 76[u32]) and
+        (two_bytes_to_u16_le(pair.payload#(8), pair.payload#(9)) == 42650[u16]);
+
+      def mavlink_v2_command_int_is_flash_bootloader(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean :=
+        mavlink_is_v2(pair) and (mavlink_v2_message_id(pair) == 75[u32]) and
+        (two_bytes_to_u16_le(pair.payload#(13), pair.payload#(14)) == 42650[u16]);
+
+      def mavlink_v2_command_long_is_flash_bootloader(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean :=
+        mavlink_is_v2(pair) and (mavlink_v2_message_id(pair) == 76[u32]) and
+        (two_bytes_to_u16_le(pair.payload#(12), pair.payload#(13)) == 42650[u16]);
+
+      def mavlink_is_flash_bootloader_command(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean :=
+        mavlink_wellformed(pair) and
+        (mavlink_v1_command_int_is_flash_bootloader(pair) or
+         mavlink_v1_command_long_is_flash_bootloader(pair) or
+         mavlink_v2_command_int_is_flash_bootloader(pair) or
+         mavlink_v2_command_long_is_flash_bootloader(pair));
+
+      def mavlink_allowed(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean :=
+        mavlink_wellformed(pair) and not mavlink_is_flash_bootloader_command(pair);
+
+      def header_payload_pair_reconstructs_frame(
+        pair: open_platform_Data_Model::HeaderPayloadPair,
+        aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean;
+
       def rx_allow_outbound_frame(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         rx_direct_allowed(aframe) or rx_route_to_mavlink(aframe);
 
