@@ -22,10 +22,16 @@ Project: open_platform | Profile: audited | Updated: 2026-08-21
 | SysPlanAndReq.3 | done | 2026-08-21 | Rx, MAVLink, non-impact, and integration component requirements decomposed |
 | SysPlanAndReq.4 | done | 2026-08-21 | 1600-byte raw, 42-byte header, 1558-byte MAVLink, lengths, and atomic pair defined |
 | SysPlanAndReq.AP1 | done | 2026-08-21 | Developer approved requirements artifacts |
-| SysModeling | in-progress | 2026-08-21 | CR-01 delta model: atomic header/MAVLink transport and new firewall path |
+| SysModeling | done | 2026-08-21 | CR-01 architecture approved; full model type-check clean |
 | SysModeling.1 | done | 2026-08-21 | Existing concern-separated SysMLv2 project structure retained |
 | SysModeling.2 | done | 2026-08-21 | Added 42-byte header, 1558-byte MAVLink payload, and atomic sized pair types |
 | SysModeling.3 | done | 2026-08-21 | Added MavlinkFirewall thread/process ports and VMM filtered-input ports; Rx/Tx/driver behavior ports otherwise retained |
 | SysModeling.4 | done | 2026-08-21 | Added four Rx-to-MAVLink and four MAVLink-to-VMM connections plus domain 6 |
 | SysModeling.5 | done | 2026-08-21 | `sireum hamr sysml tipe --sourcepath ../aadl-lib:. open_platform.sysml` reports Well-formed |
-| SysModeling.AP1 | blocked | 2026-08-21 | Awaiting audited architecture approval |
+| SysModeling.AP1 | done | 2026-08-21 | Developer approved architecture |
+| CompGUMBOSpec(RxFirewall) | in-progress | 2026-08-21 | Revising Rx routing and fail-closed contracts for CR-01 |
+| CompGUMBOSpec(RxFirewall).1 | done | 2026-08-21 | Complete four-lane direct/MAVLink/drop/no-input contracts and output integration invariants written |
+| CompGUMBOSpec(RxFirewall).2 | done | 2026-08-21 | Array-index crash resolved via abstract predicate; clean after UDP-helper refactor and HLR-ID guarantee split |
+| CompGUMBOSpec(RxFirewall).3 | done | 2026-08-21 | Catalog audit: zero scored findings; specification-only because baseline GUMBOX is stale; abstract predicate follow-up recorded |
+| CompGUMBOSpec(RxFirewall).4 | done | 2026-08-21 | UDP abstractions and HLR-5/13/18/15/17 identifiers applied; no catalog findings; CompDev concrete-copy follow-up retained |
+| CompGUMBOSpec(RxFirewall).AP1 | blocked | 2026-08-21 | Revised contract type-check clean; awaiting audited sign-off |

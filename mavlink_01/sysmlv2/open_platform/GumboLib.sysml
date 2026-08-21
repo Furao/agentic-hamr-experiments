@@ -70,7 +70,8 @@ package GumboLib {
 
       def valid_ipv4_length(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         size(aframe) == 1600 and
-        (two_bytes_to_u16_be(aframe#(16), aframe#(17)) <= 9000[u16]);
+        (two_bytes_to_u16_be(aframe#(16), aframe#(17)) >= 20[u16]) and
+        (two_bytes_to_u16_be(aframe#(16), aframe#(17)) <= 1586[u16]);
 
       def valid_ipv4_protocol(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         size(aframe) == 1600 and
@@ -145,8 +146,21 @@ package GumboLib {
       def valid_ipv4_tcp(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         frame_is_wellformed_eth2(aframe) and frame_has_ipv4(aframe) and wellformed_ipv4_frame(aframe) and ipv4_is_tcp(aframe);
 
+      def udp_length(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Unsigned_16 :=
+        two_bytes_to_u16_be(aframe#(38), aframe#(39));
+
+      def udp_length_has_header(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
+        udp_length(aframe) >= 8[u16];
+
+      def udp_length_matches_ipv4(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
+        udp_length(aframe) == two_bytes_to_u16_be(aframe#(16), aframe#(17)) - 20[u16];
+
+      def wellformed_udp_segment(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
+        udp_length_has_header(aframe) and udp_length_matches_ipv4(aframe);
+
       def valid_ipv4_udp(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
-        frame_is_wellformed_eth2(aframe) and frame_has_ipv4(aframe) and wellformed_ipv4_frame(aframe) and ipv4_is_udp(aframe);
+        frame_is_wellformed_eth2(aframe) and frame_has_ipv4(aframe) and wellformed_ipv4_frame(aframe) and
+        ipv4_is_udp(aframe) and wellformed_udp_segment(aframe);
 
       def valid_ipv4_tcp_port(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         valid_ipv4_tcp(aframe) and frame_has_ipv4_tcp_on_allowed_port_quant(aframe);
@@ -154,10 +168,38 @@ package GumboLib {
       def valid_ipv4_udp_port(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         valid_ipv4_udp(aframe) and udp_is_valid_dst_port(aframe);
 
+      def udp_source_port(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Unsigned_16 :=
+        two_bytes_to_u16_be(aframe#(34), aframe#(35));
+
+      def udp_destination_port(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Unsigned_16 :=
+        two_bytes_to_u16_be(aframe#(36), aframe#(37));
+
+      def udp_payload_length(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Unsigned_16 :=
+        udp_length(aframe) - 8[u16];
+
+      def rx_route_to_mavlink(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
+        valid_ipv4_udp(aframe) and
+        (udp_source_port(aframe) == 14550[u16]) and
+        (udp_destination_port(aframe) == 14562[u16]);
+
+      def rx_direct_udp_allowed(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
+        valid_ipv4_udp_port(aframe) and
+         (udp_source_port(aframe) != 14550[u16]) and
+         (udp_destination_port(aframe) != 14562[u16]);
+
+      def rx_direct_allowed(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
+        valid_arp(aframe) or rx_direct_udp_allowed(aframe);
+
+      def valid_header_payload_pair(pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean :=
+        (pair.header_length == 42[u16]) and
+        (pair.payload_length <= 1558[u16]);
+
+      def frame_matches_header_payload_pair(
+        aframe: open_platform_Data_Model::RawEthernetMessage,
+        pair: open_platform_Data_Model::HeaderPayloadPair): Base_Types::Boolean;
+
       def rx_allow_outbound_frame(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
-        valid_arp(aframe)
-        or valid_ipv4_tcp_port(aframe)
-        or valid_ipv4_udp_port(aframe);
+        rx_direct_allowed(aframe) or rx_route_to_mavlink(aframe);
 
   }*/
 }

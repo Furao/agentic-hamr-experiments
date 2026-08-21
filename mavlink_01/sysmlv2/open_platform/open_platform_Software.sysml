@@ -41,67 +41,80 @@ package open_platform_Software {
 
         language "GUMBO" /*{
 
+        integration
+            guarantee hlr_05_13_direct0_is_allowed: GumboLib::GUMBO__Library::rx_direct_allowed(EthernetFramesRxOut0);
+            guarantee hlr_05_13_direct1_is_allowed: GumboLib::GUMBO__Library::rx_direct_allowed(EthernetFramesRxOut1);
+            guarantee hlr_05_13_direct2_is_allowed: GumboLib::GUMBO__Library::rx_direct_allowed(EthernetFramesRxOut2);
+            guarantee hlr_05_13_direct3_is_allowed: GumboLib::GUMBO__Library::rx_direct_allowed(EthernetFramesRxOut3);
+            guarantee hlr_18_mav0_is_well_sized: GumboLib::GUMBO__Library::valid_header_payload_pair(MavlinkFramesOut0);
+            guarantee hlr_18_mav1_is_well_sized: GumboLib::GUMBO__Library::valid_header_payload_pair(MavlinkFramesOut1);
+            guarantee hlr_18_mav2_is_well_sized: GumboLib::GUMBO__Library::valid_header_payload_pair(MavlinkFramesOut2);
+            guarantee hlr_18_mav3_is_well_sized: GumboLib::GUMBO__Library::valid_header_payload_pair(MavlinkFramesOut3);
+
         compute
-
-            guarantee hlr_05_rx0_can_send_arp:
-            ((HasEvent(EthernetFramesRxIn0) and GumboLib::GUMBO__Library::valid_arp(EthernetFramesRxIn0)) implies 
-                (HasEvent(EthernetFramesRxOut0) and (EthernetFramesRxIn0 == EthernetFramesRxOut0)));
-            guarantee hlr_06_rx0_can_send_ipv4_tcp:
-            ((HasEvent(EthernetFramesRxIn0) and GumboLib::GUMBO__Library::valid_ipv4_tcp_port(EthernetFramesRxIn0)) implies 
-                (HasEvent(EthernetFramesRxOut0) and (EthernetFramesRxIn0 == EthernetFramesRxOut0)));
-            guarantee hlr_13_rx0_can_send_ipv4_udp:
-            ((HasEvent(EthernetFramesRxIn0) and GumboLib::GUMBO__Library::valid_ipv4_udp_port(EthernetFramesRxIn0)) implies 
-                (HasEvent(EthernetFramesRxOut0) and (EthernetFramesRxIn0 == EthernetFramesRxOut0)));
-            guarantee hlr_15_rx0_disallow:
-            (HasEvent(EthernetFramesRxIn0) and not GumboLib::GUMBO__Library::rx_allow_outbound_frame(EthernetFramesRxIn0)) implies 
-                (NoSend(EthernetFramesRxOut0));
+            guarantee hlr_05_rx0_copy_arp:
+              HasEvent(EthernetFramesRxIn0) and GumboLib::GUMBO__Library::valid_arp(EthernetFramesRxIn0) implies
+                HasEvent(EthernetFramesRxOut0) and EthernetFramesRxOut0 == EthernetFramesRxIn0 and NoSend(MavlinkFramesOut0);
+            guarantee hlr_13_rx0_copy_allowed_udp:
+              HasEvent(EthernetFramesRxIn0) and GumboLib::GUMBO__Library::rx_direct_udp_allowed(EthernetFramesRxIn0) implies
+                HasEvent(EthernetFramesRxOut0) and EthernetFramesRxOut0 == EthernetFramesRxIn0 and NoSend(MavlinkFramesOut0);
+            guarantee hlr_18_rx0_route_mavlink:
+              HasEvent(EthernetFramesRxIn0) and GumboLib::GUMBO__Library::rx_route_to_mavlink(EthernetFramesRxIn0) implies
+                NoSend(EthernetFramesRxOut0) and HasEvent(MavlinkFramesOut0) and
+                GumboLib::GUMBO__Library::frame_matches_header_payload_pair(EthernetFramesRxIn0, MavlinkFramesOut0);
+            guarantee hlr_15_rx0_drop_disallowed:
+              HasEvent(EthernetFramesRxIn0) and not GumboLib::GUMBO__Library::rx_allow_outbound_frame(EthernetFramesRxIn0) implies
+                NoSend(EthernetFramesRxOut0) and NoSend(MavlinkFramesOut0);
             guarantee hlr_17_rx0_no_input:
-            (HasEvent(EthernetFramesRxIn0) | NoSend(EthernetFramesRxOut0));
+              not HasEvent(EthernetFramesRxIn0) implies NoSend(EthernetFramesRxOut0) and NoSend(MavlinkFramesOut0);
 
-            guarantee hlr_05_rx1_can_send_arp:
-            ((HasEvent(EthernetFramesRxIn1) and GumboLib::GUMBO__Library::valid_arp(EthernetFramesRxIn1)) implies 
-                (HasEvent(EthernetFramesRxOut1) and (EthernetFramesRxIn1 == EthernetFramesRxOut1)));
-            guarantee hlr_06_rx1_can_send_ipv4_tcp:
-            ((HasEvent(EthernetFramesRxIn1) and GumboLib::GUMBO__Library::valid_ipv4_tcp_port(EthernetFramesRxIn1)) implies 
-                (HasEvent(EthernetFramesRxOut1) and (EthernetFramesRxIn1 == EthernetFramesRxOut1)));
-            guarantee hlr_13_rx1_can_send_ipv4_udp:
-            ((HasEvent(EthernetFramesRxIn1) and GumboLib::GUMBO__Library::valid_ipv4_udp_port(EthernetFramesRxIn1)) implies 
-                (HasEvent(EthernetFramesRxOut1) and (EthernetFramesRxIn1 == EthernetFramesRxOut1)));
-            guarantee hlr_15_rx1_disallow:
-            (HasEvent(EthernetFramesRxIn1) and not GumboLib::GUMBO__Library::rx_allow_outbound_frame(EthernetFramesRxIn1)) implies 
-                (NoSend(EthernetFramesRxOut1));
+            guarantee hlr_05_rx1_copy_arp:
+              HasEvent(EthernetFramesRxIn1) and GumboLib::GUMBO__Library::valid_arp(EthernetFramesRxIn1) implies
+                HasEvent(EthernetFramesRxOut1) and EthernetFramesRxOut1 == EthernetFramesRxIn1 and NoSend(MavlinkFramesOut1);
+            guarantee hlr_13_rx1_copy_allowed_udp:
+              HasEvent(EthernetFramesRxIn1) and GumboLib::GUMBO__Library::rx_direct_udp_allowed(EthernetFramesRxIn1) implies
+                HasEvent(EthernetFramesRxOut1) and EthernetFramesRxOut1 == EthernetFramesRxIn1 and NoSend(MavlinkFramesOut1);
+            guarantee hlr_18_rx1_route_mavlink:
+              HasEvent(EthernetFramesRxIn1) and GumboLib::GUMBO__Library::rx_route_to_mavlink(EthernetFramesRxIn1) implies
+                NoSend(EthernetFramesRxOut1) and HasEvent(MavlinkFramesOut1) and
+                GumboLib::GUMBO__Library::frame_matches_header_payload_pair(EthernetFramesRxIn1, MavlinkFramesOut1);
+            guarantee hlr_15_rx1_drop_disallowed:
+              HasEvent(EthernetFramesRxIn1) and not GumboLib::GUMBO__Library::rx_allow_outbound_frame(EthernetFramesRxIn1) implies
+                NoSend(EthernetFramesRxOut1) and NoSend(MavlinkFramesOut1);
             guarantee hlr_17_rx1_no_input:
-            (HasEvent(EthernetFramesRxIn1) | NoSend(EthernetFramesRxOut1));
+              not HasEvent(EthernetFramesRxIn1) implies NoSend(EthernetFramesRxOut1) and NoSend(MavlinkFramesOut1);
 
-            guarantee hlr_05_rx2_can_send_arp:
-            ((HasEvent(EthernetFramesRxIn2) and GumboLib::GUMBO__Library::valid_arp(EthernetFramesRxIn2)) implies 
-                (HasEvent(EthernetFramesRxOut2) and (EthernetFramesRxIn2 == EthernetFramesRxOut2)));
-            guarantee hlr_06_rx2_can_send_ipv4_tcp:
-            ((HasEvent(EthernetFramesRxIn2) and GumboLib::GUMBO__Library::valid_ipv4_tcp_port(EthernetFramesRxIn2)) implies 
-                (HasEvent(EthernetFramesRxOut2) and (EthernetFramesRxIn2 == EthernetFramesRxOut2)));
-            guarantee hlr_13_rx2_can_send_ipv4_udp:
-            ((HasEvent(EthernetFramesRxIn2) and GumboLib::GUMBO__Library::valid_ipv4_udp_port(EthernetFramesRxIn2)) implies 
-                (HasEvent(EthernetFramesRxOut2) and (EthernetFramesRxIn2 == EthernetFramesRxOut2)));
-            guarantee hlr_15_rx2_disallow:
-            (HasEvent(EthernetFramesRxIn2) and not GumboLib::GUMBO__Library::rx_allow_outbound_frame(EthernetFramesRxIn2)) implies 
-                (NoSend(EthernetFramesRxOut2));
+            guarantee hlr_05_rx2_copy_arp:
+              HasEvent(EthernetFramesRxIn2) and GumboLib::GUMBO__Library::valid_arp(EthernetFramesRxIn2) implies
+                HasEvent(EthernetFramesRxOut2) and EthernetFramesRxOut2 == EthernetFramesRxIn2 and NoSend(MavlinkFramesOut2);
+            guarantee hlr_13_rx2_copy_allowed_udp:
+              HasEvent(EthernetFramesRxIn2) and GumboLib::GUMBO__Library::rx_direct_udp_allowed(EthernetFramesRxIn2) implies
+                HasEvent(EthernetFramesRxOut2) and EthernetFramesRxOut2 == EthernetFramesRxIn2 and NoSend(MavlinkFramesOut2);
+            guarantee hlr_18_rx2_route_mavlink:
+              HasEvent(EthernetFramesRxIn2) and GumboLib::GUMBO__Library::rx_route_to_mavlink(EthernetFramesRxIn2) implies
+                NoSend(EthernetFramesRxOut2) and HasEvent(MavlinkFramesOut2) and
+                GumboLib::GUMBO__Library::frame_matches_header_payload_pair(EthernetFramesRxIn2, MavlinkFramesOut2);
+            guarantee hlr_15_rx2_drop_disallowed:
+              HasEvent(EthernetFramesRxIn2) and not GumboLib::GUMBO__Library::rx_allow_outbound_frame(EthernetFramesRxIn2) implies
+                NoSend(EthernetFramesRxOut2) and NoSend(MavlinkFramesOut2);
             guarantee hlr_17_rx2_no_input:
-            (HasEvent(EthernetFramesRxIn2) | NoSend(EthernetFramesRxOut2));
+              not HasEvent(EthernetFramesRxIn2) implies NoSend(EthernetFramesRxOut2) and NoSend(MavlinkFramesOut2);
 
-            guarantee hlr_05_rx3_can_send_arp:
-            ((HasEvent(EthernetFramesRxIn3) and GumboLib::GUMBO__Library::valid_arp(EthernetFramesRxIn3)) implies 
-                (HasEvent(EthernetFramesRxOut3) and (EthernetFramesRxIn3 == EthernetFramesRxOut3)));
-            guarantee hlr_06_rx3_can_send_ipv4_tcp:
-            ((HasEvent(EthernetFramesRxIn3) and GumboLib::GUMBO__Library::valid_ipv4_tcp_port(EthernetFramesRxIn3)) implies 
-                (HasEvent(EthernetFramesRxOut3) and (EthernetFramesRxIn3 == EthernetFramesRxOut3)));
-            guarantee hlr_13_rx3_can_send_ipv4_udp:
-            ((HasEvent(EthernetFramesRxIn3) and GumboLib::GUMBO__Library::valid_ipv4_udp_port(EthernetFramesRxIn3)) implies 
-                (HasEvent(EthernetFramesRxOut3) and (EthernetFramesRxIn3 == EthernetFramesRxOut3)));
-            guarantee hlr_15_rx3_disallow:
-            (HasEvent(EthernetFramesRxIn3) and not GumboLib::GUMBO__Library::rx_allow_outbound_frame(EthernetFramesRxIn3)) implies 
-                (NoSend(EthernetFramesRxOut3));
+            guarantee hlr_05_rx3_copy_arp:
+              HasEvent(EthernetFramesRxIn3) and GumboLib::GUMBO__Library::valid_arp(EthernetFramesRxIn3) implies
+                HasEvent(EthernetFramesRxOut3) and EthernetFramesRxOut3 == EthernetFramesRxIn3 and NoSend(MavlinkFramesOut3);
+            guarantee hlr_13_rx3_copy_allowed_udp:
+              HasEvent(EthernetFramesRxIn3) and GumboLib::GUMBO__Library::rx_direct_udp_allowed(EthernetFramesRxIn3) implies
+                HasEvent(EthernetFramesRxOut3) and EthernetFramesRxOut3 == EthernetFramesRxIn3 and NoSend(MavlinkFramesOut3);
+            guarantee hlr_18_rx3_route_mavlink:
+              HasEvent(EthernetFramesRxIn3) and GumboLib::GUMBO__Library::rx_route_to_mavlink(EthernetFramesRxIn3) implies
+                NoSend(EthernetFramesRxOut3) and HasEvent(MavlinkFramesOut3) and
+                GumboLib::GUMBO__Library::frame_matches_header_payload_pair(EthernetFramesRxIn3, MavlinkFramesOut3);
+            guarantee hlr_15_rx3_drop_disallowed:
+              HasEvent(EthernetFramesRxIn3) and not GumboLib::GUMBO__Library::rx_allow_outbound_frame(EthernetFramesRxIn3) implies
+                NoSend(EthernetFramesRxOut3) and NoSend(MavlinkFramesOut3);
             guarantee hlr_17_rx3_no_input:
-            (HasEvent(EthernetFramesRxIn3) | NoSend(EthernetFramesRxOut3));
+              not HasEvent(EthernetFramesRxIn3) implies NoSend(EthernetFramesRxOut3) and NoSend(MavlinkFramesOut3);
         }*/
     }
 
