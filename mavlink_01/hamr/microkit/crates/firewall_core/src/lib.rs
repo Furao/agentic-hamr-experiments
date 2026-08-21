@@ -22,6 +22,7 @@ pub enum PacketType {
 pub enum Ipv4ProtoPacket {
     Tcp(TcpRepr),
     Udp(UdpRepr),
+    InvalidUdp,
     HopByHop,
     Icmp,
     Igmp,
@@ -59,6 +60,7 @@ impl EthFrame {
             frame@.len() >= ARP_TOTAL
         ensures
             valid_arp_frame(frame) == res_is_arp(r),
+            valid_ipv4_frame(frame) == res_is_ipv4(r),
             valid_ipv6_frame(frame) == res_is_ipv6(r),
             valid_tcp_frame(frame) == res_is_tcp(r),
             valid_udp_frame(frame) == res_is_udp(r),
@@ -66,6 +68,7 @@ impl EthFrame {
             valid_udp_frame(frame) ==> udp_port_bytes_match(frame, r),
             valid_udp_frame(frame) ==> udp_source_port_bytes_match(frame, r),
             valid_udp_frame(frame) ==> udp_length_bytes_match(frame, r),
+            valid_ipv4_frame(frame) ==> ipv4_length_bytes_match(frame, r),
     {
         let header = EthernetRepr::parse(slice_subrange(frame, 0, EthernetRepr::SIZE))?;
         let eth_type = match header.ethertype {
@@ -81,11 +84,16 @@ impl EthFrame {
                         slice_subrange(frame, IPV4_TOTAL, TCP_TOTAL),
                     )),
                     IpProtocol::Udp => {
-                        let udp = UdpRepr::parse(slice_subrange(frame, IPV4_TOTAL, UDP_TOTAL))?;
-                        if udp.length != ip.length - Ipv4Repr::SIZE as u16 {
-                            return None;
+                        match UdpRepr::parse(slice_subrange(frame, IPV4_TOTAL, UDP_TOTAL)) {
+                            Some(udp) => {
+                                if udp.length == ip.length - Ipv4Repr::SIZE as u16 {
+                                    Ipv4ProtoPacket::Udp(udp)
+                                } else {
+                                    Ipv4ProtoPacket::InvalidUdp
+                                }
+                            },
+                            None => Ipv4ProtoPacket::InvalidUdp,
                         }
-                        Ipv4ProtoPacket::Udp(udp)
                     },
                     IpProtocol::HopByHop => Ipv4ProtoPacket::HopByHop,
                     IpProtocol::Icmp => Ipv4ProtoPacket::Icmp,

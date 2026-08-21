@@ -23,13 +23,25 @@ Project: open_platform | Profile: audited | Updated: 2026-08-21
 | ChangeExec(CR-01).W2-gate | done | 2026-08-21 | 12 tests pass; application and GUMBOX coverage 100%; firewall_core 40 and RxFirewall 21 Verus obligations verified with 0 errors |
 | ChangeExec(CR-01).AP1-W2 | done | 2026-08-21 | Developer approved the RxFirewall wave and continuation to W3 |
 | ChangeExec(CR-01).W3 | in-progress | 2026-08-21 | Running MavlinkFirewall CompDev followed by whole-system and hardware verification |
-| CompDev(seL4_MavlinkFirewall_MavlinkFirewall) | in-progress | 2026-08-21 | W3 implementation and coverage complete; awaiting CompDev.AP1 |
+| CompDev(seL4_MavlinkFirewall_MavlinkFirewall) | done | 2026-08-21 | W3 implementation, tests, full coverage, and Verus verification approved |
 | CompDev(seL4_MavlinkFirewall_MavlinkFirewall).1 | done | 2026-08-21 | Model and generated scaffold inspected; contract/code boundary inconsistency found before implementation |
 | CompDev(seL4_MavlinkFirewall_MavlinkFirewall).2-loop1 | done | 2026-08-21 | Contract loop-back resolved; implemented fail-closed generated-policy check and exact fixed-array reconstruction |
 | CompDev(seL4_MavlinkFirewall_MavlinkFirewall).3 | done | 2026-08-21 | Added 10 manual, GUMBOX, property, and specification-audit tests covering framing, blacklist, reconstruction, and all lanes |
 | CompDev(seL4_MavlinkFirewall_MavlinkFirewall).4 | done | 2026-08-21 | All tests pass; initialize/timeTriggered 100%; GUMBOX 36/36 functions and 240/240 lines covered |
 | CompDev(seL4_MavlinkFirewall_MavlinkFirewall).5 | done | 2026-08-21 | Coverage iteration added initialization and per-lane malformed GUMBOX cases; no remaining gaps |
-| CompDev(seL4_MavlinkFirewall_MavlinkFirewall).AP1 | pending | 2026-08-21 | Awaiting approval of complete application and GUMBOX coverage |
+| CompDev(seL4_MavlinkFirewall_MavlinkFirewall).AP1 | done | 2026-08-21 | Developer approved 10 passing tests, 100% application coverage, and 36/36 functions plus 240/240 GUMBOX lines |
+| CompDev(seL4_MavlinkFirewall_MavlinkFirewall).6 | done | 2026-08-21 | SYSTEM_MAKEFILE=custom.mk make verus: 14 verified, 0 errors |
+| CompDev(seL4_MavlinkFirewall_MavlinkFirewall).7 | done | 2026-08-21 | No verification failures; generated-policy/reconstruction boundary discharges all component contracts |
+| CompDev(seL4_MavlinkFirewall_MavlinkFirewall).AP2 | done | 2026-08-21 | Developer approved 14 verified/0 errors; filter_and_reconstruct boundary has exact reconstruction, allow-equivalence, and IPv4/UDP postconditions |
+| SysGUMBOSysSpecCheck-W3 | awaiting-approval | 2026-08-21 | Regenerated HLR-19 proof passes after strengthened HLR-18 handshake; awaiting property review |
+| SysGUMBOSysSpecCheck-W3.1 | done | 2026-08-21 | Existing five-thread composition and deployment-order schema remain current |
+| SysGUMBOSysSpecCheck-W3.2 | done | 2026-08-21 | Existing four-lane HLR-19 prohibited-command absence property remains traced to system requirement |
+| SysGUMBOSysSpecCheck-W3.3 | done | 2026-08-21 | Revised model type-checks Well-formed |
+| SysGUMBOSysSpecCheck-W3.4 | done | 2026-08-21 | W3 regeneration refreshed system proof VCs for strengthened HLR-18 contracts |
+| SysGUMBOSysSpecCheck-W3.5 | done | 2026-08-21 | sys_mavlink_firewall_proof: 21 verified, 0 errors |
+| SysGUMBOSysSpecCheck-W3.6 | done | 2026-08-21 | No proof iteration required |
+| SysGUMBOSysSpecCheck-W3.AP1 | pending | 2026-08-21 | Awaiting developer approval of unchanged HLR-19 intent and refreshed proof evidence |
+| ChangeExec(CR-01).W3-aggregate | in-progress | 2026-08-21 | Rx/Mav/Tx tests pass; Rx 21, Mav 14, Tx 16 and system 21 verified; driver tests/Verus require SEL4_INCLUDE_DIRS or SEL4_PREFIX |
 | CompGUMBOSpec(MavlinkFirewall)-W3-loop1 | done | 2026-08-21 | Strengthened HLR-18 Rx/Mav handshake and MAVLink well-formedness with valid header and declared-length agreement; approved |
 | CompGUMBOSpec(MavlinkFirewall)-W3-loop1.1 | done | 2026-08-21 | Added valid_ipv4_udp_header_payload_pair and applied it to Rx guarantees, Mav input assumptions, and MAVLink well-formedness |
 | CompGUMBOSpec(MavlinkFirewall)-W3-loop1.2 | done | 2026-08-21 | sireum hamr sysml tipe reports Well-formed |
