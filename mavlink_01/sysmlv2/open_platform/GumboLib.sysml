@@ -20,53 +20,53 @@ package GumboLib {
         byte2.toU32 * 65536[u32] + byte1.toU32 * 256[u32] + byte0.toU32;
 
       def frame_is_wellformed_eth2(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
-        valid_frame_ethertype(aframe) & valid_frame_dst_addr(aframe);
+        valid_frame_ethertype(aframe) and valid_frame_dst_addr(aframe);
 
       def valid_frame_ethertype(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         frame_has_ipv4(aframe) | frame_has_arp(aframe) | frame_has_ipv6(aframe);
 
       def valid_frame_dst_addr(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         size(aframe) == 1600 and
-        ( not ((aframe#(0) == 0[u8]) &
-        (aframe#(1) == 0[u8]) &
-        (aframe#(2) == 0[u8]) &
-        (aframe#(3) == 0[u8]) &
-        (aframe#(4) == 0[u8]) &
+        ( not ((aframe#(0) == 0[u8]) and
+        (aframe#(1) == 0[u8]) and
+        (aframe#(2) == 0[u8]) and
+        (aframe#(3) == 0[u8]) and
+        (aframe#(4) == 0[u8]) and
         (aframe#(5) == 0[u8])));
 
       def frame_has_ipv4(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         size(aframe) == 1600 and
-        (aframe#(12) == 8[u8] & aframe#(13) == 0[u8]);
+        (aframe#(12) == 8[u8] and aframe#(13) == 0[u8]);
 
       def frame_has_ipv6(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         size(aframe) == 1600 and
-        (aframe#(12) == 134[u8] & aframe#(13) == 221[u8]);
+        (aframe#(12) == 134[u8] and aframe#(13) == 221[u8]);
 
       def frame_has_arp(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         size(aframe) == 1600 and
-        (aframe#(12) == 8[u8] & aframe#(13) == 6[u8]);
+        (aframe#(12) == 8[u8] and aframe#(13) == 6[u8]);
 
       def arp_has_ipv4(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         size(aframe) == 1600 and
-        (aframe#(16) == 8[u8] & aframe#(17) == 0[u8]);
+        (aframe#(16) == 8[u8] and aframe#(17) == 0[u8]);
 
       def arp_has_ipv6(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         size(aframe) == 1600 and
-        (aframe#(16) == 134[u8] & aframe#(17) == 221[u8]);
+        (aframe#(16) == 134[u8] and aframe#(17) == 221[u8]);
 
       def valid_arp_ptype(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         arp_has_ipv4(aframe) | arp_has_ipv6(aframe);
 
       def valid_arp_op(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         size(aframe) == 1600 and
-        (aframe#(20) == 0[u8] & (aframe#(21) == 1[u8] | aframe#(21) == 2[u8]));
+        (aframe#(20) == 0[u8] and (aframe#(21) == 1[u8] | aframe#(21) == 2[u8]));
 
       def valid_arp_htype(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         size(aframe) == 1600 and
-        (aframe#(14) == 0[u8] & aframe#(15) == 1[u8]);
+        (aframe#(14) == 0[u8] and aframe#(15) == 1[u8]);
 
       def wellformed_arp_frame(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
-        valid_arp_op(aframe) & valid_arp_htype(aframe) & valid_arp_ptype(aframe);
+        valid_arp_op(aframe) and valid_arp_htype(aframe) and valid_arp_ptype(aframe);
 
       def valid_ipv4_length(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         size(aframe) == 1600 and
@@ -92,18 +92,18 @@ package GumboLib {
         (aframe#(14) == 69[u8]);
 
       def wellformed_ipv4_frame(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
-        valid_ipv4_protocol(aframe) & valid_ipv4_length(aframe) & valid_ipv4_vers_ihl(aframe);
+        valid_ipv4_protocol(aframe) and valid_ipv4_length(aframe) and valid_ipv4_vers_ihl(aframe);
 
       // TxFirewall
 
       def valid_ipv6(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
-        frame_is_wellformed_eth2(aframe) & frame_has_ipv6(aframe);
+        frame_is_wellformed_eth2(aframe) and frame_has_ipv6(aframe);
 
       def valid_arp(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
-        frame_is_wellformed_eth2(aframe) & frame_has_arp(aframe) & wellformed_arp_frame(aframe);
+        frame_is_wellformed_eth2(aframe) and frame_has_arp(aframe) and wellformed_arp_frame(aframe);
 
       def valid_ipv4(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
-        frame_is_wellformed_eth2(aframe) & frame_has_ipv4(aframe) & wellformed_ipv4_frame(aframe);
+        frame_is_wellformed_eth2(aframe) and frame_has_ipv4(aframe) and wellformed_ipv4_frame(aframe);
 
       def ipv4_length(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Unsigned_16 :=
         two_bytes_to_u16_le(aframe#(16),aframe#(17));
@@ -143,21 +143,21 @@ package GumboLib {
           -> exists {in i; UDP_ALLOWED_PORTS()#(i) == two_bytes_to_u16_be(aframe#(36), aframe#(37))});
 
       def valid_ipv4_tcp(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
-        frame_is_wellformed_eth2(aframe) & frame_has_ipv4(aframe) & wellformed_ipv4_frame(aframe) & ipv4_is_tcp(aframe);
+        frame_is_wellformed_eth2(aframe) and frame_has_ipv4(aframe) and wellformed_ipv4_frame(aframe) and ipv4_is_tcp(aframe);
 
       def valid_ipv4_udp(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
-        frame_is_wellformed_eth2(aframe) & frame_has_ipv4(aframe) & wellformed_ipv4_frame(aframe) & ipv4_is_udp(aframe);
+        frame_is_wellformed_eth2(aframe) and frame_has_ipv4(aframe) and wellformed_ipv4_frame(aframe) and ipv4_is_udp(aframe);
 
       def valid_ipv4_tcp_port(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
-        valid_ipv4_tcp(aframe) & frame_has_ipv4_tcp_on_allowed_port_quant(aframe);
+        valid_ipv4_tcp(aframe) and frame_has_ipv4_tcp_on_allowed_port_quant(aframe);
 
       def valid_ipv4_udp_port(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
-        valid_ipv4_udp(aframe) & udp_is_valid_dst_port(aframe);
+        valid_ipv4_udp(aframe) and udp_is_valid_dst_port(aframe);
 
       def rx_allow_outbound_frame(aframe: open_platform_Data_Model::RawEthernetMessage): Base_Types::Boolean :=
         valid_arp(aframe)
-        | valid_ipv4_tcp_port(aframe)
-        | valid_ipv4_udp_port(aframe);
+        or valid_ipv4_tcp_port(aframe)
+        or valid_ipv4_udp_port(aframe);
 
   }*/
 }

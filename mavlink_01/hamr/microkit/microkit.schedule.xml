@@ -9,5 +9,4 @@
   <domain name="domain_4" length="300" /> <!-- seL4_LowLevelEthernetDriver_LowLevelEthernetDriver_MON -->
   <domain name="domain_1" length="30" /> <!-- pacer -->
   <domain name="domain_5" length="300" /> <!-- seL4_RxFirewall_RxFirewall_MON -->
-  <domain name="domain_0" length="330" /> <!-- padding -->
 </domain_schedule>

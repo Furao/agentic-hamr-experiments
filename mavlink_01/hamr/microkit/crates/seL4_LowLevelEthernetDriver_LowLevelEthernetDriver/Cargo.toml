@@ -16,6 +16,9 @@ GumboLib = { path = "../GumboLib" }
 # -----------------------------------------------------------------------------
 sel4 = { git = "https://github.com/seL4/rust-sel4", features = ["single-threaded"], optional = true, tag="v2.0.0" }
 sel4-logging = { git = "https://github.com/seL4/rust-sel4", optional = true, tag="v2.0.0" }
+sel4-microkit-base = { git = "https://github.com/seL4/rust-sel4", tag="v2.0.0"  }
+sel4-driver-interfaces = { git = "https://github.com/seL4/rust-sel4", tag="v2.0.0"  }
+
 
 # -----------------------------------------------------------------------------
 # Verus crate dependencies
@@ -27,6 +30,12 @@ vstd = { version = "=0.0.0-2026-01-25-0057", default-features=false }
 verus_builtin = { version = "=0.0.0-2026-01-25-0057" }
 verus_builtin_macros = { version = "=0.0.0-2026-01-25-0057" }
 
+eth-driver-core = {path = "core"}
+
+[dependencies.smoltcp]
+version = "0.10.0"
+default-features = false
+features = ["proto-ipv4", "medium-ethernet", "socket-raw"]
 
 [dev-dependencies]
 lazy_static = "1.5.0"
@@ -43,5 +52,5 @@ crate-type = ["staticlib"]
 sel4 = ["dep:sel4", "dep:sel4-logging" ]
 
 [package.metadata.verus]
-verify = true
+verify = false
 

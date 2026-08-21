@@ -67,7 +67,7 @@ pub fn three_bytes_to_u32(
 
 pub fn frame_is_wellformed_eth2(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
-  valid_frame_ethertype(aframe) & valid_frame_dst_addr(aframe)
+  valid_frame_ethertype(aframe) && valid_frame_dst_addr(aframe)
 }
 
 pub fn valid_frame_ethertype(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
@@ -79,47 +79,47 @@ pub fn valid_frame_ethertype(aframe: open_platform_Data_Model::RawEthernetMessag
 pub fn valid_frame_dst_addr(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
   (aframe.len() == 1600) &&
-    !((aframe[0] == 0u8) &
-      (aframe[1] == 0u8) &
-      (aframe[2] == 0u8) &
-      (aframe[3] == 0u8) &
-      (aframe[4] == 0u8) &
+    !((aframe[0] == 0u8) &&
+      (aframe[1] == 0u8) &&
+      (aframe[2] == 0u8) &&
+      (aframe[3] == 0u8) &&
+      (aframe[4] == 0u8) &&
       (aframe[5] == 0u8))
 }
 
 pub fn frame_has_ipv4(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
   (aframe.len() == 1600) &&
-    (aframe[12] == 8u8) &
-      (aframe[13] == 0u8)
+    ((aframe[12] == 8u8) &&
+      (aframe[13] == 0u8))
 }
 
 pub fn frame_has_ipv6(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
   (aframe.len() == 1600) &&
-    (aframe[12] == 134u8) &
-      (aframe[13] == 221u8)
+    ((aframe[12] == 134u8) &&
+      (aframe[13] == 221u8))
 }
 
 pub fn frame_has_arp(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
   (aframe.len() == 1600) &&
-    (aframe[12] == 8u8) &
-      (aframe[13] == 6u8)
+    ((aframe[12] == 8u8) &&
+      (aframe[13] == 6u8))
 }
 
 pub fn arp_has_ipv4(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
   (aframe.len() == 1600) &&
-    (aframe[16] == 8u8) &
-      (aframe[17] == 0u8)
+    ((aframe[16] == 8u8) &&
+      (aframe[17] == 0u8))
 }
 
 pub fn arp_has_ipv6(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
   (aframe.len() == 1600) &&
-    (aframe[16] == 134u8) &
-      (aframe[17] == 221u8)
+    ((aframe[16] == 134u8) &&
+      (aframe[17] == 221u8))
 }
 
 pub fn valid_arp_ptype(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
@@ -130,21 +130,21 @@ pub fn valid_arp_ptype(aframe: open_platform_Data_Model::RawEthernetMessage) -> 
 pub fn valid_arp_op(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
   (aframe.len() == 1600) &&
-    (aframe[20] == 0u8) &
-      ((aframe[21] == 1u8) |
+    ((aframe[20] == 0u8) &&
+      (aframe[21] == 1u8) |
         (aframe[21] == 2u8))
 }
 
 pub fn valid_arp_htype(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
   (aframe.len() == 1600) &&
-    (aframe[14] == 0u8) &
-      (aframe[15] == 1u8)
+    ((aframe[14] == 0u8) &&
+      (aframe[15] == 1u8))
 }
 
 pub fn wellformed_arp_frame(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
-  valid_arp_op(aframe) & valid_arp_htype(aframe) &
+  valid_arp_op(aframe) && valid_arp_htype(aframe) &&
     valid_arp_ptype(aframe)
 }
 
@@ -177,24 +177,24 @@ pub fn valid_ipv4_vers_ihl(aframe: open_platform_Data_Model::RawEthernetMessage)
 
 pub fn wellformed_ipv4_frame(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
-  valid_ipv4_protocol(aframe) & valid_ipv4_length(aframe) &
+  valid_ipv4_protocol(aframe) && valid_ipv4_length(aframe) &&
     valid_ipv4_vers_ihl(aframe)
 }
 
 pub fn valid_ipv6(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
-  frame_is_wellformed_eth2(aframe) & frame_has_ipv6(aframe)
+  frame_is_wellformed_eth2(aframe) && frame_has_ipv6(aframe)
 }
 
 pub fn valid_arp(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
-  frame_is_wellformed_eth2(aframe) & frame_has_arp(aframe) &
+  frame_is_wellformed_eth2(aframe) && frame_has_arp(aframe) &&
     wellformed_arp_frame(aframe)
 }
 
 pub fn valid_ipv4(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
-  frame_is_wellformed_eth2(aframe) & frame_has_ipv4(aframe) &
+  frame_is_wellformed_eth2(aframe) && frame_has_ipv4(aframe) &&
     wellformed_ipv4_frame(aframe)
 }
 
@@ -259,31 +259,31 @@ pub fn udp_is_valid_dst_port(aframe: open_platform_Data_Model::RawEthernetMessag
 
 pub fn valid_ipv4_tcp(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
-  frame_is_wellformed_eth2(aframe) & frame_has_ipv4(aframe) &
-    wellformed_ipv4_frame(aframe) &
+  frame_is_wellformed_eth2(aframe) && frame_has_ipv4(aframe) &&
+    wellformed_ipv4_frame(aframe) &&
     ipv4_is_tcp(aframe)
 }
 
 pub fn valid_ipv4_udp(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
-  frame_is_wellformed_eth2(aframe) & frame_has_ipv4(aframe) &
-    wellformed_ipv4_frame(aframe) &
+  frame_is_wellformed_eth2(aframe) && frame_has_ipv4(aframe) &&
+    wellformed_ipv4_frame(aframe) &&
     ipv4_is_udp(aframe)
 }
 
 pub fn valid_ipv4_tcp_port(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
-  valid_ipv4_tcp(aframe) & frame_has_ipv4_tcp_on_allowed_port_quant(aframe)
+  valid_ipv4_tcp(aframe) && frame_has_ipv4_tcp_on_allowed_port_quant(aframe)
 }
 
 pub fn valid_ipv4_udp_port(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
-  valid_ipv4_udp(aframe) & udp_is_valid_dst_port(aframe)
+  valid_ipv4_udp(aframe) && udp_is_valid_dst_port(aframe)
 }
 
 pub fn rx_allow_outbound_frame(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
 {
-  valid_arp(aframe) | valid_ipv4_tcp_port(aframe) |
+  valid_arp(aframe) || valid_ipv4_tcp_port(aframe) ||
     valid_ipv4_udp_port(aframe)
 }
 // END MARKER GUMBO RUST MARKER
@@ -337,11 +337,11 @@ verus! {
   pub open spec fn valid_frame_dst_addr_spec(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
   {
     (aframe.len() == 1600) &&
-      !((((((aframe[0] == 0u8) &&
-        (aframe[1] == 0u8)) &&
-        (aframe[2] == 0u8)) &&
-        (aframe[3] == 0u8)) &&
-        (aframe[4] == 0u8)) &&
+      !((aframe[0] == 0u8) &&
+        (aframe[1] == 0u8) &&
+        (aframe[2] == 0u8) &&
+        (aframe[3] == 0u8) &&
+        (aframe[4] == 0u8) &&
         (aframe[5] == 0u8))
   }
 
@@ -402,7 +402,7 @@ verus! {
 
   pub open spec fn wellformed_arp_frame_spec(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
   {
-    (valid_arp_op_spec(aframe) && valid_arp_htype_spec(aframe)) &&
+    valid_arp_op_spec(aframe) && valid_arp_htype_spec(aframe) &&
       valid_arp_ptype_spec(aframe)
   }
 
@@ -435,7 +435,7 @@ verus! {
 
   pub open spec fn wellformed_ipv4_frame_spec(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
   {
-    (valid_ipv4_protocol_spec(aframe) && valid_ipv4_length_spec(aframe)) &&
+    valid_ipv4_protocol_spec(aframe) && valid_ipv4_length_spec(aframe) &&
       valid_ipv4_vers_ihl_spec(aframe)
   }
 
@@ -446,13 +446,13 @@ verus! {
 
   pub open spec fn valid_arp_spec(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
   {
-    (frame_is_wellformed_eth2_spec(aframe) && frame_has_arp_spec(aframe)) &&
+    frame_is_wellformed_eth2_spec(aframe) && frame_has_arp_spec(aframe) &&
       wellformed_arp_frame_spec(aframe)
   }
 
   pub open spec fn valid_ipv4_spec(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
   {
-    (frame_is_wellformed_eth2_spec(aframe) && frame_has_ipv4_spec(aframe)) &&
+    frame_is_wellformed_eth2_spec(aframe) && frame_has_ipv4_spec(aframe) &&
       wellformed_ipv4_frame_spec(aframe)
   }
 
@@ -517,15 +517,15 @@ verus! {
 
   pub open spec fn valid_ipv4_tcp_spec(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
   {
-    ((frame_is_wellformed_eth2_spec(aframe) && frame_has_ipv4_spec(aframe)) &&
-      wellformed_ipv4_frame_spec(aframe)) &&
+    frame_is_wellformed_eth2_spec(aframe) && frame_has_ipv4_spec(aframe) &&
+      wellformed_ipv4_frame_spec(aframe) &&
       ipv4_is_tcp_spec(aframe)
   }
 
   pub open spec fn valid_ipv4_udp_spec(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
   {
-    ((frame_is_wellformed_eth2_spec(aframe) && frame_has_ipv4_spec(aframe)) &&
-      wellformed_ipv4_frame_spec(aframe)) &&
+    frame_is_wellformed_eth2_spec(aframe) && frame_has_ipv4_spec(aframe) &&
+      wellformed_ipv4_frame_spec(aframe) &&
       ipv4_is_udp_spec(aframe)
   }
 
@@ -541,7 +541,7 @@ verus! {
 
   pub open spec fn rx_allow_outbound_frame_spec(aframe: open_platform_Data_Model::RawEthernetMessage) -> bool
   {
-    (valid_arp_spec(aframe) || valid_ipv4_tcp_port_spec(aframe)) ||
+    valid_arp_spec(aframe) || valid_ipv4_tcp_port_spec(aframe) ||
       valid_ipv4_udp_port_spec(aframe)
   }
   // END MARKER GUMBO VERUS MARKER
