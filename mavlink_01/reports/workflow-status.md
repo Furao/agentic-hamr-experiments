@@ -41,8 +41,9 @@ Project: open_platform | Profile: audited | Updated: 2026-08-21
 | SysGUMBOSysSpecCheck-W3.5 | done | 2026-08-21 | sys_mavlink_firewall_proof: 21 verified, 0 errors |
 | SysGUMBOSysSpecCheck-W3.6 | done | 2026-08-21 | No proof iteration required |
 | SysGUMBOSysSpecCheck-W3.AP1 | done | 2026-08-21 | Developer approved unchanged HLR-19 intent and 21 verified/0 errors evidence |
-| ChangeExec(CR-01).W3-aggregate | in-progress | 2026-08-21 | Rx/Mav/Tx tests pass; Rx 21, Mav 14, Tx 16 and system 21 verified; driver tests/Verus require SEL4_INCLUDE_DIRS or SEL4_PREFIX |
+| ChangeExec(CR-01).W3-aggregate | in-progress | 2026-08-21 | Rx/Mav/Tx tests pass; Rx 21, Mav 14, Tx 16 and system 21 verified; driver AArch64 release build passes, while host tests are incompatible with AArch64 inline assembly and standalone Verus exposes pre-existing logging-macro errors |
 | ChangeExec(CR-01).W3-vmm | done | 2026-08-21 | Added four MavlinkFirewallRx queue APIs to vmm.c; get_FirewallRx now reads the filtered queue for the same lane when its direct Rx queue is empty |
+| ChangeExec(CR-01).W3-image | done | 2026-08-21 | Updated custom.mk for MavlinkFirewall and HeaderPayloadPair queue; ZCU102 debug loader.img built successfully with Microkit SDK 2.2.0-dev (147.98 MiB) |
 | CompGUMBOSpec(MavlinkFirewall)-W3-loop1 | done | 2026-08-21 | Strengthened HLR-18 Rx/Mav handshake and MAVLink well-formedness with valid header and declared-length agreement; approved |
 | CompGUMBOSpec(MavlinkFirewall)-W3-loop1.1 | done | 2026-08-21 | Added valid_ipv4_udp_header_payload_pair and applied it to Rx guarantees, Mav input assumptions, and MAVLink well-formedness |
 | CompGUMBOSpec(MavlinkFirewall)-W3-loop1.2 | done | 2026-08-21 | sireum hamr sysml tipe reports Well-formed |
