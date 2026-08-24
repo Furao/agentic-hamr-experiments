@@ -3,7 +3,7 @@ title: "ConOps – Open Platform"
 version: "1.0-cr01"
 date: "2026-08-21"
 authors: "Developer and HAMR workflow agent"
-status: "Draft for SysPlanAndReq.AP1"
+status: "Approved — CR-01 manual verification completed 2026-08-24"
 security_classification: "Project Internal"
 ---
 
@@ -180,4 +180,3 @@ continues beyond its drift checks.
 | DM-005 | Entity | TxFirewall | Existing outbound network-policy filter. | sends permitted frames to DM-001 |
 | DM-006 | Data | HeaderPayloadPair | Atomic 42-byte header plus sized MAVLink byte array. | produced by DM-002; consumed by DM-003 |
 | DM-007 | Condition | FailClosed | No output unless complete, consistent input is positively allowed. | constrains DM-002 and DM-003 |
-

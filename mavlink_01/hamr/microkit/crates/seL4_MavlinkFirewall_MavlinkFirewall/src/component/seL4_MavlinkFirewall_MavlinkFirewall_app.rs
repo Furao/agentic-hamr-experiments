@@ -90,28 +90,28 @@ verus! {
       match api.get_MavlinkFramesIn0() {
         Some(pair) => match filter_and_reconstruct(pair) {
           Some(frame) => api.put_EthernetFramesRxOut0(frame),
-          None => {},
+          None => log_drop(0),
         },
         None => {},
       }
       match api.get_MavlinkFramesIn1() {
         Some(pair) => match filter_and_reconstruct(pair) {
           Some(frame) => api.put_EthernetFramesRxOut1(frame),
-          None => {},
+          None => log_drop(1),
         },
         None => {},
       }
       match api.get_MavlinkFramesIn2() {
         Some(pair) => match filter_and_reconstruct(pair) {
           Some(frame) => api.put_EthernetFramesRxOut2(frame),
-          None => {},
+          None => log_drop(2),
         },
         None => {},
       }
       match api.get_MavlinkFramesIn3() {
         Some(pair) => match filter_and_reconstruct(pair) {
           Some(frame) => api.put_EthernetFramesRxOut3(frame),
-          None => {},
+          None => log_drop(3),
         },
         None => {},
       }
@@ -157,6 +157,14 @@ verus! {
   pub fn log_info(msg: &str)
   {
     log::info!("{0}", msg);
+  }
+
+  #[verifier::external_body]
+  pub fn log_drop(lane: u8)
+  {
+    log::info!("lane {0} MAVLink message dropped", lane);
+    #[cfg(test)]
+    crate::logging::record_drop(lane);
   }
 
   #[verifier::external_body]

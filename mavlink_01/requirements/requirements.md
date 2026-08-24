@@ -3,6 +3,9 @@
 Version 1.0-cr01 — 2026-08-21. All new or revised requirements trace to
 `CR-01-add-mavlink-firewall`.
 
+[Acceptance record, CR-01, 2026-08-24 — the developer attested that CR-01 was
+manually tested and verified, satisfying the planned REQ-023 manual gate.]
+
 ## System boundary and architecture
 
 | ID | Requirement | Verification |
@@ -57,4 +60,3 @@ Version 1.0-cr01 — 2026-08-21. All new or revised requirements trace to
 
 - `RC_INSPECTA_00-HLR-6`, which allowed whitelisted inbound TCP, is retired by
   CR-01 and is not renumbered or reused.
-

@@ -4,8 +4,8 @@
 |---|---|
 | **Change ID** | CR-01 |
 | **Title** | Add an inbound MAVLink protocol firewall |
-| **Status** | Approved |
-| **Approved by / date** | Developer / 2026-08-21 |
+| **Status** | Executed |
+| **Approved by / date** | Developer / 2026-08-24 (offset-correction revision; original revision approved 2026-08-21) |
 | **Target project** | `mavlink_01` / `open_platform` |
 | **Baseline** | `12d8c412c97450f55b8fa6933714ee1d30c7ded8`; surveyed 2026-08-21 |
 | **Sketch (provenance)** | `updated_reqs.md` |
@@ -42,6 +42,13 @@ model-port, contract, or schedule change is planned for `LowLevelEthernetDriver`
   7. Drop every malformed MAVLink message. Well-formedness covers framing fields and
      declared message length only, not CRC or MAVLink 2 signatures.
   8. Remove the prior inbound TCP allowance; all inbound TCP is blocked.
+- Developer correction received through `updated_reqs.md` on 2026-08-24:
+  HLR-19 command-field offsets are v1 `COMMAND_INT` bytes 33–34, v1
+  `COMMAND_LONG` bytes 34–35, v2 `COMMAND_INT` bytes 37–38, and v2
+  `COMMAND_LONG` bytes 38–39, all relative to the MAVLink payload transported in
+  `HeaderPayloadPair.payload`. This supersedes the four offsets in the originally
+  approved plan and requires contract, generated-policy, implementation test, and
+  proof updates before CR-01 can complete.
 - No rapid-profile assumptions were applied.
 
 ## 3. Baseline (§3)
@@ -79,6 +86,7 @@ model-port, contract, or schedule change is planned for `LowLevelEthernetDriver`
 | 5 | HLR-22 did not define MAVLink well-formedness or malformed behavior. | note | Developer defined framing-fields plus declared-length validation; malformed input is dropped; CRC/signatures are excluded. |
 | 6 | Adding a scheduled thread without a schedule slot would leave deployment incomplete. | impact | Add and validate a `MavlinkFirewall` monitor-domain slot in W1 via SysSchedDef. |
 | 7 | The sketch's MAVLink field offsets and command encoding must be implemented consistently for v1/v2 and both command message IDs. | impact | Encode the sketch rules in contracts and boundary tests before implementation; include truncation cases for every accessed byte. |
+| 8 | The 2026-08-24 `updated_reqs.md` correction moves all four HLR-19 command fields by 24–26 bytes; the current GUMBO library, generated Rust policy, and tests still use the superseded offsets. | impact | Add W4 to revise the source GUMBO predicates, regenerate derived policy/proof artifacts, update MAVLink firewall tests, and rerun component plus whole-system verification. No data type, port, connection, schedule, RxFirewall, TxFirewall, driver, or VMM behavior changes are required. |
 
 No unresolved blocking inconsistency remains.
 
@@ -98,6 +106,7 @@ No unresolved blocking inconsistency remains.
 | Static schedule/deployment | Add the Mavlink monitor domain and retain valid timing/domain coverage. | W1 |
 | Rx Rust implementation and tests | Split/route frames, remove TCP allowance, preserve permitted direct traffic, and test all routing branches. | W2 |
 | Mavlink Rust implementation and tests | Parse v1/v2 framing and length, reject malformed/blacklisted commands, reconstruct allowed frames, and cover boundary cases. | W3 |
+| HLR-19 command-offset policy correction | Revise the four source GUMBO predicates to bytes 33–34, 34–35, 37–38, and 38–39; regenerate derived Rust/specification artifacts; update positive and near-miss tests so the old offsets no longer trigger a drop. | W4 |
 | Whole-system verification and hardware evidence | Run all component tests/coverage, all Verus crates and system proofs, then exercise the ZCU102/Microkit/VMM path manually. | W3/final pass |
 | Change report | Add predicted-vs-actual impact, non-impact evidence, and per-commit details. | ChangeExec.5 |
 
@@ -110,6 +119,8 @@ No unresolved blocking inconsistency remains.
 | VMM hand-written C implementation | The filtered path reconstructs the existing `RawEthernetMessage` consumed by the VMM. Only model wiring/generated glue may change; no `hamr/microkit/vmm` source edit is planned. |
 | Outbound policy and Ethernet driver behavior | Neither depends on inbound MAVLink classification. Whole-system regression tests and hardware traffic confirm separation. |
 | Existing raw/sized Ethernet type semantics | New transport types compose existing bytes without changing the public raw-frame or sized-transmit representations. |
+| Architecture, transport types, ports, connections, and schedule for the 2026-08-24 correction | The correction changes only four byte indices inside the existing HLR-19 predicate; framing, message transport, component deployment, and timing are unchanged. |
+| `RxFirewall` application and contracts | RxFirewall delivers the same atomic header/payload pair and does not inspect the MAVLink command field; the corrected indices are consumed only by MavlinkFirewall policy. |
 
 ## 6. Waves (§5)
 
@@ -118,6 +129,7 @@ No unresolved blocking inconsistency remains.
 | W1 | Establish requirements, types, architecture, contracts, generated scaffolding, and scheduling. | `SysPlanAndReq` (delta); `SysModeling` (delta); `CompGUMBOSpec(component=RxFirewall)`; `CompGUMBOSpec(component=MavlinkFirewall)`; `SysGUMBOIntegrationCheck`; `CodeGen`; `SysSchedDef`; `SysGUMBOSysSpecCheck` | All requirements-level docs; SysML data/software/system files; affected GUMBO; generated data/queue/bridge/Mavlink files; schedule slot/system proofs. | Requirements trace the CR; SysML tipe clean; integration checks non-vacuous and passing; generated scaffold builds; schedule covers the new domain; system VCs generated and discharged. |
 | W2 | Implement the revised RxFirewall routing as a separately reviewed increment. | `CompDev(component=seL4_RxFirewall_RxFirewall)` | Rx application logic, tests/generators/oracles, and verification evidence only; rewoven generated regions already established in W1. | Full Rx application/GUMBOX branch coverage and Verus clean; tests show TCP drop, direct VMM routing, MAVLink split routing, malformed/truncated network drop, lane isolation, and no dual-route output. |
 | W3 | Implement MAVLink filtering and close whole-system and hardware verification. | `CompDev(component=seL4_MavlinkFirewall_MavlinkFirewall)`; `SysGUMBOSysSpecCheck`; `/test-components`; `/verify` | Mavlink application logic, parser helpers, tests/oracles, refreshed system proof and aggregate reports; no driver/Tx implementation deltas. | Full Mavlink application/GUMBOX branch coverage; Verus clean for every crate; system proofs pass; manual ZCU102 test demonstrates allowed v1/v2 traffic passes, all four flash-bootloader variants and malformed inputs drop, non-MAVLink direct traffic passes, TCP drops, and outbound traffic remains functional. |
+| W4 | Correct the four HLR-19 command-field offsets supplied on 2026-08-24 and re-close the affected CR-01 evidence. | `CompGUMBOSpec(component=MavlinkFirewall)` (delta); `CodeGen`; `CompDev(component=seL4_MavlinkFirewall_MavlinkFirewall)`; `SysGUMBOSysSpecCheck`; `/test-components`; `/verify` | `GumboLib.sysml`; generated `GumboLib` and woven GUMBOX/system-proof artifacts; MAVLink firewall fixtures and specification-audit tests; refreshed verification evidence and CR report. | SysML tipe clean; contract audit has no unresolved findings; tests prove all four corrected offsets drop and all four superseded offsets are near-miss allows; application/GUMBOX coverage remains complete; MAVLink and system Verus proofs pass; aggregate component tests and verification pass. |
 
 The ordering creates a type-correct and contract-checked architecture before either
 application implementation is reviewed. Rx routing is then isolated from MAVLink
@@ -133,8 +145,8 @@ All Makefile invocations during execution must be prefixed with
 |---|---|---|
 | ConOps | Add a dated CR-01 revision describing five components, split inbound routing, reconstruction, malformed/blacklisted drop, and TCP removal; update operational scenarios/domain model without rewriting original provenance. | W1 |
 | SysReqs | Add/revise stable requirements for inbound path isolation, MAVLink filtering, whole-system behavior, and hardware acceptance. | W1 |
-| CompReqs | Revise Rx HLR-5/13/15/17, retire HLR-6 without reusing its ID, add/clarify HLR-18/19/21/22, and trace each to CR-01. Preserve Tx requirements unchanged. | W1 |
-| DataDict | Define header/payload arrays, explicit lengths/bounds, atomic pairing, MAVLink-relative indexing, and lossless raw-frame reconstruction. | W1 |
+| CompReqs | Revise Rx HLR-5/13/15/17, retire HLR-6 without reusing its ID, add/clarify HLR-18/19/21/22, and trace each to CR-01; record the corrected HLR-19 byte indices without changing REQ-013/REQ-014 or MAV-003/MAV-004 intent. Preserve Tx requirements unchanged. | W1, W4 |
+| DataDict | Define header/payload arrays, explicit lengths/bounds, atomic pairing, MAVLink-relative indexing, and lossless raw-frame reconstruction; record the four corrected command-field locations. | W1, W4 |
 | Consolidated manual requirements | Reconcile `requirements/manual_reqs.md` with the approved requirements artifacts and cite CR-01. | W1 / ChangeExec.3 sweep |
 
 ## 8. Risks and Open Questions
@@ -144,8 +156,9 @@ All Makefile invocations during execution must be prefixed with
 2. Header parsing must derive the MAVLink start safely from IPv4 IHL and UDP framing;
    the current policy requires IPv4 with no options, but tests must prevent offset and
    truncation errors.
-3. The sketch-provided v1/v2 command offsets and byte order are security-critical;
-   contract examples and boundary tests must lock them down before implementation.
+3. The corrected v1/v2 command offsets and little-endian byte order are
+   security-critical; contract examples and boundary tests must lock down both the
+   corrected offsets and near misses at the superseded offsets.
 4. MAVLink CRC/signature checks are explicitly out of scope, so a correctly framed
    message with invalid authenticity/integrity metadata may pass unless blacklisted.
 5. Manual hardware testing depends on ZCU102, seL4/Microkit images, VM/ArduPilot, and
@@ -167,6 +180,10 @@ No reviewer decision remains open in this draft.
 - MavlinkFirewall drops malformed v1/v2 messages and every specified
   `MAV_CMD_FLASH_BOOTLOADER` `COMMAND_INT`/`COMMAND_LONG`, and losslessly reconstructs
   every well-formed non-blacklisted raw frame.
+- HLR-19 uses exactly v1 `COMMAND_INT` bytes 33–34, v1 `COMMAND_LONG` bytes 34–35,
+  v2 `COMMAND_INT` bytes 37–38, and v2 `COMMAND_LONG` bytes 38–39; regression tests
+  demonstrate that placing 42650 only at the four superseded offsets does not cause
+  a blacklist drop.
 - Both changed components achieve full application/GUMBOX branch coverage and Verus
   verification; the whole-system test and verification passes are clean.
 - Manual ZCU102/Microkit/VMM testing records positive, negative, malformed, four-lane,
@@ -188,4 +205,6 @@ were resolved by the developer on 2026-08-21.
 |---|---|---|---|---|---|
 | — | None | — | — | — | — |
 
-Approved by the developer at the distinct ChangePlan.AP1 approval act on 2026-08-21.
+The original revision was approved by the developer at the distinct ChangePlan.AP1
+approval act on 2026-08-21. The developer approved the material offset-correction
+revision at the distinct ChangePlan.AP1 re-approval act on 2026-08-24.

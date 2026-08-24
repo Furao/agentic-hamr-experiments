@@ -115,25 +115,25 @@ The Mavlink firewall shall drop a frame from an input port if the mavlink messag
 
 - The mavlink protocol is v2 if byte 0 is 0xFD
   - The mavlink message, bytes 7-9, has the ID of CommandInt: 75
-    - The message payload's mav command, bytes 13-14, has MAV_CMD_FLASH_BOOTLOADER: 42650
+    - The message payload's mav command, bytes 37-38, has MAV_CMD_FLASH_BOOTLOADER: 42650
 
 OR
 
 - The mavlink protocol is v2 if byte 0 is 0xFD
   - The mavlink message, bytes 7-9, has the ID of CommandLong: 76
-    - The message payload's mav command, bytes 12-13, has MAV_CMD_FLASH_BOOTLOADER: 42650
+    - The message payload's mav command, bytes 38-39, has MAV_CMD_FLASH_BOOTLOADER: 42650
 
 OR
 
 - The mavlink protocol is v1 if byte 0 is 0xFE
   - The mavlink message, byte 5, has the ID of CommandInt: 75
-    - The message payload's mav command, bytes 9-10, has MAV_CMD_FLASH_BOOTLOADER: 42650
+    - The message payload's mav command, bytes 33-34, has MAV_CMD_FLASH_BOOTLOADER: 42650
 
 OR
 
 - The mavlink protocol is v1 if byte 0 is 0xFE
   - The mavlink message, byte 5, has the ID of CommandLong: 76
-    - The message payload's mav command, bytes 8-9, has MAV_CMD_FLASH_BOOTLOADER: 42650
+    - The message payload's mav command, bytes 34-35, has MAV_CMD_FLASH_BOOTLOADER: 42650
 
 ## Mavlink_firewall: No output on empty input (RC_INSPECTA_00-HLR-21)))
 The Mavlink firewall shall not place any data in an output port when its corresponding input port does not have any data available.

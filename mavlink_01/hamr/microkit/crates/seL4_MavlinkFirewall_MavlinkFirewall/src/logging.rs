@@ -11,6 +11,9 @@ use sel4_logging::{Logger, LoggerBuilder};
 #[cfg(test)]
 use std::sync::Once;
 
+#[cfg(test)]
+use std::sync::Mutex;
+
 const LOG_LEVEL: LevelFilter = {
   // LevelFilter::Off // lowest level of logging
   // LevelFilter::Error
@@ -28,6 +31,19 @@ pub static LOGGER: Logger = LoggerBuilder::const_default()
 
 #[cfg(test)]
 static INIT: Once = Once::new();
+
+#[cfg(test)]
+static DROP_LANES: Mutex<Vec<u8>> = Mutex::new(Vec::new());
+
+#[cfg(test)]
+pub fn record_drop(lane: u8) {
+    DROP_LANES.lock().unwrap().push(lane);
+}
+
+#[cfg(test)]
+pub fn take_drop_lanes() -> Vec<u8> {
+    core::mem::take(&mut *DROP_LANES.lock().unwrap())
+}
 
 pub fn init_logging() {
     #[cfg(all(feature = "sel4", not(test)))]

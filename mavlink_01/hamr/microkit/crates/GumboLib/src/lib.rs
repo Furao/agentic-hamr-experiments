@@ -446,19 +446,19 @@ pub fn mavlink_command_field_present(pair: open_platform_Data_Model::HeaderPaylo
   (implies!(
     mavlink_is_v1(pair) &&
       (mavlink_v1_message_id(pair) == 75u32),
-    (pair.payload_length >= 11u16))) &&
+    (pair.payload_length >= 35u16))) &&
     (implies!(
       mavlink_is_v1(pair) &&
         (mavlink_v1_message_id(pair) == 76u32),
-      (pair.payload_length >= 10u16))) &&
+      (pair.payload_length >= 36u16))) &&
     (implies!(
       mavlink_is_v2(pair) &&
         (mavlink_v2_message_id(pair) == 75u32),
-      (pair.payload_length >= 15u16))) &&
+      (pair.payload_length >= 39u16))) &&
     (implies!(
       mavlink_is_v2(pair) &&
         (mavlink_v2_message_id(pair) == 76u32),
-      (pair.payload_length >= 14u16)))
+      (pair.payload_length >= 40u16)))
 }
 
 pub fn mavlink_wellformed(pair: open_platform_Data_Model::HeaderPayloadPair) -> bool
@@ -477,28 +477,28 @@ pub fn mavlink_v1_command_int_is_flash_bootloader(pair: open_platform_Data_Model
 {
   mavlink_is_v1(pair) &&
     (mavlink_v1_message_id(pair) == 75u32) &&
-    (two_bytes_to_u16_le(pair.payload[9], pair.payload[10]) == 42650u16)
+    (two_bytes_to_u16_le(pair.payload[33], pair.payload[34]) == 42650u16)
 }
 
 pub fn mavlink_v1_command_long_is_flash_bootloader(pair: open_platform_Data_Model::HeaderPayloadPair) -> bool
 {
   mavlink_is_v1(pair) &&
     (mavlink_v1_message_id(pair) == 76u32) &&
-    (two_bytes_to_u16_le(pair.payload[8], pair.payload[9]) == 42650u16)
+    (two_bytes_to_u16_le(pair.payload[34], pair.payload[35]) == 42650u16)
 }
 
 pub fn mavlink_v2_command_int_is_flash_bootloader(pair: open_platform_Data_Model::HeaderPayloadPair) -> bool
 {
   mavlink_is_v2(pair) &&
     (mavlink_v2_message_id(pair) == 75u32) &&
-    (two_bytes_to_u16_le(pair.payload[13], pair.payload[14]) == 42650u16)
+    (two_bytes_to_u16_le(pair.payload[37], pair.payload[38]) == 42650u16)
 }
 
 pub fn mavlink_v2_command_long_is_flash_bootloader(pair: open_platform_Data_Model::HeaderPayloadPair) -> bool
 {
   mavlink_is_v2(pair) &&
     (mavlink_v2_message_id(pair) == 76u32) &&
-    (two_bytes_to_u16_le(pair.payload[12], pair.payload[13]) == 42650u16)
+    (two_bytes_to_u16_le(pair.payload[38], pair.payload[39]) == 42650u16)
 }
 
 pub fn mavlink_is_flash_bootloader_command(pair: open_platform_Data_Model::HeaderPayloadPair) -> bool
@@ -920,16 +920,16 @@ verus! {
   {
     (mavlink_is_v1_spec(pair) &&
       (mavlink_v1_message_id_spec(pair) == 75u32) ==>
-      (pair.payload_length >= 11u16)) &&
+      (pair.payload_length >= 35u16)) &&
       (mavlink_is_v1_spec(pair) &&
         (mavlink_v1_message_id_spec(pair) == 76u32) ==>
-        (pair.payload_length >= 10u16)) &&
+        (pair.payload_length >= 36u16)) &&
       (mavlink_is_v2_spec(pair) &&
         (mavlink_v2_message_id_spec(pair) == 75u32) ==>
-        (pair.payload_length >= 15u16)) &&
+        (pair.payload_length >= 39u16)) &&
       (mavlink_is_v2_spec(pair) &&
         (mavlink_v2_message_id_spec(pair) == 76u32) ==>
-        (pair.payload_length >= 14u16))
+        (pair.payload_length >= 40u16))
   }
 
   pub open spec fn mavlink_wellformed_spec(pair: open_platform_Data_Model::HeaderPayloadPair) -> bool
@@ -948,28 +948,28 @@ verus! {
   {
     mavlink_is_v1_spec(pair) &&
       (mavlink_v1_message_id_spec(pair) == 75u32) &&
-      (two_bytes_to_u16_le_spec(pair.payload[9], pair.payload[10]) == 42650u16)
+      (two_bytes_to_u16_le_spec(pair.payload[33], pair.payload[34]) == 42650u16)
   }
 
   pub open spec fn mavlink_v1_command_long_is_flash_bootloader_spec(pair: open_platform_Data_Model::HeaderPayloadPair) -> bool
   {
     mavlink_is_v1_spec(pair) &&
       (mavlink_v1_message_id_spec(pair) == 76u32) &&
-      (two_bytes_to_u16_le_spec(pair.payload[8], pair.payload[9]) == 42650u16)
+      (two_bytes_to_u16_le_spec(pair.payload[34], pair.payload[35]) == 42650u16)
   }
 
   pub open spec fn mavlink_v2_command_int_is_flash_bootloader_spec(pair: open_platform_Data_Model::HeaderPayloadPair) -> bool
   {
     mavlink_is_v2_spec(pair) &&
       (mavlink_v2_message_id_spec(pair) == 75u32) &&
-      (two_bytes_to_u16_le_spec(pair.payload[13], pair.payload[14]) == 42650u16)
+      (two_bytes_to_u16_le_spec(pair.payload[37], pair.payload[38]) == 42650u16)
   }
 
   pub open spec fn mavlink_v2_command_long_is_flash_bootloader_spec(pair: open_platform_Data_Model::HeaderPayloadPair) -> bool
   {
     mavlink_is_v2_spec(pair) &&
       (mavlink_v2_message_id_spec(pair) == 76u32) &&
-      (two_bytes_to_u16_le_spec(pair.payload[12], pair.payload[13]) == 42650u16)
+      (two_bytes_to_u16_le_spec(pair.payload[38], pair.payload[39]) == 42650u16)
   }
 
   pub open spec fn mavlink_is_flash_bootloader_command_spec(pair: open_platform_Data_Model::HeaderPayloadPair) -> bool

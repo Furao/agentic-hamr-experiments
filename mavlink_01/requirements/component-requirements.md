@@ -2,6 +2,9 @@
 
 CR-01 decomposition of `requirements/requirements.md`.
 
+[Revision, CR-01, 2026-08-24 — corrected HLR-19 command-field offsets from
+`action-requests/CR-01-add-mavlink-firewall/updated_reqs.md`.]
+
 ## Glossary
 
 | Term | Definition |
@@ -30,8 +33,8 @@ CR-01 decomposition of `requirements/requirements.md`.
 |---|---|---|
 | MAV-001 | REQ-011 | Recognize v1 `0xFE` and v2 `0xFD` framing and require all bytes implied by the declared payload length and framing flags. |
 | MAV-002 | REQ-012, REQ-017, REQ-021 | Emit no output for malformed, truncated, oversized, missing, unpaired, or length-inconsistent input. |
-| MAV-003 | REQ-013 | Drop v1/v2 message ID 75 when its command is 42650. |
-| MAV-004 | REQ-014 | Drop v1/v2 message ID 76 when its command is 42650. |
+| MAV-003 | REQ-013 | Drop message ID 75 when its little-endian command is 42650 at `MavlinkPayload` bytes 33–34 for v1 or 37–38 for v2. |
+| MAV-004 | REQ-014 | Drop message ID 76 when its little-endian command is 42650 at `MavlinkPayload` bytes 34–35 for v1 or 38–39 for v2. |
 | MAV-005 | REQ-015 | For each well-formed non-blacklisted input, concatenate the recorded header and MAVLink bytes into an equivalent `RawEthernetMessage` and emit it on the corresponding lane. |
 | MAV-006 | REQ-016 | Do not reject solely because CRC or MAVLink 2 signature bytes are invalid. |
 | MAV-007 | REQ-004 | Preserve lane identity and consume header/payload atomically. |
@@ -52,4 +55,3 @@ CR-01 decomposition of `requirements/requirements.md`.
 | INT-002 | REQ-013, REQ-014 | No blacklisted MAVLink command is present at a VMM inbound port. |
 | INT-003 | REQ-015 | Every MavlinkFirewall output equals the concatenation of the corresponding input header and declared MAVLink bytes. |
 | INT-004 | REQ-020 | The static schedule orders Driver/RxFirewall before MavlinkFirewall/VMM consumption as required by event propagation. |
-

@@ -31,16 +31,29 @@ fn v2(message_id: u8, body_length: u8, signed: bool) -> open_platform_Data_Model
 }
 
 fn flash_v1_int() -> open_platform_Data_Model::HeaderPayloadPair {
-  let mut pair = v1(75, 3); pair.payload[9] = 0x9a; pair.payload[10] = 0xa6; pair
+  let mut pair = v1(75, 27); pair.payload[33] = 0x9a; pair.payload[34] = 0xa6; pair
 }
 fn flash_v1_long() -> open_platform_Data_Model::HeaderPayloadPair {
-  let mut pair = v1(76, 2); pair.payload[8] = 0x9a; pair.payload[9] = 0xa6; pair
+  let mut pair = v1(76, 28); pair.payload[34] = 0x9a; pair.payload[35] = 0xa6; pair
 }
 fn flash_v2_int() -> open_platform_Data_Model::HeaderPayloadPair {
-  let mut pair = v2(75, 3, false); pair.payload[13] = 0x9a; pair.payload[14] = 0xa6; pair
+  let mut pair = v2(75, 27, false); pair.payload[37] = 0x9a; pair.payload[38] = 0xa6; pair
 }
 fn flash_v2_long() -> open_platform_Data_Model::HeaderPayloadPair {
-  let mut pair = v2(76, 2, false); pair.payload[12] = 0x9a; pair.payload[13] = 0xa6; pair
+  let mut pair = v2(76, 28, false); pair.payload[38] = 0x9a; pair.payload[39] = 0xa6; pair
+}
+
+fn flash_at_superseded_v1_int_offset() -> open_platform_Data_Model::HeaderPayloadPair {
+  let mut pair = v1(75, 27); pair.payload[9] = 0x9a; pair.payload[10] = 0xa6; pair
+}
+fn flash_at_superseded_v1_long_offset() -> open_platform_Data_Model::HeaderPayloadPair {
+  let mut pair = v1(76, 28); pair.payload[8] = 0x9a; pair.payload[9] = 0xa6; pair
+}
+fn flash_at_superseded_v2_int_offset() -> open_platform_Data_Model::HeaderPayloadPair {
+  let mut pair = v2(75, 27, false); pair.payload[13] = 0x9a; pair.payload[14] = 0xa6; pair
+}
+fn flash_at_superseded_v2_long_offset() -> open_platform_Data_Model::HeaderPayloadPair {
+  let mut pair = v2(76, 28, false); pair.payload[12] = 0x9a; pair.payload[13] = 0xa6; pair
 }
 
 fn reconstructed(pair: open_platform_Data_Model::HeaderPayloadPair) -> open_platform_Data_Model::RawEthernetMessage {
@@ -67,19 +80,34 @@ mod tests {
   use super::*;
   use serial_test::serial;
 
+  fn run_lane_with_drop_log(
+    lane: usize,
+    pair: Option<open_platform_Data_Model::HeaderPayloadPair>)
+    -> ([Option<open_platform_Data_Model::RawEthernetMessage>; 4], Vec<u8>)
+  {
+    crate::logging::take_drop_lanes();
+    let outputs = run_lane(lane, pair);
+    (outputs, crate::logging::take_drop_lanes())
+  }
+
   #[test] #[serial]
   fn initialization_and_no_input_emit_nothing() {
-    for lane in 0..4 { assert_eq!(run_lane(lane, None), [None; 4]); }
+    for lane in 0..4 {
+      let (outputs, drop_lanes) = run_lane_with_drop_log(lane, None);
+      assert_eq!(outputs, [None; 4]);
+      assert!(drop_lanes.is_empty());
+    }
   }
 
   #[test] #[serial]
   fn allowed_v1_v2_unsigned_and_signed_reconstruct_exactly() {
     for pair in [v1(1, 0), v2(1, 0, false), v2(1, 0, true)] {
       for lane in 0..4 {
-        let outputs = run_lane(lane, Some(pair));
+        let (outputs, drop_lanes) = run_lane_with_drop_log(lane, Some(pair));
         for i in 0..4 {
           assert_eq!(outputs[i], if i == lane { Some(reconstructed(pair)) } else { None });
         }
+        assert!(drop_lanes.is_empty());
       }
     }
   }
@@ -87,7 +115,25 @@ mod tests {
   #[test] #[serial]
   fn all_flash_bootloader_encodings_drop_on_every_lane() {
     for pair in [flash_v1_int(), flash_v1_long(), flash_v2_int(), flash_v2_long()] {
-      for lane in 0..4 { assert_eq!(run_lane(lane, Some(pair)), [None; 4]); }
+      for lane in 0..4 {
+        let (outputs, drop_lanes) = run_lane_with_drop_log(lane, Some(pair));
+        assert_eq!(outputs, [None; 4]);
+        assert_eq!(drop_lanes, vec![lane as u8]);
+      }
+    }
+  }
+
+  #[test] #[serial]
+  fn superseded_command_offsets_are_not_blacklisted() {
+    for pair in [flash_at_superseded_v1_int_offset(), flash_at_superseded_v1_long_offset(),
+                 flash_at_superseded_v2_int_offset(), flash_at_superseded_v2_long_offset()] {
+      for lane in 0..4 {
+        let (outputs, drop_lanes) = run_lane_with_drop_log(lane, Some(pair));
+        for i in 0..4 {
+          assert_eq!(outputs[i], if i == lane { Some(reconstructed(pair)) } else { None });
+        }
+        assert!(drop_lanes.is_empty());
+      }
     }
   }
 
@@ -101,7 +147,9 @@ mod tests {
     let mut bad_header_length = v1(1, 0); bad_header_length.header_length = 41;
     for pair in [wrong_magic, wrong_v1_length, unsupported_v2_flag,
                  truncated_command, bad_udp_length, bad_header_length] {
-      assert_eq!(run_lane(0, Some(pair)), [None; 4]);
+      let (outputs, drop_lanes) = run_lane_with_drop_log(0, Some(pair));
+      assert_eq!(outputs, [None; 4]);
+      assert_eq!(drop_lanes, vec![0]);
     }
   }
 }
@@ -165,6 +213,24 @@ mod specification_audit_tests {
   fn strengthened_precondition_rejects_inconsistent_transport_lengths() {
     let mut pair = v1(1, 0); pair.header[39] += 1;
     assert!(!GUMBOX::compute_CEP_Pre(Some(pair), None, None, None));
+  }
+
+
+  #[test]
+  fn corrected_offsets_are_blacklisted_and_superseded_offsets_are_allowed() {
+    for pair in [flash_v1_int(), flash_v1_long(), flash_v2_int(), flash_v2_long()] {
+      assert!(GUMBOX::compute_CEP_Pre(Some(pair), None, None, None));
+      assert!(GUMBOX::compute_CEP_Post(Some(pair), None, None, None, None, None, None, None));
+      assert!(!GUMBOX::compute_CEP_Post(
+        Some(pair), None, None, None, Some(reconstructed(pair)), None, None, None));
+    }
+    for pair in [flash_at_superseded_v1_int_offset(), flash_at_superseded_v1_long_offset(),
+                 flash_at_superseded_v2_int_offset(), flash_at_superseded_v2_long_offset()] {
+      let frame = reconstructed(pair);
+      assert!(GUMBOX::compute_CEP_Pre(Some(pair), None, None, None));
+      assert!(GUMBOX::compute_CEP_Post(Some(pair), None, None, None, Some(frame), None, None, None));
+      assert!(!GUMBOX::compute_CEP_Post(Some(pair), None, None, None, None, None, None, None));
+    }
   }
 }
 

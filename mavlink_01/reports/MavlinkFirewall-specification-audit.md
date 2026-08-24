@@ -2,7 +2,7 @@
 
 **Component**: `MavlinkFirewall`  
 **Model File**: `sysmlv2/open_platform/open_platform_Software.sysml`, lines 121–198  
-**Date**: 2026-08-21  
+**Date**: 2026-08-24
 **Auditor**: HAMR GUMBO Contract Audit  
 **Classification**: Security-Critical
 
@@ -75,3 +75,26 @@ bytes, inconsistent transport lengths, and cross-lane output. Manual and propert
 tests cover MAVLink v1, unsigned v2, signed v2, malformed magic/length/flags, command
 truncation, all four HLR-19 command encodings, every lane, and exact reconstruction.
 The generated GUMBOX file has 36/36 functions and 240/240 executable lines covered.
+
+### CR-01 W4 offset-correction re-audit (2026-08-24)
+
+The contract and its GUMBO library predicates were re-audited in full mode after the
+developer corrected HLR-19. The v1 `COMMAND_INT`, v1 `COMMAND_LONG`, v2
+`COMMAND_INT`, and v2 `COMMAND_LONG` predicates now inspect bytes 33–34, 34–35,
+37–38, and 38–39 respectively, and `mavlink_command_field_present` requires the
+corresponding minimum payload lengths 35, 36, 39, and 40 before those indices are
+used. HAMR SysML type-checking reports `Well-formed!`.
+
+AP-1 through AP-9 remain clear: the correction changes only the safe indexed command
+predicate and does not weaken the existing complete/disjoint input partition,
+fail-closed guarantees, no-input behavior, reconstruction constraint, or integration
+handshake. There are zero new or open findings. W4 demonstration tests remain
+mandatory for all four corrected offsets and all four superseded-offset near misses
+after regeneration.
+
+W4 CompDev supplied those demonstrations: direct GUMBOX postcondition tests reject
+forwarding each corrected-offset blacklist message and accept exact reconstruction
+for each superseded-offset near miss. The implementation tests repeat both behaviors
+through every lane. All 12 tests pass; fresh isolated coverage records 36/36 GUMBOX
+functions and 240/240 GUMBOX lines, plus 5/5 `initialize` and 24/24
+`timeTriggered` lines.
